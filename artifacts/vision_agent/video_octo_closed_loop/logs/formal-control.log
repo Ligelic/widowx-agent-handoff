@@ -1,0 +1,6 @@
+roboprogress [('widowx_spoon_on_towel', 60, False, 33.96749), ('widowx_put_eggplant_in_basket', 59, True, 18.544926)]
+rynnbrain [('widowx_spoon_on_towel', 60, False, 16.584701), ('widowx_put_eggplant_in_basket', 59, True, 15.765867)]
+Started direct PID 1232742 at 2026-12-10T15:52:25+08:00
+Started vision-roboprogress PID 1232745 at 2026-12-10T15:52:25+08:00
+Started vision-rynnbrain PID 1232749 at 2026-12-10T15:52:25+08:00
+Octo paired comparison completed at 2026-12-10T15:59:07+08:00

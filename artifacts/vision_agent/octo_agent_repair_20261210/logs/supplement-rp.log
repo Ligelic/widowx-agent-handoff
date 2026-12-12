@@ -1,0 +1,49 @@
+[2026-12-10 16:17:19.566] [svulkan2] [error] GLFW error: X11: Failed to open display 
+[2026-12-10 16:17:19.567] [svulkan2] [warning] Continue without GLFW.
+/path/to/existing-widowx-project/.sim/lib/python3.10/site-packages/gymnasium/core.py:311: UserWarning: [33mWARN: env.get_language_instruction to get variables from other wrappers is deprecated and will be removed in v1.0, to get this variable you can do `env.unwrapped.get_language_instruction` for environment variables or `env.get_wrapper_attr('get_language_instruction')` that will search the reminding wrappers.[0m
+  logger.warn(
+/path/to/existing-widowx-project/.sim/lib/python3.10/site-packages/gymnasium/core.py:311: UserWarning: [33mWARN: env.robot_uid to get variables from other wrappers is deprecated and will be removed in v1.0, to get this variable you can do `env.unwrapped.robot_uid` for environment variables or `env.get_wrapper_attr('robot_uid')` that will search the reminding wrappers.[0m
+  logger.warn(
+{"model": "octo-agent-repair-20261210-supplement-rp", "task": "widowx_spoon_on_towel", "env_seed": 5001, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/octo-agent-repair-20261210-supplement-rp/vision-roboprogress/widowx_spoon_on_towel_layout_1_seed_5001_success_False.mp4"}
+{"model": "octo-agent-repair-20261210-supplement-rp", "task": "widowx_spoon_on_towel", "env_seed": 5004, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/octo-agent-repair-20261210-supplement-rp/vision-roboprogress/widowx_spoon_on_towel_layout_4_seed_5004_success_False.mp4"}
+{"model": "octo-agent-repair-20261210-supplement-rp", "task": "widowx_spoon_on_towel", "env_seed": 5006, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/octo-agent-repair-20261210-supplement-rp/vision-roboprogress/widowx_spoon_on_towel_layout_6_seed_5006_success_False.mp4"}
+{"model": "octo-agent-repair-20261210-supplement-rp", "task": "widowx_spoon_on_towel", "env_seed": 5007, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/octo-agent-repair-20261210-supplement-rp/vision-roboprogress/widowx_spoon_on_towel_layout_7_seed_5007_success_False.mp4"}
+{"model": "octo-agent-repair-20261210-supplement-rp", "task": "widowx_spoon_on_towel", "env_seed": 5013, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/octo-agent-repair-20261210-supplement-rp/vision-roboprogress/widowx_spoon_on_towel_layout_13_seed_5013_success_False.mp4"}
+{"model": "octo-agent-repair-20261210-supplement-rp", "task": "widowx_spoon_on_towel", "env_seed": 5014, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/octo-agent-repair-20261210-supplement-rp/vision-roboprogress/widowx_spoon_on_towel_layout_14_seed_5014_success_False.mp4"}
+[2026-12-10 16:19:45.929] [svulkan2] [warning] A second renderer will share the same internal context with the first one. Arguments passed to constructor will be ignored.
+{"model": "octo-agent-repair-20261210-supplement-rp", "task": "widowx_put_eggplant_in_basket", "env_seed": 5103, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/octo-agent-repair-20261210-supplement-rp/vision-roboprogress/widowx_put_eggplant_in_basket_layout_3_seed_5103_success_False.mp4"}
+{"model": "octo-agent-repair-20261210-supplement-rp", "task": "widowx_put_eggplant_in_basket", "env_seed": 5104, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/octo-agent-repair-20261210-supplement-rp/vision-roboprogress/widowx_put_eggplant_in_basket_layout_4_seed_5104_success_False.mp4"}
+{"model": "octo-agent-repair-20261210-supplement-rp", "task": "widowx_put_eggplant_in_basket", "env_seed": 5105, "success": true, "control_steps": 33, "exception": "", "video": "/path/to/existing-widowx-project/results/octo-agent-repair-20261210-supplement-rp/vision-roboprogress/widowx_put_eggplant_in_basket_layout_5_seed_5105_success_True.mp4"}
+{"model": "octo-agent-repair-20261210-supplement-rp", "task": "widowx_put_eggplant_in_basket", "env_seed": 5107, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/octo-agent-repair-20261210-supplement-rp/vision-roboprogress/widowx_put_eggplant_in_basket_layout_7_seed_5107_success_False.mp4"}
+{"model": "octo-agent-repair-20261210-supplement-rp", "task": "widowx_put_eggplant_in_basket", "env_seed": 5109, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/octo-agent-repair-20261210-supplement-rp/vision-roboprogress/widowx_put_eggplant_in_basket_layout_9_seed_5109_success_False.mp4"}
+{"model": "octo-agent-repair-20261210-supplement-rp", "task": "widowx_put_eggplant_in_basket", "env_seed": 5111, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/octo-agent-repair-20261210-supplement-rp/vision-roboprogress/widowx_put_eggplant_in_basket_layout_11_seed_5111_success_False.mp4"}
+{
+  "model": "octo-agent-repair-20261210-supplement-rp",
+  "eval_config": "config/octo_repair_supplement.json",
+  "policy": "vision-roboprogress",
+  "vision_schedule": "guarded",
+  "octo_keep_history": true,
+  "image_size": 256,
+  "control_freq": 5,
+  "max_episode_steps": 60,
+  "model_seed": "env_seed per layout",
+  "reconfigure_each_episode": true,
+  "episodes": 12,
+  "valid_episodes": 12,
+  "invalid_episodes": 0,
+  "successes": 1,
+  "failures": 11,
+  "failure_videos": [
+    "/path/to/existing-widowx-project/results/octo-agent-repair-20261210-supplement-rp/vision-roboprogress/widowx_spoon_on_towel_layout_1_seed_5001_success_False.mp4",
+    "/path/to/existing-widowx-project/results/octo-agent-repair-20261210-supplement-rp/vision-roboprogress/widowx_spoon_on_towel_layout_4_seed_5004_success_False.mp4",
+    "/path/to/existing-widowx-project/results/octo-agent-repair-20261210-supplement-rp/vision-roboprogress/widowx_spoon_on_towel_layout_6_seed_5006_success_False.mp4",
+    "/path/to/existing-widowx-project/results/octo-agent-repair-20261210-supplement-rp/vision-roboprogress/widowx_spoon_on_towel_layout_7_seed_5007_success_False.mp4",
+    "/path/to/existing-widowx-project/results/octo-agent-repair-20261210-supplement-rp/vision-roboprogress/widowx_spoon_on_towel_layout_13_seed_5013_success_False.mp4",
+    "/path/to/existing-widowx-project/results/octo-agent-repair-20261210-supplement-rp/vision-roboprogress/widowx_spoon_on_towel_layout_14_seed_5014_success_False.mp4",
+    "/path/to/existing-widowx-project/results/octo-agent-repair-20261210-supplement-rp/vision-roboprogress/widowx_put_eggplant_in_basket_layout_3_seed_5103_success_False.mp4",
+    "/path/to/existing-widowx-project/results/octo-agent-repair-20261210-supplement-rp/vision-roboprogress/widowx_put_eggplant_in_basket_layout_4_seed_5104_success_False.mp4",
+    "/path/to/existing-widowx-project/results/octo-agent-repair-20261210-supplement-rp/vision-roboprogress/widowx_put_eggplant_in_basket_layout_7_seed_5107_success_False.mp4",
+    "/path/to/existing-widowx-project/results/octo-agent-repair-20261210-supplement-rp/vision-roboprogress/widowx_put_eggplant_in_basket_layout_9_seed_5109_success_False.mp4",
+    "/path/to/existing-widowx-project/results/octo-agent-repair-20261210-supplement-rp/vision-roboprogress/widowx_put_eggplant_in_basket_layout_11_seed_5111_success_False.mp4"
+  ]
+}

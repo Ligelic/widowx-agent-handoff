@@ -1,0 +1,120 @@
+[
+  {
+    "condition": "octo-agent-20261210-vision-roboprogress/vision-roboprogress",
+    "task": "widowx_put_eggplant_in_basket",
+    "choices": 24,
+    "skills": {
+      "grasp": 20,
+      "place": 4
+    },
+    "triggers": {
+      "feedback_unchanged": 19,
+      "grasp_confirmed": 4,
+      "grasp_lost": 1
+    }
+  },
+  {
+    "condition": "octo-agent-20261210-vision-rynnbrain/vision-rynnbrain",
+    "task": "widowx_put_eggplant_in_basket",
+    "choices": 24,
+    "skills": {
+      "grasp": 20,
+      "place": 4
+    },
+    "triggers": {
+      "feedback_unchanged": 19,
+      "grasp_confirmed": 4,
+      "grasp_lost": 1
+    }
+  },
+  {
+    "condition": "octo-agent-repair-20261210-rp-no-timer/vision-roboprogress",
+    "task": "widowx_put_eggplant_in_basket",
+    "choices": 5,
+    "skills": {
+      "grasp": 2,
+      "place": 3
+    },
+    "triggers": {
+      "empty_after_close": 2,
+      "grasp_confirmed": 3
+    }
+  },
+  {
+    "condition": "octo-agent-20261210-vision-roboprogress/vision-roboprogress",
+    "task": "widowx_spoon_on_towel",
+    "choices": 28,
+    "skills": {
+      "grasp": 20,
+      "place": 8
+    },
+    "triggers": {
+      "empty_after_close": 7,
+      "grasp_confirmed": 8,
+      "grasp_lost": 5,
+      "feedback_unchanged": 8
+    }
+  },
+  {
+    "condition": "octo-agent-20261210-vision-rynnbrain/vision-rynnbrain",
+    "task": "widowx_spoon_on_towel",
+    "choices": 33,
+    "skills": {
+      "place": 15,
+      "grasp": 18
+    },
+    "triggers": {
+      "grasp_confirmed": 14,
+      "grasp_lost": 8,
+      "feedback_unchanged": 9,
+      "empty_after_close": 2
+    }
+  },
+  {
+    "condition": "octo-agent-repair-20261210-rp-no-timer/vision-roboprogress",
+    "task": "widowx_spoon_on_towel",
+    "choices": 28,
+    "skills": {
+      "grasp": 20,
+      "place": 8
+    },
+    "triggers": {
+      "empty_after_close": 15,
+      "grasp_confirmed": 8,
+      "grasp_lost": 5
+    }
+  },
+  {
+    "condition": "octo-agent-repair-20261210-rp-guarded/vision-roboprogress",
+    "task": "widowx_spoon_on_towel",
+    "choices": 10,
+    "skills": {
+      "grasp": 10
+    },
+    "triggers": {
+      "empty_after_close": 10
+    }
+  },
+  {
+    "condition": "octo-agent-repair-20261210-rp-history/vision-roboprogress",
+    "task": "widowx_spoon_on_towel",
+    "choices": 9,
+    "skills": {
+      "grasp": 9
+    },
+    "triggers": {
+      "empty_after_close": 9
+    }
+  },
+  {
+    "condition": "octo-agent-repair-20261210-rb-history/vision-rynnbrain",
+    "task": "widowx_spoon_on_towel",
+    "choices": 2,
+    "skills": {
+      "grasp": 2
+    },
+    "triggers": {
+      "empty_after_close": 2
+    }
+  }
+]

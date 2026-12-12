@@ -1,0 +1,3 @@
+d905fb422814fdf68756194040427b094675c54051533d5d7a6d08aae81279bd  config/formal_layouts.json
+e70236c2753588990709b01f22ebcc9202079c9cc64a52bcea981ba7e17da8f5  checkpoints/midterm-v3/adapter_config.json
+cbb158dfffa313aa470e3d71536c34c2a33a4305778c776a4c23cd1fa023c144  checkpoints/midterm-v3/adapter_model.safetensors

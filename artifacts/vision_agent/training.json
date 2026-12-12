@@ -1,0 +1,384 @@
+{
+  "sources": {
+    "vision-agent-collect-base/direct/widowx_spoon_on_towel": {
+      "episodes": 14,
+      "successes": 4,
+      "frames": 773,
+      "positive_frames": 174,
+      "empty_closed_frames": 86
+    },
+    "vision-agent-collect-base/direct/widowx_put_eggplant_in_basket": {
+      "episodes": 14,
+      "successes": 1,
+      "frames": 830,
+      "positive_frames": 88,
+      "empty_closed_frames": 50
+    },
+    "vision-agent-collect-v3/direct/widowx_spoon_on_towel": {
+      "episodes": 14,
+      "successes": 1,
+      "frames": 806,
+      "positive_frames": 27,
+      "empty_closed_frames": 77
+    },
+    "vision-agent-collect-v3/direct/widowx_put_eggplant_in_basket": {
+      "episodes": 14,
+      "successes": 3,
+      "frames": 783,
+      "positive_frames": 65,
+      "empty_closed_frames": 35
+    },
+    "vision-agent-collect-v3/fixed/widowx_spoon_on_towel": {
+      "episodes": 14,
+      "successes": 2,
+      "frames": 820,
+      "positive_frames": 124,
+      "empty_closed_frames": 94
+    },
+    "vision-agent-collect-v3/fixed/widowx_put_eggplant_in_basket": {
+      "episodes": 14,
+      "successes": 0,
+      "frames": 840,
+      "positive_frames": 3,
+      "empty_closed_frames": 1
+    }
+  },
+  "positive_layouts": {
+    "widowx_spoon_on_towel": [
+      6,
+      7,
+      13,
+      14,
+      15,
+      16,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "widowx_put_eggplant_in_basket": [
+      0,
+      3,
+      4,
+      9,
+      12,
+      19,
+      20,
+      21
+    ]
+  },
+  "epochs": 12,
+  "seed": 20261209,
+  "train_frames": 4852,
+  "train_loss": [
+    0.603179,
+    0.41575,
+    0.330643,
+    0.329628,
+    0.3031,
+    0.309814,
+    0.28187,
+    0.260431,
+    0.237167,
+    0.211056,
+    0.181605,
+    0.147067
+  ],
+  "positive_weight": 3.01451788638218,
+  "folds": [
+    {
+      "fold": 1,
+      "held_out": [
+        [
+          "widowx_put_eggplant_in_basket",
+          0
+        ],
+        [
+          "widowx_put_eggplant_in_basket",
+          9
+        ],
+        [
+          "widowx_put_eggplant_in_basket",
+          14
+        ],
+        [
+          "widowx_put_eggplant_in_basket",
+          16
+        ],
+        [
+          "widowx_spoon_on_towel",
+          1
+        ],
+        [
+          "widowx_spoon_on_towel",
+          7
+        ],
+        [
+          "widowx_spoon_on_towel",
+          13
+        ],
+        [
+          "widowx_spoon_on_towel",
+          23
+        ]
+      ],
+      "train_frames": 3438,
+      "train_loss": [
+        0.62439,
+        0.480046,
+        0.38861,
+        0.333593,
+        0.320315,
+        0.306272,
+        0.29213,
+        0.290195,
+        0.272818,
+        0.251782,
+        0.240052,
+        0.229405
+      ],
+      "positive_weight": 3.094908970949152,
+      "validation": {
+        "widowx_spoon_on_towel": {
+          "frames": 360,
+          "positive": 54,
+          "positive_high": 46,
+          "negative": 306,
+          "negative_low": 198,
+          "negative_high": 43,
+          "empty_closed": 37,
+          "empty_closed_high": 12,
+          "uncertain": 70
+        },
+        "widowx_put_eggplant_in_basket": {
+          "frames": 347,
+          "positive": 25,
+          "positive_high": 9,
+          "negative": 322,
+          "negative_low": 299,
+          "negative_high": 2,
+          "empty_closed": 11,
+          "empty_closed_high": 1,
+          "uncertain": 29
+        }
+      }
+    },
+    {
+      "fold": 2,
+      "held_out": [
+        [
+          "widowx_put_eggplant_in_basket",
+          4
+        ],
+        [
+          "widowx_put_eggplant_in_basket",
+          11
+        ],
+        [
+          "widowx_put_eggplant_in_basket",
+          19
+        ],
+        [
+          "widowx_put_eggplant_in_basket",
+          22
+        ],
+        [
+          "widowx_spoon_on_towel",
+          0
+        ],
+        [
+          "widowx_spoon_on_towel",
+          6
+        ],
+        [
+          "widowx_spoon_on_towel",
+          14
+        ],
+        [
+          "widowx_spoon_on_towel",
+          19
+        ]
+      ],
+      "train_frames": 3466,
+      "train_loss": [
+        0.630395,
+        0.497741,
+        0.398711,
+        0.348357,
+        0.353337,
+        0.335317,
+        0.318625,
+        0.271306,
+        0.253156,
+        0.21955,
+        0.178272,
+        0.157026
+      ],
+      "positive_weight": 2.9649553878561816,
+      "validation": {
+        "widowx_spoon_on_towel": {
+          "frames": 337,
+          "positive": 43,
+          "positive_high": 16,
+          "negative": 294,
+          "negative_low": 277,
+          "negative_high": 8,
+          "empty_closed": 41,
+          "empty_closed_high": 8,
+          "uncertain": 14
+        },
+        "widowx_put_eggplant_in_basket": {
+          "frames": 355,
+          "positive": 21,
+          "positive_high": 16,
+          "negative": 334,
+          "negative_low": 274,
+          "negative_high": 27,
+          "empty_closed": 9,
+          "empty_closed_high": 1,
+          "uncertain": 36
+        }
+      }
+    },
+    {
+      "fold": 3,
+      "held_out": [
+        [
+          "widowx_put_eggplant_in_basket",
+          3
+        ],
+        [
+          "widowx_put_eggplant_in_basket",
+          7
+        ],
+        [
+          "widowx_put_eggplant_in_basket",
+          20
+        ],
+        [
+          "widowx_spoon_on_towel",
+          15
+        ],
+        [
+          "widowx_spoon_on_towel",
+          21
+        ],
+        [
+          "widowx_spoon_on_towel",
+          22
+        ]
+      ],
+      "train_frames": 3791,
+      "train_loss": [
+        0.602913,
+        0.406795,
+        0.282053,
+        0.257431,
+        0.230027,
+        0.203904,
+        0.187399,
+        0.156637,
+        0.155748,
+        0.128311,
+        0.119037,
+        0.104241
+      ],
+      "positive_weight": 3.0452771199231394,
+      "validation": {
+        "widowx_spoon_on_towel": {
+          "frames": 268,
+          "positive": 37,
+          "positive_high": 17,
+          "negative": 231,
+          "negative_low": 216,
+          "negative_high": 11,
+          "empty_closed": 35,
+          "empty_closed_high": 11,
+          "uncertain": 6
+        },
+        "widowx_put_eggplant_in_basket": {
+          "frames": 262,
+          "positive": 19,
+          "positive_high": 5,
+          "negative": 243,
+          "negative_low": 243,
+          "negative_high": 0,
+          "empty_closed": 7,
+          "empty_closed_high": 0,
+          "uncertain": 3
+        }
+      }
+    },
+    {
+      "fold": 4,
+      "held_out": [
+        [
+          "widowx_put_eggplant_in_basket",
+          5
+        ],
+        [
+          "widowx_put_eggplant_in_basket",
+          12
+        ],
+        [
+          "widowx_put_eggplant_in_basket",
+          21
+        ],
+        [
+          "widowx_spoon_on_towel",
+          4
+        ],
+        [
+          "widowx_spoon_on_towel",
+          16
+        ],
+        [
+          "widowx_spoon_on_towel",
+          20
+        ]
+      ],
+      "train_frames": 3861,
+      "train_loss": [
+        0.607741,
+        0.43191,
+        0.3534,
+        0.322492,
+        0.30261,
+        0.277105,
+        0.275002,
+        0.24626,
+        0.21785,
+        0.191695,
+        0.170686,
+        0.149278
+      ],
+      "positive_weight": 2.9622092337145594,
+      "validation": {
+        "widowx_spoon_on_towel": {
+          "frames": 233,
+          "positive": 30,
+          "positive_high": 17,
+          "negative": 203,
+          "negative_low": 184,
+          "negative_high": 6,
+          "empty_closed": 20,
+          "empty_closed_high": 6,
+          "uncertain": 25
+        },
+        "widowx_put_eggplant_in_basket": {
+          "frames": 262,
+          "positive": 14,
+          "positive_high": 8,
+          "negative": 248,
+          "negative_low": 222,
+          "negative_high": 22,
+          "empty_closed": 15,
+          "empty_closed_high": 1,
+          "uncertain": 8
+        }
+      }
+    }
+  ],
+  "parameters": 170097
+}

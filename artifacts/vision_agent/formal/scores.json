@@ -1,0 +1,6 @@
+{
+  "vision-agent-matched-direct/direct": 10.0,
+  "vision-agent-matched-recover/recover": 10.0,
+  "vision-agent-matched-vision-rule/vision-rule": 15.000000000000002,
+  "vision-agent-matched-vision-llm/vision-llm": 15.000000000000002
+}

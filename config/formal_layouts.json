@@ -1,0 +1,91 @@
+{
+  "protocol": "B / WidowX Visual Matching, fixed unique layout IDs, final set excludes recorded development and midterm layouts.",
+  "control_freq_hz": 5,
+  "max_episode_steps": 60,
+  "tasks": {
+    "widowx_spoon_on_towel": [
+      {
+        "env_seed": 3002,
+        "obj_episode_id": 2
+      },
+      {
+        "env_seed": 3003,
+        "obj_episode_id": 3
+      },
+      {
+        "env_seed": 3005,
+        "obj_episode_id": 5
+      },
+      {
+        "env_seed": 3008,
+        "obj_episode_id": 8
+      },
+      {
+        "env_seed": 3009,
+        "obj_episode_id": 9
+      },
+      {
+        "env_seed": 3010,
+        "obj_episode_id": 10
+      },
+      {
+        "env_seed": 3011,
+        "obj_episode_id": 11
+      },
+      {
+        "env_seed": 3012,
+        "obj_episode_id": 12
+      },
+      {
+        "env_seed": 3017,
+        "obj_episode_id": 17
+      },
+      {
+        "env_seed": 3018,
+        "obj_episode_id": 18
+      }
+    ],
+    "widowx_put_eggplant_in_basket": [
+      {
+        "env_seed": 3101,
+        "obj_episode_id": 1
+      },
+      {
+        "env_seed": 3102,
+        "obj_episode_id": 2
+      },
+      {
+        "env_seed": 3106,
+        "obj_episode_id": 6
+      },
+      {
+        "env_seed": 3108,
+        "obj_episode_id": 8
+      },
+      {
+        "env_seed": 3110,
+        "obj_episode_id": 10
+      },
+      {
+        "env_seed": 3113,
+        "obj_episode_id": 13
+      },
+      {
+        "env_seed": 3115,
+        "obj_episode_id": 15
+      },
+      {
+        "env_seed": 3117,
+        "obj_episode_id": 17
+      },
+      {
+        "env_seed": 3118,
+        "obj_episode_id": 18
+      },
+      {
+        "env_seed": 3123,
+        "obj_episode_id": 23
+      }
+    ]
+  }
+}

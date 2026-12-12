@@ -1,0 +1,62 @@
+[
+  {
+    "backend": "base",
+    "layout": 6,
+    "frames_seen": 11,
+    "control_steps": 10,
+    "grasp": false,
+    "success": false,
+    "holding_answer": "NO",
+    "plan_answer": "GRASP"
+  },
+  {
+    "backend": "base",
+    "layout": 6,
+    "frames_seen": 41,
+    "control_steps": 40,
+    "grasp": true,
+    "success": false,
+    "holding_answer": "YES",
+    "plan_answer": "GRASP"
+  },
+  {
+    "backend": "base",
+    "layout": 6,
+    "frames_seen": 56,
+    "control_steps": 55,
+    "grasp": true,
+    "success": true,
+    "holding_answer": "YES",
+    "plan_answer": "PLACE"
+  },
+  {
+    "backend": "v3",
+    "layout": 1,
+    "frames_seen": 11,
+    "control_steps": 10,
+    "grasp": false,
+    "success": false,
+    "holding_answer": "NO",
+    "plan_answer": "GRASP"
+  },
+  {
+    "backend": "v3",
+    "layout": 1,
+    "frames_seen": 31,
+    "control_steps": 30,
+    "grasp": true,
+    "success": false,
+    "holding_answer": "YES",
+    "plan_answer": "GRASP"
+  },
+  {
+    "backend": "v3",
+    "layout": 1,
+    "frames_seen": 39,
+    "control_steps": 38,
+    "grasp": true,
+    "success": true,
+    "holding_answer": "YES",
+    "plan_answer": "PLACE"
+  }
+]

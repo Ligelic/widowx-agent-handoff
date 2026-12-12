@@ -1,0 +1,61 @@
+{
+  "vision-roboprogress": {
+    "widowx_spoon_on_towel": {
+      "switch_grasp": 19,
+      "switch_place": 7,
+      "place_empty": 7,
+      "episodes_with_skill_switch": 10,
+      "open_command": 223,
+      "video_calls": 65,
+      "actually_empty": 47,
+      "empty_high": 34,
+      "actually_held": 18,
+      "held_high": 5,
+      "empty_low": 3,
+      "held_low": 12,
+      "mean_score": 0.6479
+    },
+    "widowx_put_eggplant_in_basket": {
+      "switch_grasp": 18,
+      "switch_place": 2,
+      "place_empty": 1,
+      "episodes_with_skill_switch": 10,
+      "open_command": 254,
+      "video_calls": 19,
+      "actually_held": 16,
+      "held_high": 16,
+      "actually_empty": 3,
+      "empty_high": 3,
+      "mean_score": 0.9521
+    }
+  },
+  "vision-rynnbrain": {
+    "widowx_spoon_on_towel": {
+      "switch_grasp": 17,
+      "switch_place": 11,
+      "place_empty": 9,
+      "episodes_with_skill_switch": 10,
+      "open_command": 228,
+      "video_calls": 62,
+      "actually_empty": 42,
+      "empty_high": 42,
+      "actually_held": 20,
+      "held_high": 20,
+      "mean_score": 1.0
+    },
+    "widowx_put_eggplant_in_basket": {
+      "switch_grasp": 19,
+      "switch_place": 2,
+      "episodes_with_skill_switch": 10,
+      "open_command": 254,
+      "video_calls": 18,
+      "actually_held": 15,
+      "held_low": 2,
+      "actually_empty": 3,
+      "empty_high": 1,
+      "held_high": 13,
+      "empty_low": 2,
+      "mean_score": 0.7778
+    }
+  }
+}

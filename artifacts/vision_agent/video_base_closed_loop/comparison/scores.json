@@ -1,0 +1,8 @@
+{
+  "video-agent-base-20261210-direct/direct": 10.0,
+  "video-agent-base-20261210-vision-roboprogress/vision-roboprogress": 20.0,
+  "video-agent-base-20261210-vision-rynnbrain/vision-rynnbrain": 20.0,
+  "video-agent-closed-loop-direct/direct": 10.0,
+  "video-agent-closed-loop-vision-roboprogress/vision-roboprogress": 15.000000000000002,
+  "video-agent-closed-loop-vision-rynnbrain/vision-rynnbrain": 10.0
+}

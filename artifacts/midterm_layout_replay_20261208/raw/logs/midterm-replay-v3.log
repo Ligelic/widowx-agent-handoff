@@ -1,0 +1,123 @@
+[2026-12-08 17:03:58.049] [svulkan2] [error] GLFW error: X11: Failed to open display 
+[2026-12-08 17:03:58.049] [svulkan2] [warning] Continue without GLFW.
+/path/to/existing-widowx-project/.sim/lib/python3.10/site-packages/gymnasium/core.py:311: UserWarning: [33mWARN: env.get_language_instruction to get variables from other wrappers is deprecated and will be removed in v1.0, to get this variable you can do `env.unwrapped.get_language_instruction` for environment variables or `env.get_wrapper_attr('get_language_instruction')` that will search the reminding wrappers.[0m
+  logger.warn(
+/path/to/existing-widowx-project/.sim/lib/python3.10/site-packages/gymnasium/core.py:311: UserWarning: [33mWARN: env.robot_uid to get variables from other wrappers is deprecated and will be removed in v1.0, to get this variable you can do `env.unwrapped.robot_uid` for environment variables or `env.get_wrapper_attr('robot_uid')` that will search the reminding wrappers.[0m
+  logger.warn(
+{"model": "midterm-replay-v3", "task": "widowx_spoon_on_towel", "env_seed": 1110, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_spoon_on_towel_layout_19_seed_1110_success_False.mp4"}
+{"model": "midterm-replay-v3", "task": "widowx_spoon_on_towel", "env_seed": 1111, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_spoon_on_towel_layout_23_seed_1111_success_False.mp4"}
+{"model": "midterm-replay-v3", "task": "widowx_spoon_on_towel", "env_seed": 1112, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_spoon_on_towel_layout_4_seed_1112_success_False.mp4"}
+{"model": "midterm-replay-v3", "task": "widowx_spoon_on_towel", "env_seed": 1113, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_spoon_on_towel_layout_14_seed_1113_success_False.mp4"}
+{"model": "midterm-replay-v3", "task": "widowx_spoon_on_towel", "env_seed": 1114, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_spoon_on_towel_layout_7_seed_1114_success_False.mp4"}
+{"model": "midterm-replay-v3", "task": "widowx_spoon_on_towel", "env_seed": 1115, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_spoon_on_towel_layout_16_seed_1115_success_False.mp4"}
+{"model": "midterm-replay-v3", "task": "widowx_spoon_on_towel", "env_seed": 1116, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_spoon_on_towel_layout_4_seed_1116_success_False.mp4"}
+{"model": "midterm-replay-v3", "task": "widowx_spoon_on_towel", "env_seed": 1117, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_spoon_on_towel_layout_19_seed_1117_success_False.mp4"}
+{"model": "midterm-replay-v3", "task": "widowx_spoon_on_towel", "env_seed": 1118, "success": true, "control_steps": 50, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_spoon_on_towel_layout_21_seed_1118_success_True.mp4"}
+{"model": "midterm-replay-v3", "task": "widowx_spoon_on_towel", "env_seed": 1119, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_spoon_on_towel_layout_20_seed_1119_success_False.mp4"}
+[2026-12-08 17:07:12.768] [svulkan2] [warning] A second renderer will share the same internal context with the first one. Arguments passed to constructor will be ignored.
+{"model": "midterm-replay-v3", "task": "widowx_put_eggplant_in_basket", "env_seed": 2210, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_put_eggplant_in_basket_layout_11_seed_2210_success_False.mp4"}
+{"model": "midterm-replay-v3", "task": "widowx_put_eggplant_in_basket", "env_seed": 2211, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_put_eggplant_in_basket_layout_0_seed_2211_success_False.mp4"}
+{"model": "midterm-replay-v3", "task": "widowx_put_eggplant_in_basket", "env_seed": 2212, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_put_eggplant_in_basket_layout_4_seed_2212_success_False.mp4"}
+{"model": "midterm-replay-v3", "task": "widowx_put_eggplant_in_basket", "env_seed": 2213, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_put_eggplant_in_basket_layout_3_seed_2213_success_False.mp4"}
+{"model": "midterm-replay-v3", "task": "widowx_put_eggplant_in_basket", "env_seed": 2214, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_put_eggplant_in_basket_layout_20_seed_2214_success_False.mp4"}
+{"model": "midterm-replay-v3", "task": "widowx_put_eggplant_in_basket", "env_seed": 2215, "success": true, "control_steps": 39, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_put_eggplant_in_basket_layout_3_seed_2215_success_True.mp4"}
+{"model": "midterm-replay-v3", "task": "widowx_put_eggplant_in_basket", "env_seed": 2216, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_put_eggplant_in_basket_layout_20_seed_2216_success_False.mp4"}
+{"model": "midterm-replay-v3", "task": "widowx_put_eggplant_in_basket", "env_seed": 2217, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_put_eggplant_in_basket_layout_9_seed_2217_success_False.mp4"}
+{"model": "midterm-replay-v3", "task": "widowx_put_eggplant_in_basket", "env_seed": 2218, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_put_eggplant_in_basket_layout_12_seed_2218_success_False.mp4"}
+{"model": "midterm-replay-v3", "task": "widowx_put_eggplant_in_basket", "env_seed": 2219, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_put_eggplant_in_basket_layout_0_seed_2219_success_False.mp4"}
+{
+  "model": "midterm-replay-v3",
+  "eval_config": "config/midterm_replay_layouts.json",
+  "policy": "direct",
+  "image_size": 256,
+  "control_freq": 5,
+  "max_episode_steps": 60,
+  "model_seed": "greedy",
+  "episodes": 20,
+  "valid_episodes": 20,
+  "invalid_episodes": 0,
+  "successes": 2,
+  "failures": 18,
+  "failure_videos": [
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_spoon_on_towel_layout_19_seed_1110_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_spoon_on_towel_layout_23_seed_1111_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_spoon_on_towel_layout_4_seed_1112_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_spoon_on_towel_layout_14_seed_1113_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_spoon_on_towel_layout_7_seed_1114_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_spoon_on_towel_layout_16_seed_1115_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_spoon_on_towel_layout_4_seed_1116_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_spoon_on_towel_layout_19_seed_1117_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_spoon_on_towel_layout_20_seed_1119_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_put_eggplant_in_basket_layout_11_seed_2210_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_put_eggplant_in_basket_layout_0_seed_2211_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_put_eggplant_in_basket_layout_4_seed_2212_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_put_eggplant_in_basket_layout_3_seed_2213_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_put_eggplant_in_basket_layout_20_seed_2214_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_put_eggplant_in_basket_layout_20_seed_2216_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_put_eggplant_in_basket_layout_9_seed_2217_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_put_eggplant_in_basket_layout_12_seed_2218_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/direct/widowx_put_eggplant_in_basket_layout_0_seed_2219_success_False.mp4"
+  ]
+}
+[2026-12-08 17:10:25.178] [svulkan2] [error] GLFW error: X11: Failed to open display 
+[2026-12-08 17:10:25.178] [svulkan2] [warning] Continue without GLFW.
+/path/to/existing-widowx-project/.sim/lib/python3.10/site-packages/gymnasium/core.py:311: UserWarning: [33mWARN: env.get_language_instruction to get variables from other wrappers is deprecated and will be removed in v1.0, to get this variable you can do `env.unwrapped.get_language_instruction` for environment variables or `env.get_wrapper_attr('get_language_instruction')` that will search the reminding wrappers.[0m
+  logger.warn(
+/path/to/existing-widowx-project/.sim/lib/python3.10/site-packages/gymnasium/core.py:311: UserWarning: [33mWARN: env.robot_uid to get variables from other wrappers is deprecated and will be removed in v1.0, to get this variable you can do `env.unwrapped.robot_uid` for environment variables or `env.get_wrapper_attr('robot_uid')` that will search the reminding wrappers.[0m
+  logger.warn(
+{"model": "midterm-replay-v3", "task": "widowx_spoon_on_towel", "env_seed": 1110, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_spoon_on_towel_layout_19_seed_1110_success_False.mp4"}
+{"model": "midterm-replay-v3", "task": "widowx_spoon_on_towel", "env_seed": 1111, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_spoon_on_towel_layout_23_seed_1111_success_False.mp4"}
+{"model": "midterm-replay-v3", "task": "widowx_spoon_on_towel", "env_seed": 1112, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_spoon_on_towel_layout_4_seed_1112_success_False.mp4"}
+{"model": "midterm-replay-v3", "task": "widowx_spoon_on_towel", "env_seed": 1113, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_spoon_on_towel_layout_14_seed_1113_success_False.mp4"}
+{"model": "midterm-replay-v3", "task": "widowx_spoon_on_towel", "env_seed": 1114, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_spoon_on_towel_layout_7_seed_1114_success_False.mp4"}
+{"model": "midterm-replay-v3", "task": "widowx_spoon_on_towel", "env_seed": 1115, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_spoon_on_towel_layout_16_seed_1115_success_False.mp4"}
+{"model": "midterm-replay-v3", "task": "widowx_spoon_on_towel", "env_seed": 1116, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_spoon_on_towel_layout_4_seed_1116_success_False.mp4"}
+{"model": "midterm-replay-v3", "task": "widowx_spoon_on_towel", "env_seed": 1117, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_spoon_on_towel_layout_19_seed_1117_success_False.mp4"}
+{"model": "midterm-replay-v3", "task": "widowx_spoon_on_towel", "env_seed": 1118, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_spoon_on_towel_layout_21_seed_1118_success_False.mp4"}
+{"model": "midterm-replay-v3", "task": "widowx_spoon_on_towel", "env_seed": 1119, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_spoon_on_towel_layout_20_seed_1119_success_False.mp4"}
+[2026-12-08 17:13:40.407] [svulkan2] [warning] A second renderer will share the same internal context with the first one. Arguments passed to constructor will be ignored.
+{"model": "midterm-replay-v3", "task": "widowx_put_eggplant_in_basket", "env_seed": 2210, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_put_eggplant_in_basket_layout_11_seed_2210_success_False.mp4"}
+{"model": "midterm-replay-v3", "task": "widowx_put_eggplant_in_basket", "env_seed": 2211, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_put_eggplant_in_basket_layout_0_seed_2211_success_False.mp4"}
+{"model": "midterm-replay-v3", "task": "widowx_put_eggplant_in_basket", "env_seed": 2212, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_put_eggplant_in_basket_layout_4_seed_2212_success_False.mp4"}
+{"model": "midterm-replay-v3", "task": "widowx_put_eggplant_in_basket", "env_seed": 2213, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_put_eggplant_in_basket_layout_3_seed_2213_success_False.mp4"}
+{"model": "midterm-replay-v3", "task": "widowx_put_eggplant_in_basket", "env_seed": 2214, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_put_eggplant_in_basket_layout_20_seed_2214_success_False.mp4"}
+{"model": "midterm-replay-v3", "task": "widowx_put_eggplant_in_basket", "env_seed": 2215, "success": true, "control_steps": 43, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_put_eggplant_in_basket_layout_3_seed_2215_success_True.mp4"}
+{"model": "midterm-replay-v3", "task": "widowx_put_eggplant_in_basket", "env_seed": 2216, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_put_eggplant_in_basket_layout_20_seed_2216_success_False.mp4"}
+{"model": "midterm-replay-v3", "task": "widowx_put_eggplant_in_basket", "env_seed": 2217, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_put_eggplant_in_basket_layout_9_seed_2217_success_False.mp4"}
+{"model": "midterm-replay-v3", "task": "widowx_put_eggplant_in_basket", "env_seed": 2218, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_put_eggplant_in_basket_layout_12_seed_2218_success_False.mp4"}
+{"model": "midterm-replay-v3", "task": "widowx_put_eggplant_in_basket", "env_seed": 2219, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_put_eggplant_in_basket_layout_0_seed_2219_success_False.mp4"}
+{
+  "model": "midterm-replay-v3",
+  "eval_config": "config/midterm_replay_layouts.json",
+  "policy": "recover",
+  "image_size": 256,
+  "control_freq": 5,
+  "max_episode_steps": 60,
+  "model_seed": "greedy",
+  "episodes": 20,
+  "valid_episodes": 20,
+  "invalid_episodes": 0,
+  "successes": 1,
+  "failures": 19,
+  "failure_videos": [
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_spoon_on_towel_layout_19_seed_1110_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_spoon_on_towel_layout_23_seed_1111_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_spoon_on_towel_layout_4_seed_1112_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_spoon_on_towel_layout_14_seed_1113_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_spoon_on_towel_layout_7_seed_1114_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_spoon_on_towel_layout_16_seed_1115_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_spoon_on_towel_layout_4_seed_1116_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_spoon_on_towel_layout_19_seed_1117_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_spoon_on_towel_layout_21_seed_1118_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_spoon_on_towel_layout_20_seed_1119_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_put_eggplant_in_basket_layout_11_seed_2210_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_put_eggplant_in_basket_layout_0_seed_2211_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_put_eggplant_in_basket_layout_4_seed_2212_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_put_eggplant_in_basket_layout_3_seed_2213_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_put_eggplant_in_basket_layout_20_seed_2214_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_put_eggplant_in_basket_layout_20_seed_2216_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_put_eggplant_in_basket_layout_9_seed_2217_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_put_eggplant_in_basket_layout_12_seed_2218_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-v3/recover/widowx_put_eggplant_in_basket_layout_0_seed_2219_success_False.mp4"
+  ]
+}

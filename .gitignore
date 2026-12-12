@@ -1,0 +1,24 @@
+# 模型与运行状态只保留显式整理的仓库资产
+/results/
+/models/
+/data/
+/checkpoints/
+/external/
+/downloads/
+/logs/
+/.openvla/
+/.sim/
+/.octo/
+/.roboprogress/
+/.rynnbrain/
+/.rynnbrain52/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.pid
+*.lock
+*.pem
+*.key
+.DS_Store

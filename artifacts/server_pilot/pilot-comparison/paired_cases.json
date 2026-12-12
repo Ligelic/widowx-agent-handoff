@@ -1,0 +1,137 @@
+[
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "pilot-base/direct",
+    "candidate": "pilot-v3/direct",
+    "improved": 2,
+    "regressed": 0,
+    "changed_layouts": [
+      {
+        "layout": 0,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/pilot-base/direct/widowx_put_eggplant_in_basket_layout_0_seed_4100_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/pilot-v3/direct/widowx_put_eggplant_in_basket_layout_0_seed_4100_success_True.mp4"
+      },
+      {
+        "layout": 3,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/pilot-base/direct/widowx_put_eggplant_in_basket_layout_3_seed_4103_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/pilot-v3/direct/widowx_put_eggplant_in_basket_layout_3_seed_4103_success_True.mp4"
+      }
+    ]
+  },
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "pilot-base/direct",
+    "candidate": "pilot-v3/fixed",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "pilot-base/direct",
+    "candidate": "pilot-v3/affordance",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "pilot-v3/direct",
+    "candidate": "pilot-v3/fixed",
+    "improved": 0,
+    "regressed": 2,
+    "changed_layouts": [
+      {
+        "layout": 0,
+        "improved": false,
+        "before": "/path/to/existing-widowx-project/results/pilot-v3/direct/widowx_put_eggplant_in_basket_layout_0_seed_4100_success_True.mp4",
+        "after": "/path/to/existing-widowx-project/results/pilot-v3/fixed/widowx_put_eggplant_in_basket_layout_0_seed_4100_success_False.mp4"
+      },
+      {
+        "layout": 3,
+        "improved": false,
+        "before": "/path/to/existing-widowx-project/results/pilot-v3/direct/widowx_put_eggplant_in_basket_layout_3_seed_4103_success_True.mp4",
+        "after": "/path/to/existing-widowx-project/results/pilot-v3/fixed/widowx_put_eggplant_in_basket_layout_3_seed_4103_success_False.mp4"
+      }
+    ]
+  },
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "pilot-v3/direct",
+    "candidate": "pilot-v3/affordance",
+    "improved": 0,
+    "regressed": 2,
+    "changed_layouts": [
+      {
+        "layout": 0,
+        "improved": false,
+        "before": "/path/to/existing-widowx-project/results/pilot-v3/direct/widowx_put_eggplant_in_basket_layout_0_seed_4100_success_True.mp4",
+        "after": "/path/to/existing-widowx-project/results/pilot-v3/affordance/widowx_put_eggplant_in_basket_layout_0_seed_4100_success_False.mp4"
+      },
+      {
+        "layout": 3,
+        "improved": false,
+        "before": "/path/to/existing-widowx-project/results/pilot-v3/direct/widowx_put_eggplant_in_basket_layout_3_seed_4103_success_True.mp4",
+        "after": "/path/to/existing-widowx-project/results/pilot-v3/affordance/widowx_put_eggplant_in_basket_layout_3_seed_4103_success_False.mp4"
+      }
+    ]
+  },
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "pilot-v3/fixed",
+    "candidate": "pilot-v3/affordance",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "pilot-base/direct",
+    "candidate": "pilot-v3/direct",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "pilot-base/direct",
+    "candidate": "pilot-v3/fixed",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "pilot-base/direct",
+    "candidate": "pilot-v3/affordance",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "pilot-v3/direct",
+    "candidate": "pilot-v3/fixed",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "pilot-v3/direct",
+    "candidate": "pilot-v3/affordance",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "pilot-v3/fixed",
+    "candidate": "pilot-v3/affordance",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  }
+]

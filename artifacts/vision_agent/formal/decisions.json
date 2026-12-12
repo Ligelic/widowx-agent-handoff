@@ -1,0 +1,61 @@
+[
+  {
+    "condition": "vision-agent-matched-vision-rule/vision-rule",
+    "task": "widowx_put_eggplant_in_basket",
+    "choices": 20,
+    "skills": {
+      "grasp": 18,
+      "place": 2
+    },
+    "triggers": {
+      "feedback_unchanged": 18,
+      "grasp_confirmed": 2
+    }
+  },
+  {
+    "condition": "vision-agent-matched-vision-llm/vision-llm",
+    "task": "widowx_put_eggplant_in_basket",
+    "choices": 30,
+    "skills": {
+      "full": 23,
+      "place": 5,
+      "grasp": 2
+    },
+    "triggers": {
+      "feedback_unchanged": 24,
+      "grasp_confirmed": 4,
+      "empty_after_close": 2
+    }
+  },
+  {
+    "condition": "vision-agent-matched-vision-rule/vision-rule",
+    "task": "widowx_spoon_on_towel",
+    "choices": 25,
+    "skills": {
+      "grasp": 20,
+      "place": 5
+    },
+    "triggers": {
+      "feedback_unchanged": 14,
+      "grasp_confirmed": 4,
+      "empty_after_close": 4,
+      "grasp_lost": 3
+    }
+  },
+  {
+    "condition": "vision-agent-matched-vision-llm/vision-llm",
+    "task": "widowx_spoon_on_towel",
+    "choices": 31,
+    "skills": {
+      "full": 19,
+      "grasp": 8,
+      "place": 4
+    },
+    "triggers": {
+      "feedback_unchanged": 20,
+      "empty_after_close": 6,
+      "grasp_confirmed": 3,
+      "grasp_lost": 2
+    }
+  }
+]

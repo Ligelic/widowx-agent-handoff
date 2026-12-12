@@ -1,0 +1,60 @@
+[
+  {
+    "condition": "video-agent-closed-loop-vision-roboprogress/vision-roboprogress",
+    "task": "widowx_put_eggplant_in_basket",
+    "choices": 20,
+    "skills": {
+      "grasp": 18,
+      "place": 2
+    },
+    "triggers": {
+      "feedback_unchanged": 18,
+      "grasp_confirmed": 2
+    }
+  },
+  {
+    "condition": "video-agent-closed-loop-vision-rynnbrain/vision-rynnbrain",
+    "task": "widowx_put_eggplant_in_basket",
+    "choices": 21,
+    "skills": {
+      "grasp": 19,
+      "place": 2
+    },
+    "triggers": {
+      "feedback_unchanged": 18,
+      "empty_after_close": 1,
+      "grasp_confirmed": 2
+    }
+  },
+  {
+    "condition": "video-agent-closed-loop-vision-roboprogress/vision-roboprogress",
+    "task": "widowx_spoon_on_towel",
+    "choices": 26,
+    "skills": {
+      "grasp": 19,
+      "place": 7
+    },
+    "triggers": {
+      "feedback_unchanged": 14,
+      "grasp_confirmed": 5,
+      "grasp_lost": 2,
+      "motion_stalled": 2,
+      "empty_after_close": 3
+    }
+  },
+  {
+    "condition": "video-agent-closed-loop-vision-rynnbrain/vision-rynnbrain",
+    "task": "widowx_spoon_on_towel",
+    "choices": 28,
+    "skills": {
+      "grasp": 17,
+      "place": 11
+    },
+    "triggers": {
+      "feedback_unchanged": 16,
+      "grasp_confirmed": 7,
+      "grasp_lost": 3,
+      "motion_stalled": 2
+    }
+  }
+]

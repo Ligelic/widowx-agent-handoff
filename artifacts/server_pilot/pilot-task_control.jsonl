@@ -1,0 +1,40 @@
+{"step": 1, "train_loss": 3.2188058495521545, "learning_rate": 6e-06, "elapsed_seconds": 2.2}
+{"step": 2, "train_loss": 3.1452589631080627, "learning_rate": 1.2e-05, "elapsed_seconds": 3.2}
+{"step": 3, "train_loss": 3.6116336584091187, "learning_rate": 1.8e-05, "elapsed_seconds": 4.4}
+{"step": 4, "train_loss": 3.3747130632400513, "learning_rate": 2.4e-05, "elapsed_seconds": 5.6}
+{"step": 5, "train_loss": 3.4223985075950623, "learning_rate": 3e-05, "elapsed_seconds": 6.7}
+{"step": 6, "train_loss": 3.04970246553421, "learning_rate": 3e-05, "elapsed_seconds": 7.6}
+{"step": 7, "train_loss": 3.267371714115143, "learning_rate": 3e-05, "elapsed_seconds": 8.7}
+{"step": 8, "train_loss": 3.3182966709136963, "learning_rate": 3e-05, "elapsed_seconds": 9.6}
+{"step": 9, "train_loss": 3.3872461915016174, "learning_rate": 3e-05, "elapsed_seconds": 10.8}
+{"step": 10, "train_loss": 3.0349940061569214, "learning_rate": 3e-05, "elapsed_seconds": 11.9, "val_loss": 3.5738522112369537, "mean_train_loss": 3.283042109012604, "saved_best": true}
+{"step": 11, "train_loss": 3.2033397555351257, "learning_rate": 3e-05, "elapsed_seconds": 17.1}
+{"step": 12, "train_loss": 3.043469786643982, "learning_rate": 3e-05, "elapsed_seconds": 18.2}
+{"step": 13, "train_loss": 3.15240341424942, "learning_rate": 3e-05, "elapsed_seconds": 19.2}
+{"step": 14, "train_loss": 3.334836721420288, "learning_rate": 3e-05, "elapsed_seconds": 20.3}
+{"step": 15, "train_loss": 3.7014541625976562, "learning_rate": 3e-05, "elapsed_seconds": 21.3}
+{"step": 16, "train_loss": 3.4534881114959717, "learning_rate": 3e-05, "elapsed_seconds": 22.4}
+{"step": 17, "train_loss": 3.2587220072746277, "learning_rate": 3e-05, "elapsed_seconds": 23.6}
+{"step": 18, "train_loss": 3.223843038082123, "learning_rate": 3e-05, "elapsed_seconds": 24.5}
+{"step": 19, "train_loss": 2.9939745664596558, "learning_rate": 3e-05, "elapsed_seconds": 25.5}
+{"step": 20, "train_loss": 3.381734609603882, "learning_rate": 3e-05, "elapsed_seconds": 26.4, "val_loss": 3.5763370767235756, "mean_train_loss": 3.274726617336273, "stall": 1}
+{"step": 21, "train_loss": 3.535965859889984, "learning_rate": 3e-05, "elapsed_seconds": 31.4}
+{"step": 22, "train_loss": 3.507092833518982, "learning_rate": 3e-05, "elapsed_seconds": 32.5}
+{"step": 23, "train_loss": 3.0646654963493347, "learning_rate": 3e-05, "elapsed_seconds": 33.4}
+{"step": 24, "train_loss": 3.325027346611023, "learning_rate": 3e-05, "elapsed_seconds": 34.5}
+{"step": 25, "train_loss": 3.449053943157196, "learning_rate": 3e-05, "elapsed_seconds": 35.6}
+{"step": 26, "train_loss": 2.955741763114929, "learning_rate": 3e-05, "elapsed_seconds": 36.6}
+{"step": 27, "train_loss": 3.144401788711548, "learning_rate": 3e-05, "elapsed_seconds": 37.6}
+{"step": 28, "train_loss": 3.088347852230072, "learning_rate": 3e-05, "elapsed_seconds": 38.7}
+{"step": 29, "train_loss": 3.1737319827079773, "learning_rate": 3e-05, "elapsed_seconds": 39.7}
+{"step": 30, "train_loss": 2.9022423028945923, "learning_rate": 3e-05, "elapsed_seconds": 40.8, "val_loss": 3.5748850032687187, "mean_train_loss": 3.214627116918564, "stall": 2}
+{"step": 31, "train_loss": 3.3937485218048096, "learning_rate": 3e-05, "elapsed_seconds": 45.4}
+{"step": 32, "train_loss": 3.3676397800445557, "learning_rate": 3e-05, "elapsed_seconds": 46.6}
+{"step": 33, "train_loss": 2.7782952785491943, "learning_rate": 3e-05, "elapsed_seconds": 47.5}
+{"step": 34, "train_loss": 3.185449719429016, "learning_rate": 3e-05, "elapsed_seconds": 48.6}
+{"step": 35, "train_loss": 3.3486229181289673, "learning_rate": 3e-05, "elapsed_seconds": 49.6}
+{"step": 36, "train_loss": 3.2395514249801636, "learning_rate": 3e-05, "elapsed_seconds": 50.7}
+{"step": 37, "train_loss": 3.262338101863861, "learning_rate": 3e-05, "elapsed_seconds": 51.6}
+{"step": 38, "train_loss": 3.2771116495132446, "learning_rate": 3e-05, "elapsed_seconds": 52.6}
+{"step": 39, "train_loss": 2.9004801511764526, "learning_rate": 3e-05, "elapsed_seconds": 53.6}
+{"step": 40, "train_loss": 3.5466915369033813, "learning_rate": 3e-05, "elapsed_seconds": 54.7, "val_loss": 3.5855072736740112, "mean_train_loss": 3.229992908239365, "stall": 3}

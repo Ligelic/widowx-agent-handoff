@@ -1,0 +1,24 @@
+{"model": "pilot-base", "task": "widowx_spoon_on_towel", "env_seed": 4000, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/pilot-base/direct/widowx_spoon_on_towel_layout_0_seed_4000_success_False.mp4"}
+{"model": "pilot-base", "task": "widowx_spoon_on_towel", "env_seed": 4001, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/pilot-base/direct/widowx_spoon_on_towel_layout_1_seed_4001_success_False.mp4"}
+{"model": "pilot-base", "task": "widowx_put_eggplant_in_basket", "env_seed": 4100, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/pilot-base/direct/widowx_put_eggplant_in_basket_layout_0_seed_4100_success_False.mp4"}
+{"model": "pilot-base", "task": "widowx_put_eggplant_in_basket", "env_seed": 4103, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/pilot-base/direct/widowx_put_eggplant_in_basket_layout_3_seed_4103_success_False.mp4"}
+{
+  "model": "pilot-base",
+  "eval_config": "config/dev_layouts.json",
+  "policy": "direct",
+  "image_size": 256,
+  "control_freq": 5,
+  "max_episode_steps": 60,
+  "model_seed": "greedy",
+  "episodes": 4,
+  "valid_episodes": 4,
+  "invalid_episodes": 0,
+  "successes": 0,
+  "failures": 4,
+  "failure_videos": [
+    "/path/to/existing-widowx-project/results/pilot-base/direct/widowx_spoon_on_towel_layout_0_seed_4000_success_False.mp4",
+    "/path/to/existing-widowx-project/results/pilot-base/direct/widowx_spoon_on_towel_layout_1_seed_4001_success_False.mp4",
+    "/path/to/existing-widowx-project/results/pilot-base/direct/widowx_put_eggplant_in_basket_layout_0_seed_4100_success_False.mp4",
+    "/path/to/existing-widowx-project/results/pilot-base/direct/widowx_put_eggplant_in_basket_layout_3_seed_4103_success_False.mp4"
+  ]
+}

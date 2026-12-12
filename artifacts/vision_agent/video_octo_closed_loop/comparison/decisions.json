@@ -1,0 +1,60 @@
+[
+  {
+    "condition": "octo-agent-20261210-vision-roboprogress/vision-roboprogress",
+    "task": "widowx_put_eggplant_in_basket",
+    "choices": 24,
+    "skills": {
+      "grasp": 20,
+      "place": 4
+    },
+    "triggers": {
+      "feedback_unchanged": 19,
+      "grasp_confirmed": 4,
+      "grasp_lost": 1
+    }
+  },
+  {
+    "condition": "octo-agent-20261210-vision-rynnbrain/vision-rynnbrain",
+    "task": "widowx_put_eggplant_in_basket",
+    "choices": 24,
+    "skills": {
+      "grasp": 20,
+      "place": 4
+    },
+    "triggers": {
+      "feedback_unchanged": 19,
+      "grasp_confirmed": 4,
+      "grasp_lost": 1
+    }
+  },
+  {
+    "condition": "octo-agent-20261210-vision-roboprogress/vision-roboprogress",
+    "task": "widowx_spoon_on_towel",
+    "choices": 28,
+    "skills": {
+      "grasp": 20,
+      "place": 8
+    },
+    "triggers": {
+      "empty_after_close": 7,
+      "grasp_confirmed": 8,
+      "grasp_lost": 5,
+      "feedback_unchanged": 8
+    }
+  },
+  {
+    "condition": "octo-agent-20261210-vision-rynnbrain/vision-rynnbrain",
+    "task": "widowx_spoon_on_towel",
+    "choices": 33,
+    "skills": {
+      "place": 15,
+      "grasp": 18
+    },
+    "triggers": {
+      "grasp_confirmed": 14,
+      "grasp_lost": 8,
+      "feedback_unchanged": 9,
+      "empty_after_close": 2
+    }
+  }
+]

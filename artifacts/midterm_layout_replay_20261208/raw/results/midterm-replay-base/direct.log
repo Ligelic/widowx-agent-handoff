@@ -1,0 +1,52 @@
+{"model": "midterm-replay-base", "task": "widowx_spoon_on_towel", "env_seed": 1110, "success": true, "control_steps": 43, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-base/direct/widowx_spoon_on_towel_layout_19_seed_1110_success_True.mp4"}
+{"model": "midterm-replay-base", "task": "widowx_spoon_on_towel", "env_seed": 1111, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-base/direct/widowx_spoon_on_towel_layout_23_seed_1111_success_False.mp4"}
+{"model": "midterm-replay-base", "task": "widowx_spoon_on_towel", "env_seed": 1112, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-base/direct/widowx_spoon_on_towel_layout_4_seed_1112_success_False.mp4"}
+{"model": "midterm-replay-base", "task": "widowx_spoon_on_towel", "env_seed": 1113, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-base/direct/widowx_spoon_on_towel_layout_14_seed_1113_success_False.mp4"}
+{"model": "midterm-replay-base", "task": "widowx_spoon_on_towel", "env_seed": 1114, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-base/direct/widowx_spoon_on_towel_layout_7_seed_1114_success_False.mp4"}
+{"model": "midterm-replay-base", "task": "widowx_spoon_on_towel", "env_seed": 1115, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-base/direct/widowx_spoon_on_towel_layout_16_seed_1115_success_False.mp4"}
+{"model": "midterm-replay-base", "task": "widowx_spoon_on_towel", "env_seed": 1116, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-base/direct/widowx_spoon_on_towel_layout_4_seed_1116_success_False.mp4"}
+{"model": "midterm-replay-base", "task": "widowx_spoon_on_towel", "env_seed": 1117, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-base/direct/widowx_spoon_on_towel_layout_19_seed_1117_success_False.mp4"}
+{"model": "midterm-replay-base", "task": "widowx_spoon_on_towel", "env_seed": 1118, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-base/direct/widowx_spoon_on_towel_layout_21_seed_1118_success_False.mp4"}
+{"model": "midterm-replay-base", "task": "widowx_spoon_on_towel", "env_seed": 1119, "success": true, "control_steps": 40, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-base/direct/widowx_spoon_on_towel_layout_20_seed_1119_success_True.mp4"}
+{"model": "midterm-replay-base", "task": "widowx_put_eggplant_in_basket", "env_seed": 2210, "success": true, "control_steps": 54, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-base/direct/widowx_put_eggplant_in_basket_layout_11_seed_2210_success_True.mp4"}
+{"model": "midterm-replay-base", "task": "widowx_put_eggplant_in_basket", "env_seed": 2211, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-base/direct/widowx_put_eggplant_in_basket_layout_0_seed_2211_success_False.mp4"}
+{"model": "midterm-replay-base", "task": "widowx_put_eggplant_in_basket", "env_seed": 2212, "success": true, "control_steps": 50, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-base/direct/widowx_put_eggplant_in_basket_layout_4_seed_2212_success_True.mp4"}
+{"model": "midterm-replay-base", "task": "widowx_put_eggplant_in_basket", "env_seed": 2213, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-base/direct/widowx_put_eggplant_in_basket_layout_3_seed_2213_success_False.mp4"}
+{"model": "midterm-replay-base", "task": "widowx_put_eggplant_in_basket", "env_seed": 2214, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-base/direct/widowx_put_eggplant_in_basket_layout_20_seed_2214_success_False.mp4"}
+{"model": "midterm-replay-base", "task": "widowx_put_eggplant_in_basket", "env_seed": 2215, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-base/direct/widowx_put_eggplant_in_basket_layout_3_seed_2215_success_False.mp4"}
+{"model": "midterm-replay-base", "task": "widowx_put_eggplant_in_basket", "env_seed": 2216, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-base/direct/widowx_put_eggplant_in_basket_layout_20_seed_2216_success_False.mp4"}
+{"model": "midterm-replay-base", "task": "widowx_put_eggplant_in_basket", "env_seed": 2217, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-base/direct/widowx_put_eggplant_in_basket_layout_9_seed_2217_success_False.mp4"}
+{"model": "midterm-replay-base", "task": "widowx_put_eggplant_in_basket", "env_seed": 2218, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-base/direct/widowx_put_eggplant_in_basket_layout_12_seed_2218_success_False.mp4"}
+{"model": "midterm-replay-base", "task": "widowx_put_eggplant_in_basket", "env_seed": 2219, "success": false, "control_steps": 60, "exception": "", "video": "/path/to/existing-widowx-project/results/midterm-replay-base/direct/widowx_put_eggplant_in_basket_layout_0_seed_2219_success_False.mp4"}
+{
+  "model": "midterm-replay-base",
+  "eval_config": "config/midterm_replay_layouts.json",
+  "policy": "direct",
+  "image_size": 256,
+  "control_freq": 5,
+  "max_episode_steps": 60,
+  "model_seed": "greedy",
+  "episodes": 20,
+  "valid_episodes": 20,
+  "invalid_episodes": 0,
+  "successes": 4,
+  "failures": 16,
+  "failure_videos": [
+    "/path/to/existing-widowx-project/results/midterm-replay-base/direct/widowx_spoon_on_towel_layout_23_seed_1111_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-base/direct/widowx_spoon_on_towel_layout_4_seed_1112_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-base/direct/widowx_spoon_on_towel_layout_14_seed_1113_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-base/direct/widowx_spoon_on_towel_layout_7_seed_1114_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-base/direct/widowx_spoon_on_towel_layout_16_seed_1115_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-base/direct/widowx_spoon_on_towel_layout_4_seed_1116_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-base/direct/widowx_spoon_on_towel_layout_19_seed_1117_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-base/direct/widowx_spoon_on_towel_layout_21_seed_1118_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-base/direct/widowx_put_eggplant_in_basket_layout_0_seed_2211_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-base/direct/widowx_put_eggplant_in_basket_layout_3_seed_2213_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-base/direct/widowx_put_eggplant_in_basket_layout_20_seed_2214_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-base/direct/widowx_put_eggplant_in_basket_layout_3_seed_2215_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-base/direct/widowx_put_eggplant_in_basket_layout_20_seed_2216_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-base/direct/widowx_put_eggplant_in_basket_layout_9_seed_2217_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-base/direct/widowx_put_eggplant_in_basket_layout_12_seed_2218_success_False.mp4",
+    "/path/to/existing-widowx-project/results/midterm-replay-base/direct/widowx_put_eggplant_in_basket_layout_0_seed_2219_success_False.mp4"
+  ]
+}

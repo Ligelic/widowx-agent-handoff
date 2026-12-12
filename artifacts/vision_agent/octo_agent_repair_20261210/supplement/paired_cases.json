@@ -1,0 +1,18 @@
+[
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "octo-agent-repair-20261210-supplement-direct/direct",
+    "candidate": "octo-agent-repair-20261210-supplement-rp/vision-roboprogress",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "octo-agent-repair-20261210-supplement-direct/direct",
+    "candidate": "octo-agent-repair-20261210-supplement-rp/vision-roboprogress",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  }
+]

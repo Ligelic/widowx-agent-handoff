@@ -1,0 +1,187 @@
+{
+  "video-agent-base-20261210-direct": {
+    "widowx_spoon_on_towel": {
+      "success_layouts": [],
+      "feedback": {},
+      "switches": {}
+    },
+    "widowx_put_eggplant_in_basket": {
+      "success_layouts": [
+        6,
+        8
+      ],
+      "feedback": {},
+      "switches": {}
+    }
+  },
+  "video-agent-base-20261210-vision-roboprogress": {
+    "widowx_spoon_on_towel": {
+      "success_layouts": [
+        10
+      ],
+      "feedback": {
+        "open_command": 202,
+        "video_calls": 84,
+        "empty": 52,
+        "empty_high": 30,
+        "held": 32,
+        "held_high": 32
+      },
+      "switches": {
+        "grasp": 17,
+        "place": 7,
+        "empty_place": 4
+      }
+    },
+    "widowx_put_eggplant_in_basket": {
+      "success_layouts": [
+        1,
+        6,
+        8
+      ],
+      "feedback": {
+        "open_command": 217,
+        "video_calls": 56,
+        "held": 51,
+        "held_high": 50,
+        "empty": 5,
+        "empty_high": 4
+      },
+      "switches": {
+        "grasp": 17,
+        "place": 8,
+        "empty_place": 1
+      }
+    }
+  },
+  "video-agent-base-20261210-vision-rynnbrain": {
+    "widowx_spoon_on_towel": {
+      "success_layouts": [
+        10
+      ],
+      "feedback": {
+        "open_command": 197,
+        "video_calls": 89,
+        "empty": 57,
+        "empty_high": 48,
+        "held": 32,
+        "held_high": 32
+      },
+      "switches": {
+        "grasp": 17,
+        "place": 13,
+        "empty_place": 10
+      }
+    },
+    "widowx_put_eggplant_in_basket": {
+      "success_layouts": [
+        1,
+        6,
+        8
+      ],
+      "feedback": {
+        "open_command": 221,
+        "video_calls": 55,
+        "held": 48,
+        "held_high": 36,
+        "empty": 7,
+        "empty_high": 5
+      },
+      "switches": {
+        "grasp": 18,
+        "place": 6,
+        "empty_place": 1
+      }
+    }
+  },
+  "video-agent-closed-loop-direct": {
+    "widowx_spoon_on_towel": {
+      "success_layouts": [],
+      "feedback": {},
+      "switches": {}
+    },
+    "widowx_put_eggplant_in_basket": {
+      "success_layouts": [
+        1,
+        6
+      ],
+      "feedback": {},
+      "switches": {}
+    }
+  },
+  "video-agent-closed-loop-vision-roboprogress": {
+    "widowx_spoon_on_towel": {
+      "success_layouts": [
+        11
+      ],
+      "feedback": {
+        "open_command": 223,
+        "video_calls": 65,
+        "empty": 47,
+        "empty_high": 34,
+        "held": 18,
+        "held_high": 5
+      },
+      "switches": {
+        "grasp": 19,
+        "place": 7,
+        "empty_place": 7
+      }
+    },
+    "widowx_put_eggplant_in_basket": {
+      "success_layouts": [
+        1,
+        15
+      ],
+      "feedback": {
+        "open_command": 254,
+        "video_calls": 19,
+        "held": 16,
+        "held_high": 16,
+        "empty": 3,
+        "empty_high": 3
+      },
+      "switches": {
+        "grasp": 18,
+        "place": 2,
+        "empty_place": 1
+      }
+    }
+  },
+  "video-agent-closed-loop-vision-rynnbrain": {
+    "widowx_spoon_on_towel": {
+      "success_layouts": [],
+      "feedback": {
+        "open_command": 228,
+        "video_calls": 62,
+        "empty": 42,
+        "empty_high": 42,
+        "held": 20,
+        "held_high": 20
+      },
+      "switches": {
+        "grasp": 17,
+        "place": 11,
+        "empty_place": 9
+      }
+    },
+    "widowx_put_eggplant_in_basket": {
+      "success_layouts": [
+        1,
+        15
+      ],
+      "feedback": {
+        "open_command": 254,
+        "video_calls": 18,
+        "held": 15,
+        "empty": 3,
+        "empty_high": 1,
+        "held_high": 13
+      },
+      "switches": {
+        "grasp": 19,
+        "place": 2
+      }
+    }
+  }
+}

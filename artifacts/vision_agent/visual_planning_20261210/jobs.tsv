@@ -1,0 +1,7 @@
+group	adapter	action_backend	vision_model	gpu	port	pid
+base-rp	-	openvla	roboprogress	0	18860	3767847
+base-rb	-	openvla	rynnbrain	1	18861	3767848
+v3-rp	checkpoints/midterm-v3	openvla	roboprogress	2	18862	3767849
+v3-rb	checkpoints/midterm-v3	openvla	rynnbrain	3	18863	3767851
+octo-rp	-	octo	roboprogress	4	18864	3767852
+octo-rb	-	octo	rynnbrain	5	18865	3767854

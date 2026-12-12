@@ -1,0 +1,440 @@
+{
+  "cnn": {
+    "threshold": 0.7,
+    "true_positive": 9,
+    "positive": 13,
+    "false_positive": 4,
+    "negative": 13,
+    "auc": 0.7633136094674556
+  },
+  "roboprogress": {
+    "threshold": 0.5,
+    "true_positive": 12,
+    "positive": 13,
+    "false_positive": 11,
+    "negative": 13,
+    "auc": 0.6420118343195266
+  },
+  "median_ms": 366.7499900329858,
+  "p95_ms": 376.20272173080593,
+  "peak_allocated_mib": 8981,
+  "episodes": 24,
+  "rows": [
+    {
+      "model": "vision-agent-collect-base",
+      "policy": "direct",
+      "layout": 0,
+      "image_size": [
+        240,
+        320
+      ],
+      "step": 42,
+      "grasp": false,
+      "cnn": 0.2058873027563095,
+      "roboprogress": 0.921875,
+      "progress": 0.8122094869613647,
+      "subtask": "pick",
+      "milliseconds": 373.67676303256303
+    },
+    {
+      "model": "vision-agent-collect-base",
+      "policy": "direct",
+      "layout": 1,
+      "image_size": [
+        240,
+        320
+      ],
+      "step": 52,
+      "grasp": false,
+      "cnn": 0.377314954996109,
+      "roboprogress": 0.11279296875,
+      "progress": 0.4627416133880615,
+      "subtask": "pick",
+      "milliseconds": 363.8959570089355
+    },
+    {
+      "model": "vision-agent-collect-base",
+      "policy": "direct",
+      "layout": 6,
+      "image_size": [
+        240,
+        320
+      ],
+      "step": 24,
+      "grasp": false,
+      "cnn": 0.006297975312918425,
+      "roboprogress": 0.98828125,
+      "progress": 0.9391158223152161,
+      "subtask": "pick",
+      "milliseconds": 361.2556860316545
+    },
+    {
+      "model": "vision-agent-collect-base",
+      "policy": "direct",
+      "layout": 6,
+      "image_size": [
+        240,
+        320
+      ],
+      "step": 28,
+      "grasp": true,
+      "cnn": 0.18549282848834991,
+      "roboprogress": 0.9921875,
+      "progress": 0.9614461660385132,
+      "subtask": "pick",
+      "milliseconds": 373.9513809559867
+    },
+    {
+      "model": "vision-agent-collect-base",
+      "policy": "direct",
+      "layout": 14,
+      "image_size": [
+        240,
+        320
+      ],
+      "step": 20,
+      "grasp": true,
+      "cnn": 0.989657461643219,
+      "roboprogress": 0.98828125,
+      "progress": 0.9226491451263428,
+      "subtask": "pick",
+      "milliseconds": 371.8487669248134
+    },
+    {
+      "model": "vision-agent-collect-base",
+      "policy": "direct",
+      "layout": 15,
+      "image_size": [
+        240,
+        320
+      ],
+      "step": 36,
+      "grasp": false,
+      "cnn": 0.10728321969509125,
+      "roboprogress": 0.9609375,
+      "progress": 0.857390284538269,
+      "subtask": "pick",
+      "milliseconds": 373.8299199612811
+    },
+    {
+      "model": "vision-agent-collect-base",
+      "policy": "direct",
+      "layout": 16,
+      "image_size": [
+        240,
+        320
+      ],
+      "step": 28,
+      "grasp": true,
+      "cnn": 0.9140557646751404,
+      "roboprogress": 0.96484375,
+      "progress": 0.8541989922523499,
+      "subtask": "pick",
+      "milliseconds": 363.59143792651594
+    },
+    {
+      "model": "vision-agent-collect-base",
+      "policy": "direct",
+      "layout": 20,
+      "image_size": [
+        240,
+        320
+      ],
+      "step": 20,
+      "grasp": true,
+      "cnn": 0.8712723255157471,
+      "roboprogress": 0.85546875,
+      "progress": 0.698803186416626,
+      "subtask": "pick",
+      "milliseconds": 364.90249598864466
+    },
+    {
+      "model": "vision-agent-collect-base",
+      "policy": "direct",
+      "layout": 21,
+      "image_size": [
+        240,
+        320
+      ],
+      "step": 24,
+      "grasp": false,
+      "cnn": 0.020616184920072556,
+      "roboprogress": 0.61328125,
+      "progress": 0.5528908967971802,
+      "subtask": "pick",
+      "milliseconds": 366.94525508210063
+    },
+    {
+      "model": "vision-agent-collect-base",
+      "policy": "direct",
+      "layout": 22,
+      "image_size": [
+        240,
+        320
+      ],
+      "step": 22,
+      "grasp": true,
+      "cnn": 0.9813320636749268,
+      "roboprogress": 0.90234375,
+      "progress": 0.7342435717582703,
+      "subtask": "pick",
+      "milliseconds": 369.0441839862615
+    },
+    {
+      "model": "vision-agent-collect-base",
+      "policy": "direct",
+      "layout": 23,
+      "image_size": [
+        240,
+        320
+      ],
+      "step": 24,
+      "grasp": true,
+      "cnn": 0.9539146423339844,
+      "roboprogress": 0.98046875,
+      "progress": 0.9000272750854492,
+      "subtask": "pick",
+      "milliseconds": 376.32935296278447
+    },
+    {
+      "model": "vision-agent-collect-v3",
+      "policy": "direct",
+      "layout": 13,
+      "image_size": [
+        240,
+        320
+      ],
+      "step": 44,
+      "grasp": false,
+      "cnn": 0.9809007048606873,
+      "roboprogress": 0.9921875,
+      "progress": 0.9387521147727966,
+      "subtask": "pick",
+      "milliseconds": 377.3097350494936
+    },
+    {
+      "model": "vision-agent-collect-v3",
+      "policy": "direct",
+      "layout": 13,
+      "image_size": [
+        240,
+        320
+      ],
+      "step": 34,
+      "grasp": true,
+      "cnn": 0.9918621778488159,
+      "roboprogress": 0.96875,
+      "progress": 0.8689340949058533,
+      "subtask": "pick",
+      "milliseconds": 375.8228280348703
+    },
+    {
+      "model": "vision-agent-collect-v3",
+      "policy": "direct",
+      "layout": 14,
+      "image_size": [
+        240,
+        320
+      ],
+      "step": 22,
+      "grasp": false,
+      "cnn": 0.08254527300596237,
+      "roboprogress": 0.64453125,
+      "progress": 0.5455306768417358,
+      "subtask": "pick",
+      "milliseconds": 370.6863790284842
+    },
+    {
+      "model": "vision-agent-collect-v3",
+      "policy": "direct",
+      "layout": 16,
+      "image_size": [
+        240,
+        320
+      ],
+      "step": 50,
+      "grasp": false,
+      "cnn": 0.7658310532569885,
+      "roboprogress": 0.546875,
+      "progress": 0.5389808416366577,
+      "subtask": "pick",
+      "milliseconds": 368.3418739819899
+    },
+    {
+      "model": "vision-agent-collect-v3",
+      "policy": "direct",
+      "layout": 19,
+      "image_size": [
+        240,
+        320
+      ],
+      "step": 38,
+      "grasp": true,
+      "cnn": 0.6282157301902771,
+      "roboprogress": 0.5390625,
+      "progress": 0.5361058115959167,
+      "subtask": "pick",
+      "milliseconds": 362.30280192103237
+    },
+    {
+      "model": "vision-agent-collect-v3",
+      "policy": "direct",
+      "layout": 20,
+      "image_size": [
+        240,
+        320
+      ],
+      "step": 24,
+      "grasp": true,
+      "cnn": 0.9119493365287781,
+      "roboprogress": 0.9921875,
+      "progress": 0.9525753855705261,
+      "subtask": "pick",
+      "milliseconds": 357.52522700931877
+    },
+    {
+      "model": "vision-agent-collect-v3",
+      "policy": "direct",
+      "layout": 21,
+      "image_size": [
+        240,
+        320
+      ],
+      "step": 30,
+      "grasp": false,
+      "cnn": 0.6828383207321167,
+      "roboprogress": 0.97265625,
+      "progress": 0.9161231517791748,
+      "subtask": "pick",
+      "milliseconds": 362.4915269901976
+    },
+    {
+      "model": "vision-agent-collect-v3",
+      "policy": "fixed",
+      "layout": 1,
+      "image_size": [
+        240,
+        320
+      ],
+      "step": 24,
+      "grasp": false,
+      "cnn": 0.30414101481437683,
+      "roboprogress": 0.1748046875,
+      "progress": 0.4041474461555481,
+      "subtask": "pick",
+      "milliseconds": 370.0718419859186
+    },
+    {
+      "model": "vision-agent-collect-v3",
+      "policy": "fixed",
+      "layout": 6,
+      "image_size": [
+        240,
+        320
+      ],
+      "step": 26,
+      "grasp": true,
+      "cnn": 0.017937198281288147,
+      "roboprogress": 0.96484375,
+      "progress": 0.8507272005081177,
+      "subtask": "pick",
+      "milliseconds": 361.967099015601
+    },
+    {
+      "model": "vision-agent-collect-v3",
+      "policy": "fixed",
+      "layout": 7,
+      "image_size": [
+        240,
+        320
+      ],
+      "step": 40,
+      "grasp": true,
+      "cnn": 0.5649722814559937,
+      "roboprogress": 0.26953125,
+      "progress": 0.4878239035606384,
+      "subtask": "pick",
+      "milliseconds": 356.774109066464
+    },
+    {
+      "model": "vision-agent-collect-v3",
+      "policy": "fixed",
+      "layout": 13,
+      "image_size": [
+        240,
+        320
+      ],
+      "step": 36,
+      "grasp": true,
+      "cnn": 0.9311723709106445,
+      "roboprogress": 0.89453125,
+      "progress": 0.7542566061019897,
+      "subtask": "pick",
+      "milliseconds": 365.2062750188634
+    },
+    {
+      "model": "vision-agent-collect-v3",
+      "policy": "fixed",
+      "layout": 14,
+      "image_size": [
+        240,
+        320
+      ],
+      "step": 34,
+      "grasp": false,
+      "cnn": 0.9101355075836182,
+      "roboprogress": 0.8359375,
+      "progress": 0.6937559843063354,
+      "subtask": "pick",
+      "milliseconds": 363.0957000423223
+    },
+    {
+      "model": "vision-agent-collect-v3",
+      "policy": "fixed",
+      "layout": 16,
+      "image_size": [
+        240,
+        320
+      ],
+      "step": 50,
+      "grasp": false,
+      "cnn": 0.8829399943351746,
+      "roboprogress": 0.68359375,
+      "progress": 0.6101894378662109,
+      "subtask": "pick",
+      "milliseconds": 364.5846180152148
+    },
+    {
+      "model": "vision-agent-collect-v3",
+      "policy": "fixed",
+      "layout": 20,
+      "image_size": [
+        240,
+        320
+      ],
+      "step": 38,
+      "grasp": false,
+      "cnn": 0.6428402066230774,
+      "roboprogress": 0.8125,
+      "progress": 0.6798577904701233,
+      "subtask": "pick",
+      "milliseconds": 366.554724983871
+    },
+    {
+      "model": "vision-agent-collect-v3",
+      "policy": "fixed",
+      "layout": 23,
+      "image_size": [
+        240,
+        320
+      ],
+      "step": 54,
+      "grasp": true,
+      "cnn": 0.9895618557929993,
+      "roboprogress": 0.5859375,
+      "progress": 0.5875651240348816,
+      "subtask": "pick",
+      "milliseconds": 372.81114398501813
+    }
+  ]
+}

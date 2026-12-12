@@ -1,0 +1,414 @@
+[
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "inner-monologue-20261210-base-direct/direct",
+    "candidate": "inner-monologue-20261210-base/inner-monologue",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "inner-monologue-20261210-base-direct/direct",
+    "candidate": "inner-monologue-20261210-v3-direct/direct",
+    "improved": 1,
+    "regressed": 1,
+    "changed_layouts": [
+      {
+        "layout": 1,
+        "env_seed": 3101,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/inner-monologue-20261210-base-direct/direct/widowx_put_eggplant_in_basket_layout_1_seed_3101_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/inner-monologue-20261210-v3-direct/direct/widowx_put_eggplant_in_basket_layout_1_seed_3101_success_True.mp4"
+      },
+      {
+        "layout": 8,
+        "env_seed": 3108,
+        "improved": false,
+        "before": "/path/to/existing-widowx-project/results/inner-monologue-20261210-base-direct/direct/widowx_put_eggplant_in_basket_layout_8_seed_3108_success_True.mp4",
+        "after": "/path/to/existing-widowx-project/results/inner-monologue-20261210-v3-direct/direct/widowx_put_eggplant_in_basket_layout_8_seed_3108_success_False.mp4"
+      }
+    ]
+  },
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "inner-monologue-20261210-base-direct/direct",
+    "candidate": "inner-monologue-20261210-v3/inner-monologue",
+    "improved": 1,
+    "regressed": 1,
+    "changed_layouts": [
+      {
+        "layout": 1,
+        "env_seed": 3101,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/inner-monologue-20261210-base-direct/direct/widowx_put_eggplant_in_basket_layout_1_seed_3101_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/inner-monologue-20261210-v3/inner-monologue/widowx_put_eggplant_in_basket_layout_1_seed_3101_success_True.mp4"
+      },
+      {
+        "layout": 8,
+        "env_seed": 3108,
+        "improved": false,
+        "before": "/path/to/existing-widowx-project/results/inner-monologue-20261210-base-direct/direct/widowx_put_eggplant_in_basket_layout_8_seed_3108_success_True.mp4",
+        "after": "/path/to/existing-widowx-project/results/inner-monologue-20261210-v3/inner-monologue/widowx_put_eggplant_in_basket_layout_8_seed_3108_success_False.mp4"
+      }
+    ]
+  },
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "inner-monologue-20261210-base-direct/direct",
+    "candidate": "openvla-agent-repair-20261210-base-rb/vision-rynnbrain",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "inner-monologue-20261210-base-direct/direct",
+    "candidate": "openvla-agent-repair-20261210-v3-rb/vision-rynnbrain",
+    "improved": 2,
+    "regressed": 1,
+    "changed_layouts": [
+      {
+        "layout": 1,
+        "env_seed": 3101,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/inner-monologue-20261210-base-direct/direct/widowx_put_eggplant_in_basket_layout_1_seed_3101_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/openvla-agent-repair-20261210-v3-rb/vision-rynnbrain/widowx_put_eggplant_in_basket_layout_1_seed_3101_success_True.mp4"
+      },
+      {
+        "layout": 8,
+        "env_seed": 3108,
+        "improved": false,
+        "before": "/path/to/existing-widowx-project/results/inner-monologue-20261210-base-direct/direct/widowx_put_eggplant_in_basket_layout_8_seed_3108_success_True.mp4",
+        "after": "/path/to/existing-widowx-project/results/openvla-agent-repair-20261210-v3-rb/vision-rynnbrain/widowx_put_eggplant_in_basket_layout_8_seed_3108_success_False.mp4"
+      },
+      {
+        "layout": 15,
+        "env_seed": 3115,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/inner-monologue-20261210-base-direct/direct/widowx_put_eggplant_in_basket_layout_15_seed_3115_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/openvla-agent-repair-20261210-v3-rb/vision-rynnbrain/widowx_put_eggplant_in_basket_layout_15_seed_3115_success_True.mp4"
+      }
+    ]
+  },
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "inner-monologue-20261210-base/inner-monologue",
+    "candidate": "inner-monologue-20261210-v3-direct/direct",
+    "improved": 1,
+    "regressed": 1,
+    "changed_layouts": [
+      {
+        "layout": 1,
+        "env_seed": 3101,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/inner-monologue-20261210-base/inner-monologue/widowx_put_eggplant_in_basket_layout_1_seed_3101_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/inner-monologue-20261210-v3-direct/direct/widowx_put_eggplant_in_basket_layout_1_seed_3101_success_True.mp4"
+      },
+      {
+        "layout": 8,
+        "env_seed": 3108,
+        "improved": false,
+        "before": "/path/to/existing-widowx-project/results/inner-monologue-20261210-base/inner-monologue/widowx_put_eggplant_in_basket_layout_8_seed_3108_success_True.mp4",
+        "after": "/path/to/existing-widowx-project/results/inner-monologue-20261210-v3-direct/direct/widowx_put_eggplant_in_basket_layout_8_seed_3108_success_False.mp4"
+      }
+    ]
+  },
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "inner-monologue-20261210-base/inner-monologue",
+    "candidate": "inner-monologue-20261210-v3/inner-monologue",
+    "improved": 1,
+    "regressed": 1,
+    "changed_layouts": [
+      {
+        "layout": 1,
+        "env_seed": 3101,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/inner-monologue-20261210-base/inner-monologue/widowx_put_eggplant_in_basket_layout_1_seed_3101_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/inner-monologue-20261210-v3/inner-monologue/widowx_put_eggplant_in_basket_layout_1_seed_3101_success_True.mp4"
+      },
+      {
+        "layout": 8,
+        "env_seed": 3108,
+        "improved": false,
+        "before": "/path/to/existing-widowx-project/results/inner-monologue-20261210-base/inner-monologue/widowx_put_eggplant_in_basket_layout_8_seed_3108_success_True.mp4",
+        "after": "/path/to/existing-widowx-project/results/inner-monologue-20261210-v3/inner-monologue/widowx_put_eggplant_in_basket_layout_8_seed_3108_success_False.mp4"
+      }
+    ]
+  },
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "inner-monologue-20261210-base/inner-monologue",
+    "candidate": "openvla-agent-repair-20261210-base-rb/vision-rynnbrain",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "inner-monologue-20261210-base/inner-monologue",
+    "candidate": "openvla-agent-repair-20261210-v3-rb/vision-rynnbrain",
+    "improved": 2,
+    "regressed": 1,
+    "changed_layouts": [
+      {
+        "layout": 1,
+        "env_seed": 3101,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/inner-monologue-20261210-base/inner-monologue/widowx_put_eggplant_in_basket_layout_1_seed_3101_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/openvla-agent-repair-20261210-v3-rb/vision-rynnbrain/widowx_put_eggplant_in_basket_layout_1_seed_3101_success_True.mp4"
+      },
+      {
+        "layout": 8,
+        "env_seed": 3108,
+        "improved": false,
+        "before": "/path/to/existing-widowx-project/results/inner-monologue-20261210-base/inner-monologue/widowx_put_eggplant_in_basket_layout_8_seed_3108_success_True.mp4",
+        "after": "/path/to/existing-widowx-project/results/openvla-agent-repair-20261210-v3-rb/vision-rynnbrain/widowx_put_eggplant_in_basket_layout_8_seed_3108_success_False.mp4"
+      },
+      {
+        "layout": 15,
+        "env_seed": 3115,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/inner-monologue-20261210-base/inner-monologue/widowx_put_eggplant_in_basket_layout_15_seed_3115_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/openvla-agent-repair-20261210-v3-rb/vision-rynnbrain/widowx_put_eggplant_in_basket_layout_15_seed_3115_success_True.mp4"
+      }
+    ]
+  },
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "inner-monologue-20261210-v3-direct/direct",
+    "candidate": "inner-monologue-20261210-v3/inner-monologue",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "inner-monologue-20261210-v3-direct/direct",
+    "candidate": "openvla-agent-repair-20261210-base-rb/vision-rynnbrain",
+    "improved": 1,
+    "regressed": 1,
+    "changed_layouts": [
+      {
+        "layout": 1,
+        "env_seed": 3101,
+        "improved": false,
+        "before": "/path/to/existing-widowx-project/results/inner-monologue-20261210-v3-direct/direct/widowx_put_eggplant_in_basket_layout_1_seed_3101_success_True.mp4",
+        "after": "/path/to/existing-widowx-project/results/openvla-agent-repair-20261210-base-rb/vision-rynnbrain/widowx_put_eggplant_in_basket_layout_1_seed_3101_success_False.mp4"
+      },
+      {
+        "layout": 8,
+        "env_seed": 3108,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/inner-monologue-20261210-v3-direct/direct/widowx_put_eggplant_in_basket_layout_8_seed_3108_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/openvla-agent-repair-20261210-base-rb/vision-rynnbrain/widowx_put_eggplant_in_basket_layout_8_seed_3108_success_True.mp4"
+      }
+    ]
+  },
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "inner-monologue-20261210-v3-direct/direct",
+    "candidate": "openvla-agent-repair-20261210-v3-rb/vision-rynnbrain",
+    "improved": 1,
+    "regressed": 0,
+    "changed_layouts": [
+      {
+        "layout": 15,
+        "env_seed": 3115,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/inner-monologue-20261210-v3-direct/direct/widowx_put_eggplant_in_basket_layout_15_seed_3115_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/openvla-agent-repair-20261210-v3-rb/vision-rynnbrain/widowx_put_eggplant_in_basket_layout_15_seed_3115_success_True.mp4"
+      }
+    ]
+  },
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "inner-monologue-20261210-v3/inner-monologue",
+    "candidate": "openvla-agent-repair-20261210-base-rb/vision-rynnbrain",
+    "improved": 1,
+    "regressed": 1,
+    "changed_layouts": [
+      {
+        "layout": 1,
+        "env_seed": 3101,
+        "improved": false,
+        "before": "/path/to/existing-widowx-project/results/inner-monologue-20261210-v3/inner-monologue/widowx_put_eggplant_in_basket_layout_1_seed_3101_success_True.mp4",
+        "after": "/path/to/existing-widowx-project/results/openvla-agent-repair-20261210-base-rb/vision-rynnbrain/widowx_put_eggplant_in_basket_layout_1_seed_3101_success_False.mp4"
+      },
+      {
+        "layout": 8,
+        "env_seed": 3108,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/inner-monologue-20261210-v3/inner-monologue/widowx_put_eggplant_in_basket_layout_8_seed_3108_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/openvla-agent-repair-20261210-base-rb/vision-rynnbrain/widowx_put_eggplant_in_basket_layout_8_seed_3108_success_True.mp4"
+      }
+    ]
+  },
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "inner-monologue-20261210-v3/inner-monologue",
+    "candidate": "openvla-agent-repair-20261210-v3-rb/vision-rynnbrain",
+    "improved": 1,
+    "regressed": 0,
+    "changed_layouts": [
+      {
+        "layout": 15,
+        "env_seed": 3115,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/inner-monologue-20261210-v3/inner-monologue/widowx_put_eggplant_in_basket_layout_15_seed_3115_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/openvla-agent-repair-20261210-v3-rb/vision-rynnbrain/widowx_put_eggplant_in_basket_layout_15_seed_3115_success_True.mp4"
+      }
+    ]
+  },
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "openvla-agent-repair-20261210-base-rb/vision-rynnbrain",
+    "candidate": "openvla-agent-repair-20261210-v3-rb/vision-rynnbrain",
+    "improved": 2,
+    "regressed": 1,
+    "changed_layouts": [
+      {
+        "layout": 1,
+        "env_seed": 3101,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/openvla-agent-repair-20261210-base-rb/vision-rynnbrain/widowx_put_eggplant_in_basket_layout_1_seed_3101_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/openvla-agent-repair-20261210-v3-rb/vision-rynnbrain/widowx_put_eggplant_in_basket_layout_1_seed_3101_success_True.mp4"
+      },
+      {
+        "layout": 8,
+        "env_seed": 3108,
+        "improved": false,
+        "before": "/path/to/existing-widowx-project/results/openvla-agent-repair-20261210-base-rb/vision-rynnbrain/widowx_put_eggplant_in_basket_layout_8_seed_3108_success_True.mp4",
+        "after": "/path/to/existing-widowx-project/results/openvla-agent-repair-20261210-v3-rb/vision-rynnbrain/widowx_put_eggplant_in_basket_layout_8_seed_3108_success_False.mp4"
+      },
+      {
+        "layout": 15,
+        "env_seed": 3115,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/openvla-agent-repair-20261210-base-rb/vision-rynnbrain/widowx_put_eggplant_in_basket_layout_15_seed_3115_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/openvla-agent-repair-20261210-v3-rb/vision-rynnbrain/widowx_put_eggplant_in_basket_layout_15_seed_3115_success_True.mp4"
+      }
+    ]
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "inner-monologue-20261210-base-direct/direct",
+    "candidate": "inner-monologue-20261210-base/inner-monologue",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "inner-monologue-20261210-base-direct/direct",
+    "candidate": "inner-monologue-20261210-v3-direct/direct",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "inner-monologue-20261210-base-direct/direct",
+    "candidate": "inner-monologue-20261210-v3/inner-monologue",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "inner-monologue-20261210-base-direct/direct",
+    "candidate": "openvla-agent-repair-20261210-base-rb/vision-rynnbrain",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "inner-monologue-20261210-base-direct/direct",
+    "candidate": "openvla-agent-repair-20261210-v3-rb/vision-rynnbrain",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "inner-monologue-20261210-base/inner-monologue",
+    "candidate": "inner-monologue-20261210-v3-direct/direct",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "inner-monologue-20261210-base/inner-monologue",
+    "candidate": "inner-monologue-20261210-v3/inner-monologue",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "inner-monologue-20261210-base/inner-monologue",
+    "candidate": "openvla-agent-repair-20261210-base-rb/vision-rynnbrain",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "inner-monologue-20261210-base/inner-monologue",
+    "candidate": "openvla-agent-repair-20261210-v3-rb/vision-rynnbrain",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "inner-monologue-20261210-v3-direct/direct",
+    "candidate": "inner-monologue-20261210-v3/inner-monologue",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "inner-monologue-20261210-v3-direct/direct",
+    "candidate": "openvla-agent-repair-20261210-base-rb/vision-rynnbrain",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "inner-monologue-20261210-v3-direct/direct",
+    "candidate": "openvla-agent-repair-20261210-v3-rb/vision-rynnbrain",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "inner-monologue-20261210-v3/inner-monologue",
+    "candidate": "openvla-agent-repair-20261210-base-rb/vision-rynnbrain",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "inner-monologue-20261210-v3/inner-monologue",
+    "candidate": "openvla-agent-repair-20261210-v3-rb/vision-rynnbrain",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "openvla-agent-repair-20261210-base-rb/vision-rynnbrain",
+    "candidate": "openvla-agent-repair-20261210-v3-rb/vision-rynnbrain",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  }
+]

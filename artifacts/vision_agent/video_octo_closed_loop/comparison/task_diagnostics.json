@@ -1,0 +1,2014 @@
+{
+  "cross_model_initial_match": true,
+  "max_pre_switch_delta": 0.0,
+  "metrics": [
+    {
+      "task": "widowx_put_eggplant_in_basket",
+      "mode": "direct",
+      "completes": 4,
+      "grasp": 6,
+      "sustained": 5,
+      "held_failed": 1,
+      "feedback_calls": 0,
+      "false_high": 0,
+      "true_high": 0,
+      "median_action_ms": 204.91,
+      "mean_vision_s": 0.0,
+      "task_first_episode_s": 16.789988
+    },
+    {
+      "task": "widowx_put_eggplant_in_basket",
+      "mode": "vision-roboprogress",
+      "completes": 0,
+      "grasp": 6,
+      "sustained": 2,
+      "held_failed": 2,
+      "feedback_calls": 18,
+      "false_high": 1,
+      "true_high": 12,
+      "median_action_ms": 202.52,
+      "mean_vision_s": 0.719,
+      "task_first_episode_s": 15.615188
+    },
+    {
+      "task": "widowx_put_eggplant_in_basket",
+      "mode": "vision-rynnbrain",
+      "completes": 0,
+      "grasp": 6,
+      "sustained": 2,
+      "held_failed": 2,
+      "feedback_calls": 18,
+      "false_high": 4,
+      "true_high": 12,
+      "median_action_ms": 192.83,
+      "mean_vision_s": 0.189,
+      "task_first_episode_s": 14.728461
+    },
+    {
+      "task": "widowx_spoon_on_towel",
+      "mode": "direct",
+      "completes": 0,
+      "grasp": 1,
+      "sustained": 0,
+      "held_failed": 0,
+      "feedback_calls": 0,
+      "false_high": 0,
+      "true_high": 0,
+      "median_action_ms": 198.4,
+      "mean_vision_s": 0.0,
+      "task_first_episode_s": 29.188501
+    },
+    {
+      "task": "widowx_spoon_on_towel",
+      "mode": "vision-roboprogress",
+      "completes": 0,
+      "grasp": 0,
+      "sustained": 0,
+      "held_failed": 0,
+      "feedback_calls": 104,
+      "false_high": 26,
+      "true_high": 0,
+      "median_action_ms": 202.09,
+      "mean_vision_s": 4.189,
+      "task_first_episode_s": 34.799387
+    },
+    {
+      "task": "widowx_spoon_on_towel",
+      "mode": "vision-rynnbrain",
+      "completes": 0,
+      "grasp": 0,
+      "sustained": 0,
+      "held_failed": 0,
+      "feedback_calls": 103,
+      "false_high": 93,
+      "true_high": 0,
+      "median_action_ms": 192.22,
+      "mean_vision_s": 1.146,
+      "task_first_episode_s": 30.024386
+    }
+  ],
+  "cases": [
+    {
+      "task": "widowx_put_eggplant_in_basket",
+      "layout": 1,
+      "env_seed": 3101,
+      "max_raw_action_delta_before_switch": 0.0,
+      "outcomes": {
+        "direct": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [],
+          "rollout_seconds": 16.789988,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-direct/direct/widowx_put_eggplant_in_basket_layout_1_seed_3101_success_False.mp4"
+        },
+        "vision-roboprogress": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [
+            {
+              "step": 18,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 28,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 36,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 46,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            }
+          ],
+          "rollout_seconds": 15.615188,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-roboprogress/vision-roboprogress/widowx_put_eggplant_in_basket_layout_1_seed_3101_success_False.mp4"
+        },
+        "vision-rynnbrain": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [
+            {
+              "step": 18,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 28,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 36,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 46,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            }
+          ],
+          "rollout_seconds": 14.728461,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-rynnbrain/vision-rynnbrain/widowx_put_eggplant_in_basket_layout_1_seed_3101_success_False.mp4"
+        }
+      }
+    },
+    {
+      "task": "widowx_put_eggplant_in_basket",
+      "layout": 2,
+      "env_seed": 3102,
+      "max_raw_action_delta_before_switch": 0.0,
+      "outcomes": {
+        "direct": {
+          "success": true,
+          "control_steps": 56,
+          "first_grasp": 40,
+          "first_sustained_grasp": 44,
+          "stage_changes": [],
+          "rollout_seconds": 16.577389,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-direct/direct/widowx_put_eggplant_in_basket_layout_2_seed_3102_success_True.mp4"
+        },
+        "vision-roboprogress": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": 39,
+          "first_sustained_grasp": 54,
+          "stage_changes": [
+            {
+              "step": 18,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 28,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 36,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 46,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 54,
+              "skill": "place",
+              "reason": "grasp_confirmed",
+              "grasp_before": true
+            }
+          ],
+          "rollout_seconds": 18.88583,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-roboprogress/vision-roboprogress/widowx_put_eggplant_in_basket_layout_2_seed_3102_success_False.mp4"
+        },
+        "vision-rynnbrain": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": 39,
+          "first_sustained_grasp": 54,
+          "stage_changes": [
+            {
+              "step": 18,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 28,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 36,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 46,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 54,
+              "skill": "place",
+              "reason": "grasp_confirmed",
+              "grasp_before": true
+            }
+          ],
+          "rollout_seconds": 16.976527,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-rynnbrain/vision-rynnbrain/widowx_put_eggplant_in_basket_layout_2_seed_3102_success_False.mp4"
+        }
+      }
+    },
+    {
+      "task": "widowx_put_eggplant_in_basket",
+      "layout": 6,
+      "env_seed": 3106,
+      "max_raw_action_delta_before_switch": 0.0,
+      "outcomes": {
+        "direct": {
+          "success": true,
+          "control_steps": 40,
+          "first_grasp": 25,
+          "first_sustained_grasp": 29,
+          "stage_changes": [],
+          "rollout_seconds": 11.812406,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-direct/direct/widowx_put_eggplant_in_basket_layout_6_seed_3106_success_True.mp4"
+        },
+        "vision-roboprogress": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": 51,
+          "first_sustained_grasp": 55,
+          "stage_changes": [
+            {
+              "step": 18,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 28,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 36,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 46,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 54,
+              "skill": "place",
+              "reason": "grasp_confirmed",
+              "grasp_before": true
+            },
+            {
+              "step": 58,
+              "skill": "full",
+              "reason": "grasp_lost",
+              "grasp_before": true
+            }
+          ],
+          "rollout_seconds": 16.579655,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-roboprogress/vision-roboprogress/widowx_put_eggplant_in_basket_layout_6_seed_3106_success_False.mp4"
+        },
+        "vision-rynnbrain": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": 51,
+          "first_sustained_grasp": 55,
+          "stage_changes": [
+            {
+              "step": 18,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 28,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 36,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 46,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 54,
+              "skill": "place",
+              "reason": "grasp_confirmed",
+              "grasp_before": true
+            },
+            {
+              "step": 58,
+              "skill": "full",
+              "reason": "grasp_lost",
+              "grasp_before": true
+            }
+          ],
+          "rollout_seconds": 14.9933,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-rynnbrain/vision-rynnbrain/widowx_put_eggplant_in_basket_layout_6_seed_3106_success_False.mp4"
+        }
+      }
+    },
+    {
+      "task": "widowx_put_eggplant_in_basket",
+      "layout": 8,
+      "env_seed": 3108,
+      "max_raw_action_delta_before_switch": 0.0,
+      "outcomes": {
+        "direct": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": 31,
+          "first_sustained_grasp": null,
+          "stage_changes": [],
+          "rollout_seconds": 17.508183,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-direct/direct/widowx_put_eggplant_in_basket_layout_8_seed_3108_success_False.mp4"
+        },
+        "vision-roboprogress": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [
+            {
+              "step": 18,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 28,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 36,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 46,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            }
+          ],
+          "rollout_seconds": 15.389919,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-roboprogress/vision-roboprogress/widowx_put_eggplant_in_basket_layout_8_seed_3108_success_False.mp4"
+        },
+        "vision-rynnbrain": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [
+            {
+              "step": 18,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 28,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 36,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 46,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            }
+          ],
+          "rollout_seconds": 14.941708,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-rynnbrain/vision-rynnbrain/widowx_put_eggplant_in_basket_layout_8_seed_3108_success_False.mp4"
+        }
+      }
+    },
+    {
+      "task": "widowx_put_eggplant_in_basket",
+      "layout": 10,
+      "env_seed": 3110,
+      "max_raw_action_delta_before_switch": 0.0,
+      "outcomes": {
+        "direct": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [],
+          "rollout_seconds": 17.169666,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-direct/direct/widowx_put_eggplant_in_basket_layout_10_seed_3110_success_False.mp4"
+        },
+        "vision-roboprogress": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [
+            {
+              "step": 18,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 28,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 36,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 46,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            }
+          ],
+          "rollout_seconds": 17.346412,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-roboprogress/vision-roboprogress/widowx_put_eggplant_in_basket_layout_10_seed_3110_success_False.mp4"
+        },
+        "vision-rynnbrain": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [
+            {
+              "step": 18,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 28,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 36,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 46,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            }
+          ],
+          "rollout_seconds": 16.680872,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-rynnbrain/vision-rynnbrain/widowx_put_eggplant_in_basket_layout_10_seed_3110_success_False.mp4"
+        }
+      }
+    },
+    {
+      "task": "widowx_put_eggplant_in_basket",
+      "layout": 13,
+      "env_seed": 3113,
+      "max_raw_action_delta_before_switch": 0.0,
+      "outcomes": {
+        "direct": {
+          "success": true,
+          "control_steps": 34,
+          "first_grasp": 17,
+          "first_sustained_grasp": 21,
+          "stage_changes": [],
+          "rollout_seconds": 10.20774,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-direct/direct/widowx_put_eggplant_in_basket_layout_13_seed_3113_success_True.mp4"
+        },
+        "vision-roboprogress": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": 17,
+          "first_sustained_grasp": null,
+          "stage_changes": [
+            {
+              "step": 18,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": true
+            },
+            {
+              "step": 28,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 36,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 46,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            }
+          ],
+          "rollout_seconds": 16.667374,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-roboprogress/vision-roboprogress/widowx_put_eggplant_in_basket_layout_13_seed_3113_success_False.mp4"
+        },
+        "vision-rynnbrain": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": 17,
+          "first_sustained_grasp": null,
+          "stage_changes": [
+            {
+              "step": 18,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": true
+            },
+            {
+              "step": 28,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 36,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 46,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            }
+          ],
+          "rollout_seconds": 15.594654,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-rynnbrain/vision-rynnbrain/widowx_put_eggplant_in_basket_layout_13_seed_3113_success_False.mp4"
+        }
+      }
+    },
+    {
+      "task": "widowx_put_eggplant_in_basket",
+      "layout": 15,
+      "env_seed": 3115,
+      "max_raw_action_delta_before_switch": 0.0,
+      "outcomes": {
+        "direct": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [],
+          "rollout_seconds": 17.798131,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-direct/direct/widowx_put_eggplant_in_basket_layout_15_seed_3115_success_False.mp4"
+        },
+        "vision-roboprogress": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": 27,
+          "first_sustained_grasp": null,
+          "stage_changes": [
+            {
+              "step": 18,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 28,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": true
+            },
+            {
+              "step": 30,
+              "skill": "place",
+              "reason": "grasp_confirmed",
+              "grasp_before": true
+            },
+            {
+              "step": 34,
+              "skill": "grasp",
+              "reason": "grasp_lost",
+              "grasp_before": false
+            },
+            {
+              "step": 44,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            }
+          ],
+          "rollout_seconds": 15.964069,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-roboprogress/vision-roboprogress/widowx_put_eggplant_in_basket_layout_15_seed_3115_success_False.mp4"
+        },
+        "vision-rynnbrain": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": 27,
+          "first_sustained_grasp": null,
+          "stage_changes": [
+            {
+              "step": 18,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 28,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": true
+            },
+            {
+              "step": 30,
+              "skill": "place",
+              "reason": "grasp_confirmed",
+              "grasp_before": true
+            },
+            {
+              "step": 34,
+              "skill": "grasp",
+              "reason": "grasp_lost",
+              "grasp_before": false
+            },
+            {
+              "step": 44,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            }
+          ],
+          "rollout_seconds": 14.899211,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-rynnbrain/vision-rynnbrain/widowx_put_eggplant_in_basket_layout_15_seed_3115_success_False.mp4"
+        }
+      }
+    },
+    {
+      "task": "widowx_put_eggplant_in_basket",
+      "layout": 17,
+      "env_seed": 3117,
+      "max_raw_action_delta_before_switch": 0.0,
+      "outcomes": {
+        "direct": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": 37,
+          "first_sustained_grasp": 41,
+          "stage_changes": [],
+          "rollout_seconds": 17.488936,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-direct/direct/widowx_put_eggplant_in_basket_layout_17_seed_3117_success_False.mp4"
+        },
+        "vision-roboprogress": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [
+            {
+              "step": 18,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 28,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 36,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 46,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            }
+          ],
+          "rollout_seconds": 16.247315,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-roboprogress/vision-roboprogress/widowx_put_eggplant_in_basket_layout_17_seed_3117_success_False.mp4"
+        },
+        "vision-rynnbrain": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [
+            {
+              "step": 18,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 28,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 36,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 46,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            }
+          ],
+          "rollout_seconds": 15.233635,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-rynnbrain/vision-rynnbrain/widowx_put_eggplant_in_basket_layout_17_seed_3117_success_False.mp4"
+        }
+      }
+    },
+    {
+      "task": "widowx_put_eggplant_in_basket",
+      "layout": 18,
+      "env_seed": 3118,
+      "max_raw_action_delta_before_switch": 0.0,
+      "outcomes": {
+        "direct": {
+          "success": true,
+          "control_steps": 57,
+          "first_grasp": 40,
+          "first_sustained_grasp": 44,
+          "stage_changes": [],
+          "rollout_seconds": 16.476946,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-direct/direct/widowx_put_eggplant_in_basket_layout_18_seed_3118_success_True.mp4"
+        },
+        "vision-roboprogress": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": 36,
+          "first_sustained_grasp": null,
+          "stage_changes": [
+            {
+              "step": 18,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 28,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 36,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 40,
+              "skill": "place",
+              "reason": "grasp_confirmed",
+              "grasp_before": true
+            },
+            {
+              "step": 50,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            }
+          ],
+          "rollout_seconds": 19.816933,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-roboprogress/vision-roboprogress/widowx_put_eggplant_in_basket_layout_18_seed_3118_success_False.mp4"
+        },
+        "vision-rynnbrain": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": 36,
+          "first_sustained_grasp": null,
+          "stage_changes": [
+            {
+              "step": 18,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 28,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 36,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 40,
+              "skill": "place",
+              "reason": "grasp_confirmed",
+              "grasp_before": true
+            },
+            {
+              "step": 50,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            }
+          ],
+          "rollout_seconds": 17.310358,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-rynnbrain/vision-rynnbrain/widowx_put_eggplant_in_basket_layout_18_seed_3118_success_False.mp4"
+        }
+      }
+    },
+    {
+      "task": "widowx_put_eggplant_in_basket",
+      "layout": 23,
+      "env_seed": 3123,
+      "max_raw_action_delta_before_switch": 0.0,
+      "outcomes": {
+        "direct": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [],
+          "rollout_seconds": 17.437615,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-direct/direct/widowx_put_eggplant_in_basket_layout_23_seed_3123_success_False.mp4"
+        },
+        "vision-roboprogress": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": 59,
+          "first_sustained_grasp": null,
+          "stage_changes": [
+            {
+              "step": 18,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 28,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 36,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 46,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            }
+          ],
+          "rollout_seconds": 15.286556,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-roboprogress/vision-roboprogress/widowx_put_eggplant_in_basket_layout_23_seed_3123_success_False.mp4"
+        },
+        "vision-rynnbrain": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": 59,
+          "first_sustained_grasp": null,
+          "stage_changes": [
+            {
+              "step": 18,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 28,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 36,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 46,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            }
+          ],
+          "rollout_seconds": 14.909113,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-rynnbrain/vision-rynnbrain/widowx_put_eggplant_in_basket_layout_23_seed_3123_success_False.mp4"
+        }
+      }
+    },
+    {
+      "task": "widowx_spoon_on_towel",
+      "layout": 2,
+      "env_seed": 3002,
+      "max_raw_action_delta_before_switch": 0.0,
+      "outcomes": {
+        "direct": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [],
+          "rollout_seconds": 29.188501,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-direct/direct/widowx_spoon_on_towel_layout_2_seed_3002_success_False.mp4"
+        },
+        "vision-roboprogress": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [
+            {
+              "step": 17,
+              "skill": "grasp",
+              "reason": "empty_after_close",
+              "grasp_before": false
+            },
+            {
+              "step": 20,
+              "skill": "place",
+              "reason": "grasp_confirmed",
+              "grasp_before": false
+            },
+            {
+              "step": 24,
+              "skill": "grasp",
+              "reason": "grasp_lost",
+              "grasp_before": false
+            },
+            {
+              "step": 34,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            }
+          ],
+          "rollout_seconds": 34.799387,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-roboprogress/vision-roboprogress/widowx_spoon_on_towel_layout_2_seed_3002_success_False.mp4"
+        },
+        "vision-rynnbrain": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [
+            {
+              "step": 16,
+              "skill": "place",
+              "reason": "grasp_confirmed",
+              "grasp_before": false
+            },
+            {
+              "step": 26,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 28,
+              "skill": "grasp",
+              "reason": "grasp_lost",
+              "grasp_before": false
+            },
+            {
+              "step": 38,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 46,
+              "skill": "place",
+              "reason": "grasp_confirmed",
+              "grasp_before": false
+            },
+            {
+              "step": 56,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            }
+          ],
+          "rollout_seconds": 30.024386,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-rynnbrain/vision-rynnbrain/widowx_spoon_on_towel_layout_2_seed_3002_success_False.mp4"
+        }
+      }
+    },
+    {
+      "task": "widowx_spoon_on_towel",
+      "layout": 3,
+      "env_seed": 3003,
+      "max_raw_action_delta_before_switch": 0.0,
+      "outcomes": {
+        "direct": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [],
+          "rollout_seconds": 15.964868,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-direct/direct/widowx_spoon_on_towel_layout_3_seed_3003_success_False.mp4"
+        },
+        "vision-roboprogress": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [
+            {
+              "step": 18,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 28,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 28,
+              "skill": "grasp",
+              "reason": "empty_after_close",
+              "grasp_before": false
+            },
+            {
+              "step": 38,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            }
+          ],
+          "rollout_seconds": 19.968469,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-roboprogress/vision-roboprogress/widowx_spoon_on_towel_layout_3_seed_3003_success_False.mp4"
+        },
+        "vision-rynnbrain": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [
+            {
+              "step": 18,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 24,
+              "skill": "place",
+              "reason": "grasp_confirmed",
+              "grasp_before": false
+            },
+            {
+              "step": 34,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 42,
+              "skill": "grasp",
+              "reason": "grasp_lost",
+              "grasp_before": false
+            },
+            {
+              "step": 52,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 56,
+              "skill": "place",
+              "reason": "grasp_confirmed",
+              "grasp_before": false
+            }
+          ],
+          "rollout_seconds": 15.604463,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-rynnbrain/vision-rynnbrain/widowx_spoon_on_towel_layout_3_seed_3003_success_False.mp4"
+        }
+      }
+    },
+    {
+      "task": "widowx_spoon_on_towel",
+      "layout": 5,
+      "env_seed": 3005,
+      "max_raw_action_delta_before_switch": 0.0,
+      "outcomes": {
+        "direct": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [],
+          "rollout_seconds": 16.956414,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-direct/direct/widowx_spoon_on_towel_layout_5_seed_3005_success_False.mp4"
+        },
+        "vision-roboprogress": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [
+            {
+              "step": 18,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 28,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 28,
+              "skill": "grasp",
+              "reason": "empty_after_close",
+              "grasp_before": false
+            },
+            {
+              "step": 38,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            }
+          ],
+          "rollout_seconds": 22.135726,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-roboprogress/vision-roboprogress/widowx_spoon_on_towel_layout_5_seed_3005_success_False.mp4"
+        },
+        "vision-rynnbrain": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [
+            {
+              "step": 18,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 24,
+              "skill": "place",
+              "reason": "grasp_confirmed",
+              "grasp_before": false
+            },
+            {
+              "step": 34,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 42,
+              "skill": "place",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 52,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            }
+          ],
+          "rollout_seconds": 16.374036,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-rynnbrain/vision-rynnbrain/widowx_spoon_on_towel_layout_5_seed_3005_success_False.mp4"
+        }
+      }
+    },
+    {
+      "task": "widowx_spoon_on_towel",
+      "layout": 8,
+      "env_seed": 3008,
+      "max_raw_action_delta_before_switch": 0.0,
+      "outcomes": {
+        "direct": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [],
+          "rollout_seconds": 16.791884,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-direct/direct/widowx_spoon_on_towel_layout_8_seed_3008_success_False.mp4"
+        },
+        "vision-roboprogress": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [
+            {
+              "step": 16,
+              "skill": "grasp",
+              "reason": "empty_after_close",
+              "grasp_before": false
+            },
+            {
+              "step": 26,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 33,
+              "skill": "grasp",
+              "reason": "empty_after_close",
+              "grasp_before": false
+            },
+            {
+              "step": 43,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 52,
+              "skill": "place",
+              "reason": "grasp_confirmed",
+              "grasp_before": false
+            },
+            {
+              "step": 58,
+              "skill": "full",
+              "reason": "grasp_lost",
+              "grasp_before": false
+            }
+          ],
+          "rollout_seconds": 18.261438,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-roboprogress/vision-roboprogress/widowx_spoon_on_towel_layout_8_seed_3008_success_False.mp4"
+        },
+        "vision-rynnbrain": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [
+            {
+              "step": 16,
+              "skill": "grasp",
+              "reason": "empty_after_close",
+              "grasp_before": false
+            },
+            {
+              "step": 26,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 32,
+              "skill": "place",
+              "reason": "grasp_confirmed",
+              "grasp_before": false
+            },
+            {
+              "step": 42,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 42,
+              "skill": "grasp",
+              "reason": "grasp_lost",
+              "grasp_before": false
+            },
+            {
+              "step": 52,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            }
+          ],
+          "rollout_seconds": 14.758295,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-rynnbrain/vision-rynnbrain/widowx_spoon_on_towel_layout_8_seed_3008_success_False.mp4"
+        }
+      }
+    },
+    {
+      "task": "widowx_spoon_on_towel",
+      "layout": 9,
+      "env_seed": 3009,
+      "max_raw_action_delta_before_switch": 0.0,
+      "outcomes": {
+        "direct": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [],
+          "rollout_seconds": 15.975224,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-direct/direct/widowx_spoon_on_towel_layout_9_seed_3009_success_False.mp4"
+        },
+        "vision-roboprogress": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [
+            {
+              "step": 18,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 28,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 36,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 46,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            }
+          ],
+          "rollout_seconds": 18.064337,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-roboprogress/vision-roboprogress/widowx_spoon_on_towel_layout_9_seed_3009_success_False.mp4"
+        },
+        "vision-rynnbrain": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [
+            {
+              "step": 18,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 28,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 36,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 46,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 50,
+              "skill": "place",
+              "reason": "grasp_confirmed",
+              "grasp_before": false
+            }
+          ],
+          "rollout_seconds": 14.796687,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-rynnbrain/vision-rynnbrain/widowx_spoon_on_towel_layout_9_seed_3009_success_False.mp4"
+        }
+      }
+    },
+    {
+      "task": "widowx_spoon_on_towel",
+      "layout": 10,
+      "env_seed": 3010,
+      "max_raw_action_delta_before_switch": 0.0,
+      "outcomes": {
+        "direct": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [],
+          "rollout_seconds": 16.672627,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-direct/direct/widowx_spoon_on_towel_layout_10_seed_3010_success_False.mp4"
+        },
+        "vision-roboprogress": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [
+            {
+              "step": 15,
+              "skill": "grasp",
+              "reason": "empty_after_close",
+              "grasp_before": false
+            },
+            {
+              "step": 16,
+              "skill": "place",
+              "reason": "grasp_confirmed",
+              "grasp_before": false
+            },
+            {
+              "step": 26,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 26,
+              "skill": "grasp",
+              "reason": "grasp_lost",
+              "grasp_before": false
+            },
+            {
+              "step": 36,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            }
+          ],
+          "rollout_seconds": 19.269713,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-roboprogress/vision-roboprogress/widowx_spoon_on_towel_layout_10_seed_3010_success_False.mp4"
+        },
+        "vision-rynnbrain": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [
+            {
+              "step": 14,
+              "skill": "place",
+              "reason": "grasp_confirmed",
+              "grasp_before": false
+            },
+            {
+              "step": 24,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 28,
+              "skill": "grasp",
+              "reason": "grasp_lost",
+              "grasp_before": false
+            },
+            {
+              "step": 38,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 46,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 56,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            }
+          ],
+          "rollout_seconds": 15.12575,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-rynnbrain/vision-rynnbrain/widowx_spoon_on_towel_layout_10_seed_3010_success_False.mp4"
+        }
+      }
+    },
+    {
+      "task": "widowx_spoon_on_towel",
+      "layout": 11,
+      "env_seed": 3011,
+      "max_raw_action_delta_before_switch": 0.0,
+      "outcomes": {
+        "direct": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [],
+          "rollout_seconds": 16.063555,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-direct/direct/widowx_spoon_on_towel_layout_11_seed_3011_success_False.mp4"
+        },
+        "vision-roboprogress": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [
+            {
+              "step": 18,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 28,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 36,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 46,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 56,
+              "skill": "place",
+              "reason": "grasp_confirmed",
+              "grasp_before": false
+            }
+          ],
+          "rollout_seconds": 19.526468,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-roboprogress/vision-roboprogress/widowx_spoon_on_towel_layout_11_seed_3011_success_False.mp4"
+        },
+        "vision-rynnbrain": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [
+            {
+              "step": 18,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 28,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 36,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 46,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 46,
+              "skill": "place",
+              "reason": "grasp_confirmed",
+              "grasp_before": false
+            },
+            {
+              "step": 56,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            }
+          ],
+          "rollout_seconds": 15.517377,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-rynnbrain/vision-rynnbrain/widowx_spoon_on_towel_layout_11_seed_3011_success_False.mp4"
+        }
+      }
+    },
+    {
+      "task": "widowx_spoon_on_towel",
+      "layout": 12,
+      "env_seed": 3012,
+      "max_raw_action_delta_before_switch": 0.0,
+      "outcomes": {
+        "direct": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": 57,
+          "first_sustained_grasp": null,
+          "stage_changes": [],
+          "rollout_seconds": 16.12913,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-direct/direct/widowx_spoon_on_towel_layout_12_seed_3012_success_False.mp4"
+        },
+        "vision-roboprogress": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [
+            {
+              "step": 18,
+              "skill": "place",
+              "reason": "grasp_confirmed",
+              "grasp_before": false
+            },
+            {
+              "step": 22,
+              "skill": "grasp",
+              "reason": "grasp_lost",
+              "grasp_before": false
+            },
+            {
+              "step": 32,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 36,
+              "skill": "place",
+              "reason": "grasp_confirmed",
+              "grasp_before": false
+            },
+            {
+              "step": 40,
+              "skill": "grasp",
+              "reason": "grasp_lost",
+              "grasp_before": false
+            },
+            {
+              "step": 50,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 56,
+              "skill": "place",
+              "reason": "grasp_confirmed",
+              "grasp_before": false
+            }
+          ],
+          "rollout_seconds": 17.4253,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-roboprogress/vision-roboprogress/widowx_spoon_on_towel_layout_12_seed_3012_success_False.mp4"
+        },
+        "vision-rynnbrain": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [
+            {
+              "step": 18,
+              "skill": "place",
+              "reason": "grasp_confirmed",
+              "grasp_before": false
+            },
+            {
+              "step": 22,
+              "skill": "grasp",
+              "reason": "grasp_lost",
+              "grasp_before": false
+            },
+            {
+              "step": 32,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 34,
+              "skill": "place",
+              "reason": "grasp_confirmed",
+              "grasp_before": false
+            },
+            {
+              "step": 44,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 48,
+              "skill": "grasp",
+              "reason": "grasp_lost",
+              "grasp_before": false
+            },
+            {
+              "step": 58,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            }
+          ],
+          "rollout_seconds": 15.647789,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-rynnbrain/vision-rynnbrain/widowx_spoon_on_towel_layout_12_seed_3012_success_False.mp4"
+        }
+      }
+    },
+    {
+      "task": "widowx_spoon_on_towel",
+      "layout": 17,
+      "env_seed": 3017,
+      "max_raw_action_delta_before_switch": 0.0,
+      "outcomes": {
+        "direct": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [],
+          "rollout_seconds": 15.923187,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-direct/direct/widowx_spoon_on_towel_layout_17_seed_3017_success_False.mp4"
+        },
+        "vision-roboprogress": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [
+            {
+              "step": 18,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 28,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 36,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 46,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            }
+          ],
+          "rollout_seconds": 17.640828,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-roboprogress/vision-roboprogress/widowx_spoon_on_towel_layout_17_seed_3017_success_False.mp4"
+        },
+        "vision-rynnbrain": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [
+            {
+              "step": 18,
+              "skill": "grasp",
+              "reason": "feedback_unchanged",
+              "grasp_before": false
+            },
+            {
+              "step": 24,
+              "skill": "place",
+              "reason": "grasp_confirmed",
+              "grasp_before": false
+            },
+            {
+              "step": 28,
+              "skill": "grasp",
+              "reason": "grasp_lost",
+              "grasp_before": false
+            },
+            {
+              "step": 36,
+              "skill": "place",
+              "reason": "grasp_confirmed",
+              "grasp_before": false
+            },
+            {
+              "step": 46,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            }
+          ],
+          "rollout_seconds": 15.179563,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-rynnbrain/vision-rynnbrain/widowx_spoon_on_towel_layout_17_seed_3017_success_False.mp4"
+        }
+      }
+    },
+    {
+      "task": "widowx_spoon_on_towel",
+      "layout": 18,
+      "env_seed": 3018,
+      "max_raw_action_delta_before_switch": 0.0,
+      "outcomes": {
+        "direct": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [],
+          "rollout_seconds": 16.775827,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-direct/direct/widowx_spoon_on_towel_layout_18_seed_3018_success_False.mp4"
+        },
+        "vision-roboprogress": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [
+            {
+              "step": 16,
+              "skill": "place",
+              "reason": "grasp_confirmed",
+              "grasp_before": false
+            },
+            {
+              "step": 26,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 28,
+              "skill": "grasp",
+              "reason": "grasp_lost",
+              "grasp_before": false
+            },
+            {
+              "step": 38,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 46,
+              "skill": "grasp",
+              "reason": "empty_after_close",
+              "grasp_before": false
+            },
+            {
+              "step": 56,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            }
+          ],
+          "rollout_seconds": 18.009781,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-roboprogress/vision-roboprogress/widowx_spoon_on_towel_layout_18_seed_3018_success_False.mp4"
+        },
+        "vision-rynnbrain": {
+          "success": false,
+          "control_steps": 60,
+          "first_grasp": null,
+          "first_sustained_grasp": null,
+          "stage_changes": [
+            {
+              "step": 16,
+              "skill": "place",
+              "reason": "grasp_confirmed",
+              "grasp_before": false
+            },
+            {
+              "step": 26,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 28,
+              "skill": "grasp",
+              "reason": "grasp_lost",
+              "grasp_before": false
+            },
+            {
+              "step": 38,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            },
+            {
+              "step": 46,
+              "skill": "grasp",
+              "reason": "empty_after_close",
+              "grasp_before": false
+            },
+            {
+              "step": 56,
+              "skill": "full",
+              "reason": "skill_window_end",
+              "grasp_before": false
+            }
+          ],
+          "rollout_seconds": 15.280459,
+          "video": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-rynnbrain/vision-rynnbrain/widowx_spoon_on_towel_layout_18_seed_3018_success_False.mp4"
+        }
+      }
+    }
+  ]
+}

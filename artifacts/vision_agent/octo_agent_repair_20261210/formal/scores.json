@@ -1,0 +1,10 @@
+{
+  "octo-agent-repair-20261210-direct/direct": 20.0,
+  "octo-agent-20261210-direct/direct": 20.0,
+  "octo-agent-20261210-vision-roboprogress/vision-roboprogress": 0.0,
+  "octo-agent-20261210-vision-rynnbrain/vision-rynnbrain": 0.0,
+  "octo-agent-repair-20261210-rp-no-timer/vision-roboprogress": 10.0,
+  "octo-agent-repair-20261210-rp-guarded/vision-roboprogress": 20.0,
+  "octo-agent-repair-20261210-rp-history/vision-roboprogress": 20.0,
+  "octo-agent-repair-20261210-rb-history/vision-rynnbrain": 20.0
+}

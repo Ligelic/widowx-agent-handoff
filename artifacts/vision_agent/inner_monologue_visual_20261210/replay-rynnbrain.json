@@ -1,0 +1,582 @@
+[
+  {
+    "weights": "base",
+    "task": "widowx_spoon_on_towel",
+    "layout": 8,
+    "step": 20,
+    "candidates": [
+      "full",
+      "place"
+    ],
+    "qwen": "place",
+    "choice": "place",
+    "holding": true,
+    "response": {
+      "skill": "place",
+      "response": "{\"Plan\": [\"place()\"]}",
+      "valid": true,
+      "forced": false,
+      "source": "rynnbrain"
+    }
+  },
+  {
+    "weights": "base",
+    "task": "widowx_spoon_on_towel",
+    "layout": 8,
+    "step": 30,
+    "candidates": [
+      "full",
+      "place"
+    ],
+    "qwen": "full",
+    "choice": "place",
+    "holding": true,
+    "response": {
+      "skill": "place",
+      "response": "{\"Plan\": [\"place()\"]}",
+      "valid": true,
+      "forced": false,
+      "source": "rynnbrain"
+    }
+  },
+  {
+    "weights": "base",
+    "task": "widowx_spoon_on_towel",
+    "layout": 8,
+    "step": 38,
+    "candidates": [
+      "full",
+      "place"
+    ],
+    "qwen": "place",
+    "choice": "place",
+    "holding": true,
+    "response": {
+      "skill": "place",
+      "response": "{\"Plan\": [\"place()\"]}",
+      "valid": true,
+      "forced": false,
+      "source": "rynnbrain"
+    }
+  },
+  {
+    "weights": "base",
+    "task": "widowx_spoon_on_towel",
+    "layout": 8,
+    "step": 48,
+    "candidates": [
+      "full",
+      "place"
+    ],
+    "qwen": "place",
+    "choice": "place",
+    "holding": true,
+    "response": {
+      "skill": "place",
+      "response": "{\"Plan\": [\"place()\"]}",
+      "valid": true,
+      "forced": false,
+      "source": "rynnbrain"
+    }
+  },
+  {
+    "weights": "base",
+    "task": "widowx_spoon_on_towel",
+    "layout": 10,
+    "step": 20,
+    "candidates": [
+      "full",
+      "place"
+    ],
+    "qwen": "place",
+    "choice": "place",
+    "holding": false,
+    "response": {
+      "skill": "place",
+      "response": "{\"Plan\": [\"place()\"]}",
+      "valid": true,
+      "forced": false,
+      "source": "rynnbrain"
+    }
+  },
+  {
+    "weights": "base",
+    "task": "widowx_spoon_on_towel",
+    "layout": 10,
+    "step": 30,
+    "candidates": [
+      "full",
+      "place"
+    ],
+    "qwen": "full",
+    "choice": "place",
+    "holding": true,
+    "response": {
+      "skill": "place",
+      "response": "{\"Plan\": [\"place()\"]}",
+      "valid": true,
+      "forced": false,
+      "source": "rynnbrain"
+    }
+  },
+  {
+    "weights": "base",
+    "task": "widowx_spoon_on_towel",
+    "layout": 10,
+    "step": 38,
+    "candidates": [
+      "full",
+      "place"
+    ],
+    "qwen": "place",
+    "choice": "place",
+    "holding": true,
+    "response": {
+      "skill": "place",
+      "response": "{\"Plan\": [\"place()\"]}",
+      "valid": true,
+      "forced": false,
+      "source": "rynnbrain"
+    }
+  },
+  {
+    "weights": "base",
+    "task": "widowx_spoon_on_towel",
+    "layout": 12,
+    "step": 28,
+    "candidates": [
+      "full",
+      "place"
+    ],
+    "qwen": "place",
+    "choice": "place",
+    "holding": false,
+    "response": {
+      "skill": "place",
+      "response": "{\"Plan\": [\"place()\"]}",
+      "valid": true,
+      "forced": false,
+      "source": "rynnbrain"
+    }
+  },
+  {
+    "weights": "base",
+    "task": "widowx_spoon_on_towel",
+    "layout": 12,
+    "step": 38,
+    "candidates": [
+      "full",
+      "place"
+    ],
+    "qwen": "place",
+    "choice": "place",
+    "holding": false,
+    "response": {
+      "skill": "place",
+      "response": "{\"Plan\": [\"place()\"]}",
+      "valid": true,
+      "forced": false,
+      "source": "rynnbrain"
+    }
+  },
+  {
+    "weights": "base",
+    "task": "widowx_spoon_on_towel",
+    "layout": 12,
+    "step": 46,
+    "candidates": [
+      "full",
+      "grasp"
+    ],
+    "qwen": "grasp",
+    "choice": "grasp",
+    "holding": false,
+    "response": {
+      "skill": "grasp",
+      "response": "{\"Plan\": [\"pick()\"]}",
+      "valid": true,
+      "forced": false,
+      "source": "rynnbrain"
+    }
+  },
+  {
+    "weights": "base",
+    "task": "widowx_put_eggplant_in_basket",
+    "layout": 1,
+    "step": 44,
+    "candidates": [
+      "full",
+      "place"
+    ],
+    "qwen": "full",
+    "choice": "place",
+    "holding": false,
+    "response": {
+      "skill": "place",
+      "response": "{\"Plan\": [\"place()\"]}",
+      "valid": true,
+      "forced": false,
+      "source": "rynnbrain"
+    }
+  },
+  {
+    "weights": "base",
+    "task": "widowx_put_eggplant_in_basket",
+    "layout": 6,
+    "step": 36,
+    "candidates": [
+      "full",
+      "place"
+    ],
+    "qwen": "full",
+    "choice": "place",
+    "holding": true,
+    "response": {
+      "skill": "place",
+      "response": "{\"Plan\": [\"place()\"]}",
+      "valid": true,
+      "forced": false,
+      "source": "rynnbrain"
+    }
+  },
+  {
+    "weights": "base",
+    "task": "widowx_put_eggplant_in_basket",
+    "layout": 6,
+    "step": 44,
+    "candidates": [
+      "full",
+      "place"
+    ],
+    "qwen": "full",
+    "choice": "place",
+    "holding": true,
+    "response": {
+      "skill": "place",
+      "response": "{\"Plan\": [\"place()\"]}",
+      "valid": true,
+      "forced": false,
+      "source": "rynnbrain"
+    }
+  },
+  {
+    "weights": "base",
+    "task": "widowx_put_eggplant_in_basket",
+    "layout": 8,
+    "step": 28,
+    "candidates": [
+      "full",
+      "place"
+    ],
+    "qwen": "full",
+    "choice": "place",
+    "holding": true,
+    "response": {
+      "skill": "place",
+      "response": "{\"Plan\": [\"place()\"]}",
+      "valid": true,
+      "forced": false,
+      "source": "rynnbrain"
+    }
+  },
+  {
+    "weights": "base",
+    "task": "widowx_put_eggplant_in_basket",
+    "layout": 15,
+    "step": 44,
+    "candidates": [
+      "full",
+      "place"
+    ],
+    "qwen": "full",
+    "choice": "place",
+    "holding": false,
+    "response": {
+      "skill": "place",
+      "response": "{\"Plan\": [\"place()\"]}",
+      "valid": true,
+      "forced": false,
+      "source": "rynnbrain"
+    }
+  },
+  {
+    "weights": "v3",
+    "task": "widowx_spoon_on_towel",
+    "layout": 3,
+    "step": 20,
+    "candidates": [
+      "full",
+      "place"
+    ],
+    "qwen": "place",
+    "choice": "place",
+    "holding": false,
+    "response": {
+      "skill": "place",
+      "response": "{\"Plan\": [\"place()\"]}",
+      "valid": true,
+      "forced": false,
+      "source": "rynnbrain"
+    }
+  },
+  {
+    "weights": "v3",
+    "task": "widowx_spoon_on_towel",
+    "layout": 10,
+    "step": 20,
+    "candidates": [
+      "full",
+      "place"
+    ],
+    "qwen": "place",
+    "choice": "place",
+    "holding": true,
+    "response": {
+      "skill": "place",
+      "response": "{\"Plan\": [\"place()\"]}",
+      "valid": true,
+      "forced": false,
+      "source": "rynnbrain"
+    }
+  },
+  {
+    "weights": "v3",
+    "task": "widowx_spoon_on_towel",
+    "layout": 10,
+    "step": 30,
+    "candidates": [
+      "full",
+      "place"
+    ],
+    "qwen": "full",
+    "choice": "place",
+    "holding": false,
+    "response": {
+      "skill": "place",
+      "response": "{\"Plan\": [\"place()\"]}",
+      "valid": true,
+      "forced": false,
+      "source": "rynnbrain"
+    }
+  },
+  {
+    "weights": "v3",
+    "task": "widowx_spoon_on_towel",
+    "layout": 10,
+    "step": 38,
+    "candidates": [
+      "full",
+      "grasp"
+    ],
+    "qwen": "grasp",
+    "choice": "grasp",
+    "holding": false,
+    "response": {
+      "skill": "grasp",
+      "response": "{\"Plan\": [\"pick()\"]}",
+      "valid": true,
+      "forced": false,
+      "source": "rynnbrain"
+    }
+  },
+  {
+    "weights": "v3",
+    "task": "widowx_spoon_on_towel",
+    "layout": 10,
+    "step": 48,
+    "candidates": [
+      "full",
+      "grasp"
+    ],
+    "qwen": "grasp",
+    "choice": "grasp",
+    "holding": false,
+    "response": {
+      "skill": "grasp",
+      "response": "{\"Plan\": [\"pick()\"]}",
+      "valid": true,
+      "forced": false,
+      "source": "rynnbrain"
+    }
+  },
+  {
+    "weights": "v3",
+    "task": "widowx_spoon_on_towel",
+    "layout": 11,
+    "step": 20,
+    "candidates": [
+      "full",
+      "place"
+    ],
+    "qwen": "place",
+    "choice": "place",
+    "holding": true,
+    "response": {
+      "skill": "place",
+      "response": "{\"Plan\": [\"place()\"]}",
+      "valid": true,
+      "forced": false,
+      "source": "rynnbrain"
+    }
+  },
+  {
+    "weights": "v3",
+    "task": "widowx_spoon_on_towel",
+    "layout": 11,
+    "step": 30,
+    "candidates": [
+      "full",
+      "place"
+    ],
+    "qwen": "full",
+    "choice": "place",
+    "holding": false,
+    "response": {
+      "skill": "place",
+      "response": "{\"Plan\": [\"place()\"]}",
+      "valid": true,
+      "forced": false,
+      "source": "rynnbrain"
+    }
+  },
+  {
+    "weights": "v3",
+    "task": "widowx_spoon_on_towel",
+    "layout": 11,
+    "step": 46,
+    "candidates": [
+      "full",
+      "place"
+    ],
+    "qwen": "place",
+    "choice": "place",
+    "holding": true,
+    "response": {
+      "skill": "place",
+      "response": "{\"Plan\": [\"place()\"]}",
+      "valid": true,
+      "forced": false,
+      "source": "rynnbrain"
+    }
+  },
+  {
+    "weights": "v3",
+    "task": "widowx_put_eggplant_in_basket",
+    "layout": 1,
+    "step": 36,
+    "candidates": [
+      "full",
+      "place"
+    ],
+    "qwen": "full",
+    "choice": "place",
+    "holding": true,
+    "response": {
+      "skill": "place",
+      "response": "{\"Plan\": [\"place()\"]}",
+      "valid": true,
+      "forced": false,
+      "source": "rynnbrain"
+    }
+  },
+  {
+    "weights": "v3",
+    "task": "widowx_put_eggplant_in_basket",
+    "layout": 6,
+    "step": 36,
+    "candidates": [
+      "full",
+      "place"
+    ],
+    "qwen": "full",
+    "choice": "place",
+    "holding": true,
+    "response": {
+      "skill": "place",
+      "response": "{\"Plan\": [\"place()\"]}",
+      "valid": true,
+      "forced": false,
+      "source": "rynnbrain"
+    }
+  },
+  {
+    "weights": "v3",
+    "task": "widowx_put_eggplant_in_basket",
+    "layout": 6,
+    "step": 44,
+    "candidates": [
+      "full",
+      "place"
+    ],
+    "qwen": "place",
+    "choice": "place",
+    "holding": true,
+    "response": {
+      "skill": "place",
+      "response": "{\"Plan\": [\"place()\"]}",
+      "valid": true,
+      "forced": false,
+      "source": "rynnbrain"
+    }
+  },
+  {
+    "weights": "v3",
+    "task": "widowx_put_eggplant_in_basket",
+    "layout": 15,
+    "step": 28,
+    "candidates": [
+      "full",
+      "place"
+    ],
+    "qwen": "place",
+    "choice": "place",
+    "holding": true,
+    "response": {
+      "skill": "place",
+      "response": "{\"Plan\": [\"place()\"]}",
+      "valid": true,
+      "forced": false,
+      "source": "rynnbrain"
+    }
+  },
+  {
+    "weights": "v3",
+    "task": "widowx_put_eggplant_in_basket",
+    "layout": 15,
+    "step": 38,
+    "candidates": [
+      "full",
+      "place"
+    ],
+    "qwen": "full",
+    "choice": "place",
+    "holding": true,
+    "response": {
+      "skill": "place",
+      "response": "{\"Plan\": [\"place()\"]}",
+      "valid": true,
+      "forced": false,
+      "source": "rynnbrain"
+    }
+  },
+  {
+    "weights": "v3",
+    "task": "widowx_put_eggplant_in_basket",
+    "layout": 15,
+    "step": 46,
+    "candidates": [
+      "full",
+      "place"
+    ],
+    "qwen": "full",
+    "choice": "place",
+    "holding": true,
+    "response": {
+      "skill": "place",
+      "response": "{\"Plan\": [\"place()\"]}",
+      "valid": true,
+      "forced": false,
+      "source": "rynnbrain"
+    }
+  }
+]

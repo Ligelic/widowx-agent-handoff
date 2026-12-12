@@ -1,0 +1,7 @@
+condition,task,episodes,successes,success_rate,grasp_episodes,sustained_grasp_episodes,successes_after_sustained_grasp,place_switches,place_switches_with_grasp,avg_steps,avg_success_steps,avg_rollout_seconds,avg_action_request_ms,avg_agent_seconds,avg_retries,avg_vision_seconds,avg_planner_seconds,avg_qwen_call_ms,avg_plans,feedback_samples,empty_closed_feedback,false_high_empty_closed
+octo-agent-20261210-direct/direct,widowx_put_eggplant_in_basket,10,4,0.4,6,5,4,0,0,54.7,46.75,15.9267,202.93,0.0,0,0.0,0.0,,0,0,0,0
+octo-agent-20261210-vision-roboprogress/vision-roboprogress,widowx_put_eggplant_in_basket,10,0,0.0,6,2,0,4,4,60,,16.7799,196.67,0.7202,2,0.7188,0.0,,3.3,290,5,1
+octo-agent-20261210-vision-rynnbrain/vision-rynnbrain,widowx_put_eggplant_in_basket,10,0,0.0,6,2,0,4,4,60,,15.6268,187.36,0.19,2,0.1887,0.0,,3.3,290,5,4
+octo-agent-20261210-direct/direct,widowx_spoon_on_towel,10,0,0.0,1,0,0,0,0,60,,17.6441,220.23,0.0,0,0.0,0.0,,0,0,0,0
+octo-agent-20261210-vision-roboprogress/vision-roboprogress,widowx_spoon_on_towel,10,0,0.0,0,0,0,8,0,60,,20.5101,220.09,4.1899,2,4.1885,0.0,,4.4,290,104,26
+octo-agent-20261210-vision-rynnbrain/vision-rynnbrain,widowx_spoon_on_towel,10,0,0.0,0,0,0,15,0,60,,16.8309,209.45,1.1478,1.8,1.1464,0.0,,3.6,290,103,93

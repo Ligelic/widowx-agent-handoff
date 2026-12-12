@@ -1,0 +1,52 @@
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 15.9265, "usage": {"completion_tokens_details": {"reasoning_tokens": 16}, "prompt_tokens": 162, "completion_tokens": 28, "total_tokens": 190}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 7.7684, "usage": {"prompt_tokens": 162, "completion_tokens": 9, "total_tokens": 171}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 8.3508, "usage": {"completion_tokens_details": {"reasoning_tokens": 18}, "prompt_tokens": 162, "completion_tokens": 30, "total_tokens": 192}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 9.5198, "usage": {"completion_tokens_details": {"reasoning_tokens": 26}, "prompt_tokens": 162, "completion_tokens": 38, "total_tokens": 200}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 17.4436, "usage": {"prompt_tokens": 162, "completion_tokens": 10, "total_tokens": 172}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 6.8927, "usage": {"prompt_tokens": 162, "completion_tokens": 9, "total_tokens": 171}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 7.0768, "usage": {"prompt_tokens": 162, "completion_tokens": 10, "total_tokens": 172}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 13.9659, "usage": {"completion_tokens_details": {"reasoning_tokens": 16}, "prompt_tokens": 162, "completion_tokens": 28, "total_tokens": 190}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 8.1971, "usage": {"completion_tokens_details": {"reasoning_tokens": 16}, "prompt_tokens": 161, "completion_tokens": 28, "total_tokens": 189}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 20.6798, "usage": {"prompt_tokens": 162, "completion_tokens": 9, "total_tokens": 171}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 7.9571, "usage": {"completion_tokens_details": {"reasoning_tokens": 16}, "prompt_tokens": 161, "completion_tokens": 27, "total_tokens": 188}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 7.96, "usage": {"completion_tokens_details": {"reasoning_tokens": 16}, "prompt_tokens": 160, "completion_tokens": 27, "total_tokens": 187}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 7.2732, "usage": {"completion_tokens_details": {"reasoning_tokens": 16}, "prompt_tokens": 162, "completion_tokens": 28, "total_tokens": 190}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 8.1221, "usage": {"completion_tokens_details": {"reasoning_tokens": 22}, "prompt_tokens": 162, "completion_tokens": 34, "total_tokens": 196}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 7.6586, "usage": {"prompt_tokens": 161, "completion_tokens": 9, "total_tokens": 170}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 15.1542, "usage": {"completion_tokens_details": {"reasoning_tokens": 20}, "prompt_tokens": 162, "completion_tokens": 32, "total_tokens": 194}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 8.8742, "usage": {"prompt_tokens": 161, "completion_tokens": 9, "total_tokens": 170}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 8.3294, "usage": {"completion_tokens_details": {"reasoning_tokens": 15}, "prompt_tokens": 161, "completion_tokens": 26, "total_tokens": 187}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 28.4743, "usage": {"completion_tokens_details": {"reasoning_tokens": 21}, "prompt_tokens": 162, "completion_tokens": 33, "total_tokens": 195}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 15.0565, "usage": {"completion_tokens_details": {"reasoning_tokens": 16}, "prompt_tokens": 162, "completion_tokens": 28, "total_tokens": 190}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 8.5518, "usage": {"completion_tokens_details": {"reasoning_tokens": 24}, "prompt_tokens": 162, "completion_tokens": 36, "total_tokens": 198}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 8.1099, "usage": {"completion_tokens_details": {"reasoning_tokens": 20}, "prompt_tokens": 162, "completion_tokens": 32, "total_tokens": 194}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 13.5633, "usage": {"prompt_tokens": 162, "completion_tokens": 10, "total_tokens": 172}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 8.6844, "usage": {"completion_tokens_details": {"reasoning_tokens": 25}, "prompt_tokens": 161, "completion_tokens": 37, "total_tokens": 198}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 13.5512, "usage": {"prompt_tokens": 162, "completion_tokens": 9, "total_tokens": 171}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 15.0931, "usage": {"completion_tokens_details": {"reasoning_tokens": 22}, "prompt_tokens": 161, "completion_tokens": 34, "total_tokens": 195}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 8.164, "usage": {"completion_tokens_details": {"reasoning_tokens": 16}, "prompt_tokens": 161, "completion_tokens": 28, "total_tokens": 189}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 7.6142, "usage": {"prompt_tokens": 161, "completion_tokens": 9, "total_tokens": 170}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 21.0241, "usage": {"prompt_tokens": 162, "completion_tokens": 10, "total_tokens": 172}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 7.8716, "usage": {"prompt_tokens": 161, "completion_tokens": 9, "total_tokens": 170}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 8.8061, "usage": {"completion_tokens_details": {"reasoning_tokens": 30}, "prompt_tokens": 162, "completion_tokens": 42, "total_tokens": 204}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 9.1336, "usage": {"completion_tokens_details": {"reasoning_tokens": 19}, "prompt_tokens": 161, "completion_tokens": 31, "total_tokens": 192}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 8.4495, "usage": {"completion_tokens_details": {"reasoning_tokens": 26}, "prompt_tokens": 162, "completion_tokens": 38, "total_tokens": 200}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 23.0269, "usage": {"completion_tokens_details": {"reasoning_tokens": 20}, "prompt_tokens": 161, "completion_tokens": 32, "total_tokens": 193}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 26.0641, "usage": {"prompt_tokens": 162, "completion_tokens": 9, "total_tokens": 171}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 7.4547, "usage": {"prompt_tokens": 160, "completion_tokens": 9, "total_tokens": 169}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 9.5376, "usage": {"completion_tokens_details": {"reasoning_tokens": 31}, "prompt_tokens": 162, "completion_tokens": 43, "total_tokens": 205}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 15.0511, "usage": {"prompt_tokens": 160, "completion_tokens": 9, "total_tokens": 169}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 15.3075, "usage": {"completion_tokens_details": {"reasoning_tokens": 20}, "prompt_tokens": 162, "completion_tokens": 32, "total_tokens": 194}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 20.907, "usage": {"prompt_tokens": 162, "completion_tokens": 9, "total_tokens": 171}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 21.4199, "usage": {"prompt_tokens": 161, "completion_tokens": 9, "total_tokens": 170}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 7.6255, "usage": {"completion_tokens_details": {"reasoning_tokens": 16}, "prompt_tokens": 162, "completion_tokens": 28, "total_tokens": 190}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 8.4124, "usage": {"completion_tokens_details": {"reasoning_tokens": 23}, "prompt_tokens": 162, "completion_tokens": 35, "total_tokens": 197}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 9.0897, "usage": {"completion_tokens_details": {"reasoning_tokens": 29}, "prompt_tokens": 162, "completion_tokens": 41, "total_tokens": 203}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 39.0451, "usage": {"prompt_tokens": 161, "completion_tokens": 9, "total_tokens": 170}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 7.5502, "usage": {"prompt_tokens": 162, "completion_tokens": 10, "total_tokens": 172}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 14.8514, "usage": {"completion_tokens_details": {"reasoning_tokens": 21}, "prompt_tokens": 161, "completion_tokens": 33, "total_tokens": 194}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 15.8049, "usage": {"completion_tokens_details": {"reasoning_tokens": 29}, "prompt_tokens": 162, "completion_tokens": 41, "total_tokens": 203}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 15.291, "usage": {"prompt_tokens": 162, "completion_tokens": 10, "total_tokens": 172}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 14.0628, "usage": {"prompt_tokens": 162, "completion_tokens": 10, "total_tokens": 172}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 13.5458, "usage": {"completion_tokens_details": {"reasoning_tokens": 19}, "prompt_tokens": 162, "completion_tokens": 31, "total_tokens": 193}, "valid_transport": true}
+{"model": "gpt-6.1-sol", "planner": "custom", "seconds": 7.7542, "usage": {"completion_tokens_details": {"reasoning_tokens": 16}, "prompt_tokens": 162, "completion_tokens": 28, "total_tokens": 190}, "valid_transport": true}

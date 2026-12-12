@@ -1,0 +1,206 @@
+[
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "vision-agent-matched-direct/direct",
+    "candidate": "vision-agent-matched-recover/recover",
+    "improved": 0,
+    "regressed": 1,
+    "changed_layouts": [
+      {
+        "layout": 6,
+        "env_seed": 3106,
+        "improved": false,
+        "before": "/path/to/existing-widowx-project/results/vision-agent-matched-direct/direct/widowx_put_eggplant_in_basket_layout_6_seed_3106_success_True.mp4",
+        "after": "/path/to/existing-widowx-project/results/vision-agent-matched-recover/recover/widowx_put_eggplant_in_basket_layout_6_seed_3106_success_False.mp4"
+      }
+    ]
+  },
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "vision-agent-matched-direct/direct",
+    "candidate": "vision-agent-matched-vision-rule/vision-rule",
+    "improved": 1,
+    "regressed": 1,
+    "changed_layouts": [
+      {
+        "layout": 6,
+        "env_seed": 3106,
+        "improved": false,
+        "before": "/path/to/existing-widowx-project/results/vision-agent-matched-direct/direct/widowx_put_eggplant_in_basket_layout_6_seed_3106_success_True.mp4",
+        "after": "/path/to/existing-widowx-project/results/vision-agent-matched-vision-rule/vision-rule/widowx_put_eggplant_in_basket_layout_6_seed_3106_success_False.mp4"
+      },
+      {
+        "layout": 15,
+        "env_seed": 3115,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/vision-agent-matched-direct/direct/widowx_put_eggplant_in_basket_layout_15_seed_3115_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/vision-agent-matched-vision-rule/vision-rule/widowx_put_eggplant_in_basket_layout_15_seed_3115_success_True.mp4"
+      }
+    ]
+  },
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "vision-agent-matched-direct/direct",
+    "candidate": "vision-agent-matched-vision-llm/vision-llm",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "vision-agent-matched-recover/recover",
+    "candidate": "vision-agent-matched-vision-rule/vision-rule",
+    "improved": 1,
+    "regressed": 0,
+    "changed_layouts": [
+      {
+        "layout": 15,
+        "env_seed": 3115,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/vision-agent-matched-recover/recover/widowx_put_eggplant_in_basket_layout_15_seed_3115_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/vision-agent-matched-vision-rule/vision-rule/widowx_put_eggplant_in_basket_layout_15_seed_3115_success_True.mp4"
+      }
+    ]
+  },
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "vision-agent-matched-recover/recover",
+    "candidate": "vision-agent-matched-vision-llm/vision-llm",
+    "improved": 1,
+    "regressed": 0,
+    "changed_layouts": [
+      {
+        "layout": 6,
+        "env_seed": 3106,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/vision-agent-matched-recover/recover/widowx_put_eggplant_in_basket_layout_6_seed_3106_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/vision-agent-matched-vision-llm/vision-llm/widowx_put_eggplant_in_basket_layout_6_seed_3106_success_True.mp4"
+      }
+    ]
+  },
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "vision-agent-matched-vision-rule/vision-rule",
+    "candidate": "vision-agent-matched-vision-llm/vision-llm",
+    "improved": 1,
+    "regressed": 1,
+    "changed_layouts": [
+      {
+        "layout": 6,
+        "env_seed": 3106,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/vision-agent-matched-vision-rule/vision-rule/widowx_put_eggplant_in_basket_layout_6_seed_3106_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/vision-agent-matched-vision-llm/vision-llm/widowx_put_eggplant_in_basket_layout_6_seed_3106_success_True.mp4"
+      },
+      {
+        "layout": 15,
+        "env_seed": 3115,
+        "improved": false,
+        "before": "/path/to/existing-widowx-project/results/vision-agent-matched-vision-rule/vision-rule/widowx_put_eggplant_in_basket_layout_15_seed_3115_success_True.mp4",
+        "after": "/path/to/existing-widowx-project/results/vision-agent-matched-vision-llm/vision-llm/widowx_put_eggplant_in_basket_layout_15_seed_3115_success_False.mp4"
+      }
+    ]
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "vision-agent-matched-direct/direct",
+    "candidate": "vision-agent-matched-recover/recover",
+    "improved": 1,
+    "regressed": 0,
+    "changed_layouts": [
+      {
+        "layout": 12,
+        "env_seed": 3012,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/vision-agent-matched-direct/direct/widowx_spoon_on_towel_layout_12_seed_3012_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/vision-agent-matched-recover/recover/widowx_spoon_on_towel_layout_12_seed_3012_success_True.mp4"
+      }
+    ]
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "vision-agent-matched-direct/direct",
+    "candidate": "vision-agent-matched-vision-rule/vision-rule",
+    "improved": 1,
+    "regressed": 0,
+    "changed_layouts": [
+      {
+        "layout": 11,
+        "env_seed": 3011,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/vision-agent-matched-direct/direct/widowx_spoon_on_towel_layout_11_seed_3011_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/vision-agent-matched-vision-rule/vision-rule/widowx_spoon_on_towel_layout_11_seed_3011_success_True.mp4"
+      }
+    ]
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "vision-agent-matched-direct/direct",
+    "candidate": "vision-agent-matched-vision-llm/vision-llm",
+    "improved": 1,
+    "regressed": 0,
+    "changed_layouts": [
+      {
+        "layout": 11,
+        "env_seed": 3011,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/vision-agent-matched-direct/direct/widowx_spoon_on_towel_layout_11_seed_3011_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/vision-agent-matched-vision-llm/vision-llm/widowx_spoon_on_towel_layout_11_seed_3011_success_True.mp4"
+      }
+    ]
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "vision-agent-matched-recover/recover",
+    "candidate": "vision-agent-matched-vision-rule/vision-rule",
+    "improved": 1,
+    "regressed": 1,
+    "changed_layouts": [
+      {
+        "layout": 11,
+        "env_seed": 3011,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/vision-agent-matched-recover/recover/widowx_spoon_on_towel_layout_11_seed_3011_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/vision-agent-matched-vision-rule/vision-rule/widowx_spoon_on_towel_layout_11_seed_3011_success_True.mp4"
+      },
+      {
+        "layout": 12,
+        "env_seed": 3012,
+        "improved": false,
+        "before": "/path/to/existing-widowx-project/results/vision-agent-matched-recover/recover/widowx_spoon_on_towel_layout_12_seed_3012_success_True.mp4",
+        "after": "/path/to/existing-widowx-project/results/vision-agent-matched-vision-rule/vision-rule/widowx_spoon_on_towel_layout_12_seed_3012_success_False.mp4"
+      }
+    ]
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "vision-agent-matched-recover/recover",
+    "candidate": "vision-agent-matched-vision-llm/vision-llm",
+    "improved": 1,
+    "regressed": 1,
+    "changed_layouts": [
+      {
+        "layout": 11,
+        "env_seed": 3011,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/vision-agent-matched-recover/recover/widowx_spoon_on_towel_layout_11_seed_3011_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/vision-agent-matched-vision-llm/vision-llm/widowx_spoon_on_towel_layout_11_seed_3011_success_True.mp4"
+      },
+      {
+        "layout": 12,
+        "env_seed": 3012,
+        "improved": false,
+        "before": "/path/to/existing-widowx-project/results/vision-agent-matched-recover/recover/widowx_spoon_on_towel_layout_12_seed_3012_success_True.mp4",
+        "after": "/path/to/existing-widowx-project/results/vision-agent-matched-vision-llm/vision-llm/widowx_spoon_on_towel_layout_12_seed_3012_success_False.mp4"
+      }
+    ]
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "vision-agent-matched-vision-rule/vision-rule",
+    "candidate": "vision-agent-matched-vision-llm/vision-llm",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  }
+]

@@ -1,0 +1,13 @@
+[
+  {
+    "condition": "octo-agent-repair-20261210-supplement-rp/vision-roboprogress",
+    "task": "widowx_spoon_on_towel",
+    "choices": 4,
+    "skills": {
+      "grasp": 4
+    },
+    "triggers": {
+      "empty_after_close": 4
+    }
+  }
+]

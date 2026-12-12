@@ -1,0 +1,7 @@
+name	adapter	policy	schedule	gpu	port	pid
+base-direct	-	direct	legacy	0	18460	1340368
+base-rp	-	vision-roboprogress	guarded	1	18461	1340369
+base-rb	-	vision-rynnbrain	guarded	2	18462	1340370
+v3-direct	checkpoints/midterm-v3	direct	legacy	3	18463	1340371
+v3-rp	checkpoints/midterm-v3	vision-roboprogress	guarded	4	18464	1340372
+v3-rb	checkpoints/midterm-v3	vision-rynnbrain	guarded	5	18465	1340373

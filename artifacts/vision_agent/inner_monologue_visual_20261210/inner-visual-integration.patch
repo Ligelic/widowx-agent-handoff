@@ -1,0 +1,339 @@
+--- a/scripts/widowx_inner_monologue.py
++++ b/scripts/widowx_inner_monologue.py
+@@ -1,4 +1,5 @@
+ """WidowX adapter for the vendored InterPreT LLMPlanAgent."""
++import json
+ import time
+ 
+ from interpret_widowx.planner import LLMPlanAgent, LLMPlanner
+@@ -7,16 +8,26 @@
+ 
+ 
+ class InnerMonologueAgent(VisionAgent):
+-    def __init__(self, task, total_steps, request_video, request_plan):
++    def __init__(self, task, total_steps, request_video, request_plan, request_visual_plan=None):
+         super().__init__(task, total_steps, None, request_video=request_video, schedule="guarded")
+         actor, goal = TASKS[task]
+         self.raw_plan = ""
+         self.agent = LLMPlanAgent(LLMPlanner(self.ask, actor, goal))
+         self.actor, self.goal = actor, goal
+         self.request_plan = request_plan
++        self.request_visual_plan = request_visual_plan
+ 
+     def ask(self, prompt, temperature, force_json):
+-        self.raw_plan = self.request_plan(prompt, self.allowed_plans)
++        if self.request_visual_plan is None:
++            self.raw_plan = self.request_plan(prompt, self.allowed_plans)
++        else:
++            self.visual_decision = self.request_visual_plan(
++                self.plan_frames, self.task, {**self.plan_context, "prompt": prompt}
++            )
++            skill = self.visual_decision["skill"]
++            action = {"grasp": "pick()", "place": "place()"}.get(skill, "full()")
++            allowed = [plan for plan in self.allowed_plans if plan[0] == action]
++            self.raw_plan = json.dumps({"Plan": allowed[0] if allowed else ["full()"]})
+         return self.raw_plan
+ 
+     def instruction(self, step, full_instruction, frames, gripper):
+@@ -71,6 +82,13 @@
+             self.allowed_plans.extend([["pick()"], ["pick()", "place()"]])
+         if may_place:
+             self.allowed_plans.append(["place()"])
++        self.visual_decision = None
++        if self.request_visual_plan is not None:
++            self.plan_frames = frames[-8:]
++            self.plan_context = dict(
++                current_skill=old, close_run=self.close_run, stall_run=self.stall_run,
++                candidates=["full"] + (["grasp"] if may_pick else []) + (["place"] if may_place else []),
++            )
+         observation = dict(entities=[self.actor, self.goal], scene=scene)
+         start = time.perf_counter()
+         self.raw_plan = ""
+@@ -92,7 +110,9 @@
+         self.events.append(dict(step=step, skill=stage, changed=stage != old, reason="closed_loop_replan",
+                                 candidates=candidates, scene=scene, answer=self.raw_plan, decision=decision,
+                                 remaining_plan=remaining_plan, parse_error=error, target=target,
+-                                grasp_score=self.probability, feedback=feedback))
++                                grasp_score=self.probability, feedback=feedback,
++                                **({"visual_decision": self.visual_decision}
++                                   if self.request_visual_plan is not None else {})))
+         self.stage = stage
+         self.active_until = step + (8 if stage == "full" else 10)
+         self.plans += 1
+--- a/scripts/evaluate_openvla_widowx.py
++++ b/scripts/evaluate_openvla_widowx.py
+@@ -45,12 +45,15 @@
+ REPO_ROOT = Path(__file__).resolve().parents[1]
+ MODEL_SEED = "greedy"
+ INNER_MONOLOGUE = "inner-monologue"
++INNER_VISUAL_POLICIES = ("inner-monologue-roboprogress", "inner-monologue-rynnbrain")
++INNER_POLICIES = (INNER_MONOLOGUE, *INNER_VISUAL_POLICIES)
+ 
+ 
+ def parse_args() -> argparse.Namespace:
+     parser = argparse.ArgumentParser()
+     parser.add_argument("--server", default="http://127.0.0.1:8000")
+     parser.add_argument("--video-server")
++    parser.add_argument("--visual-planner-server")
+     parser.add_argument("--action-backend", choices=("openvla", "octo"), default="openvla")
+     parser.add_argument("--output-dir", type=Path, default=REPO_ROOT / "results" / "openvla_widowx")
+     parser.add_argument("--model-label", default="unknown")
+@@ -64,7 +67,7 @@
+         default=REPO_ROOT / "config" / "dev_layouts.json",
+     )
+     parser.add_argument("--image-size", type=int, default=256)
+-    parser.add_argument("--policy", choices=["direct", "fixed", "affordance", "recover", INNER_MONOLOGUE, *VISION_POLICIES], default="direct")
++    parser.add_argument("--policy", choices=["direct", "fixed", "affordance", "recover", *INNER_POLICIES, *VISION_POLICIES], default="direct")
+     parser.add_argument("--vision-schedule", choices=VISION_SCHEDULES, default="legacy")
+     parser.add_argument("--collect-grasp", action="store_true")
+     parser.add_argument("--reconfigure-each-episode", action="store_true")
+@@ -173,6 +176,7 @@
+     video_server: str | None = None,
+     action_backend: str = "openvla",
+     vision_schedule: str = "legacy",
++    visual_planner_server: str | None = None,
+ ) -> dict:
+     started = time.perf_counter()
+     options = {} if reset_from_seed else {"obj_init_options": {"episode_id": layout}}
+@@ -182,16 +186,20 @@
+     if int(reset_info["episode_id"]) != layout:
+         raise RuntimeError(f"Layout mismatch for {task}: requested {layout}, got {reset_info['episode_id']}")
+     instruction = env.get_language_instruction()
+-    use_inner = policy == INNER_MONOLOGUE
++    use_inner = policy in INNER_POLICIES
+     use_vision = policy in VISION_POLICIES or use_inner
+     use_video = policy in VIDEO_POLICIES or use_inner
+     if use_inner:
+         from widowx_inner_monologue import InnerMonologueAgent
+ 
++        def visual_plan(frames, task, context):
++            return query_video(visual_planner_server, frames, task, visual_plan=context)
++
+         agent = InnerMonologueAgent(
+             task, max_steps,
+             lambda frames, task, question=None: query_video(video_server, frames, task, question),
+             lambda prompt, plans: query_service(video_server, "plan", {"prompt": prompt, "plans": plans})["answer"],
++            request_visual_plan=visual_plan if policy in INNER_VISUAL_POLICIES else None,
+         )
+     elif use_vision:
+         def plan(context, candidates):
+@@ -419,8 +427,10 @@
+ 
+ def main() -> None:
+     args = parse_args()
+-    if (args.policy in VIDEO_POLICIES or args.policy == INNER_MONOLOGUE) and not args.video_server:
++    if (args.policy in VIDEO_POLICIES or args.policy in INNER_POLICIES) and not args.video_server:
+         raise SystemExit("--video-server is required for video policies")
++    if args.policy in INNER_VISUAL_POLICIES and not args.visual_planner_server:
++        raise SystemExit("--visual-planner-server is required for Inner Monologue visual planning")
+     if args.vision_schedule != "legacy" and args.policy not in VIDEO_POLICIES:
+         raise SystemExit("--vision-schedule requires a video feedback policy")
+     args.output_dir.mkdir(parents=True, exist_ok=True)
+@@ -454,6 +464,7 @@
+                 args.video_server,
+                 args.action_backend,
+                 args.vision_schedule,
++                args.visual_planner_server,
+             )
+             records.append(record)
+             print(
+--- a/scripts/serve_video_feedback.py
++++ b/scripts/serve_video_feedback.py
+@@ -12,17 +12,19 @@
+ from widowx_skill_agent import TASKS
+ 
+ 
+-def load_predictor(name):
++def load_predictor(name, device="cuda:0"):
+     if name == "roboprogress":
+         from roboprogress import RoboProgress
+ 
+         model = RoboProgress.from_pretrained(
+             "models/roboprogress-8163030", base_model_id="models/qwen3-vl-4b-processor",
+-            attn_implementation="sdpa", device="cuda:0",
++            attn_implementation="sdpa", device=device,
+         )
+ 
+         def estimate(task, video, indices, length, visual_plan=None):
+             if visual_plan is not None:
++                if visual_plan.get("candidates") == ["full"]:
++                    return dict(skill="full", forced=True)
+                 return roboprogress_plan(model, task, video, visual_plan)
+             actor, _ = TASKS[task]
+             out = model.predict(f"pick up {actor}", video)
+@@ -37,10 +39,14 @@
+         processor = AutoProcessor.from_pretrained(model_path, local_files_only=True)
+         model = AutoModelForImageTextToText.from_pretrained(
+             model_path, local_files_only=True, dtype=torch.bfloat16, attn_implementation="sdpa"
+-        ).eval().to("cuda")
++        ).eval().to(device)
+ 
+         def estimate(task, video, indices, length, question=None, visual_plan=None):
+             if visual_plan is not None:
++                if "prompt" in visual_plan:
++                    from inner_visual_planning import rynnbrain_inner_plan
++
++                    return rynnbrain_inner_plan(predict, processor, model, video, indices, length, visual_plan)
+                 return rynnbrain_plan(predict, processor, model, task, video, indices, length, visual_plan)
+             answer = predict(processor, model, video, indices, length, make_prompt(
+                 task, "whole_task" if question == "target" else "holding"))
+@@ -57,9 +63,11 @@
+     parser.add_argument("--model", choices=("roboprogress", "rynnbrain"), required=True)
+     parser.add_argument("--port", type=int, required=True)
+     parser.add_argument("--inner-planner", type=Path)
++    parser.add_argument("--device", default="cuda:0")
++    parser.add_argument("--threads", type=int, default=4)
+     args = parser.parse_args()
+-    torch.set_num_threads(4)
+-    estimate = load_predictor(args.model)
++    torch.set_num_threads(args.threads)
++    estimate = load_predictor(args.model, args.device)
+     if args.inner_planner:
+         from transformers import AutoModelForCausalLM, AutoTokenizer
+ 
+@@ -67,12 +75,12 @@
+         planner = AutoModelForCausalLM.from_pretrained(
+             args.inner_planner, local_files_only=True, dtype=torch.bfloat16,
+             attn_implementation="sdpa",
+-        ).to("cuda").eval()
++        ).to(args.device).eval()
+         def plan(prompt, allowed_plans):
+             inputs = tokenizer.apply_chat_template(
+                 [{"role": "user", "content": prompt}], add_generation_prompt=True,
+                 return_dict=True, return_tensors="pt",
+-            ).to("cuda")
++            ).to(args.device)
+             prompt_length = inputs["input_ids"].shape[-1]
+             # Keep generation inside the skill vocabulary and JSON syntax.
+             eos = tokenizer.eos_token_id
+--- a/scripts/evaluate_rynnbrain_formal.py
++++ b/scripts/evaluate_rynnbrain_formal.py
+@@ -53,7 +53,7 @@
+     return match[1].lower() if match else "invalid"
+ 
+ 
+-def predict(processor, model, video, indices, length, prompt):
++def predict(processor, model, video, indices, length, prompt, allowed_responses=None):
+     chat = [{"role": "user", "content": [
+         {"type": "video"}, {"type": "text", "text": prompt}
+     ]}]
+@@ -64,9 +64,23 @@
+         text=[text], videos=[video],
+         video_metadata=[dict(fps=5.0, total_num_frames=length, frames_indices=indices)],
+         do_sample_frames=False, return_tensors="pt",
+-    ).to("cuda")
++    ).to(model.device)
++    generation = {"max_new_tokens": 10}
++    if allowed_responses:
++        tokenizer = processor.tokenizer
++        eos = tokenizer.eos_token_id
++        prompt_length = inputs["input_ids"].shape[1]
++        sequences = [tokenizer.encode(answer, add_special_tokens=False) + [eos]
++                     for answer in allowed_responses]
++
++        def allowed_tokens(_batch, input_ids):
++            prefix = input_ids[prompt_length:].tolist()
++            return sorted({seq[len(prefix)] for seq in sequences if seq[:len(prefix)] == prefix})
++
++        generation = dict(max_new_tokens=max(map(len, sequences)), prefix_allowed_tokens_fn=allowed_tokens,
++                          eos_token_id=eos, pad_token_id=eos)
+     with torch.inference_mode():
+-        output = model.generate(**inputs, max_new_tokens=10, do_sample=False)
++        output = model.generate(**inputs, do_sample=False, **generation)
+     return processor.decode(output[0, inputs["input_ids"].shape[1]:], skip_special_tokens=True)
+ 
+ 
+--- a/scripts/run_eval.sh
++++ b/scripts/run_eval.sh
+@@ -40,12 +40,14 @@
+       PYTHONPATH="$root/external/octo-241fb35:$root/external/octo-course-source/scripts" \
+       "$root/.octo/bin/python" scripts/serve_octo.py --port "$port" "${octo_args[@]}" > "$run_dir/model.log" 2>&1 & ;;
+   openvla)
+-    "$model_python" scripts/serve_openvla.py --model models/openvla-7b --port "$port" "${adapter_args[@]}" > "$run_dir/model.log" 2>&1 & ;;
++    "$model_python" scripts/serve_openvla.py --model models/openvla-7b --port "$port" --device "${OPENVLA_DEVICE:-cuda:0}" "${adapter_args[@]}" > "$run_dir/model.log" 2>&1 & ;;
+   *) echo "Unknown action backend: $ACTION_BACKEND" >&2; exit 2 ;;
+ esac
+ pid=$!
+ video_pid=""
++visual_planner_pid=""
+ cleanup() {
++  if [[ -n "$visual_planner_pid" ]]; then kill "$visual_planner_pid" 2>/dev/null || true; wait "$visual_planner_pid" 2>/dev/null || true; fi
+   if [[ -n "$video_pid" ]]; then kill "$video_pid" 2>/dev/null || true; wait "$video_pid" 2>/dev/null || true; fi
+   kill "$pid" 2>/dev/null || true
+   wait "$pid" 2>/dev/null || true
+@@ -70,7 +72,7 @@
+       video_model=roboprogress
+       video_python="$root/.roboprogress/bin/python"
+       video_path="$root/external/roboprogress-94a5d9415b05efc96b52bc4a20b05fab98e57f7f" ;;
+-    vision-rynnbrain|inner-monologue)
++    vision-rynnbrain|inner-monologue|inner-monologue-roboprogress|inner-monologue-rynnbrain)
+       video_model=rynnbrain
+       video_python="$root/.rynnbrain52/bin/python"
+       video_path=""
+@@ -79,9 +81,12 @@
+       fi ;;
+   esac
+   if [[ -n "$video_model" ]]; then
++    video_cuda="${CUDA_VISIBLE_DEVICES:-0}"
++    if [[ "${VIDEO_DEVICE:-cuda:0}" == cpu ]]; then video_cuda=-1; fi
+     video_port=$((port + 100))
+-    env -u PYTHONNOUSERSITE HF_HUB_DISABLE_PROGRESS_BARS=1 PYTHONPATH="$video_path" \
+-      "$video_python" scripts/serve_video_feedback.py --model "$video_model" --port "$video_port" "${video_options[@]}" \
++    env -u PYTHONNOUSERSITE CUDA_VISIBLE_DEVICES="$video_cuda" HF_HUB_DISABLE_PROGRESS_BARS=1 PYTHONPATH="$video_path" \
++      "$video_python" scripts/serve_video_feedback.py --model "$video_model" --port "$video_port" \
++      --device "${VIDEO_DEVICE:-cuda:0}" --threads "${VIDEO_THREADS:-4}" "${video_options[@]}" \
+       > "$run_dir/$policy-service.log" 2>&1 &
+     video_pid=$!
+     ready=0
+@@ -92,10 +97,29 @@
+     done
+     if [[ "$ready" != 1 ]]; then echo "Video service readiness timed out" >&2; exit 1; fi
+     video_args=(--video-server "http://127.0.0.1:$video_port/")
++    if [[ "$policy" == inner-monologue-rynnbrain ]]; then
++      video_args+=(--visual-planner-server "http://127.0.0.1:$video_port/")
++    elif [[ "$policy" == inner-monologue-roboprogress ]]; then
++      planner_port=$((port + 200))
++      env -u PYTHONNOUSERSITE CUDA_VISIBLE_DEVICES="$video_cuda" HF_HUB_DISABLE_PROGRESS_BARS=1 \
++        PYTHONPATH="$root/external/roboprogress-94a5d9415b05efc96b52bc4a20b05fab98e57f7f" \
++        "$root/.roboprogress/bin/python" scripts/serve_video_feedback.py --model roboprogress --port "$planner_port" \
++        --device "${VIDEO_DEVICE:-cuda:0}" --threads "${VIDEO_THREADS:-4}" > "$run_dir/$policy-planner.log" 2>&1 &
++      visual_planner_pid=$!
++      ready=0
++      for i in $(seq 1 120); do
++        if ! kill -0 "$visual_planner_pid" 2>/dev/null; then cat "$run_dir/$policy-planner.log" >&2; exit 1; fi
++        if curl -fsS "http://127.0.0.1:$planner_port/" >/dev/null 2>&1; then ready=1; break; fi
++        sleep 2
++      done
++      if [[ "$ready" != 1 ]]; then echo "Visual planner readiness timed out" >&2; exit 1; fi
++      video_args+=(--visual-planner-server "http://127.0.0.1:$planner_port/")
++    fi
+   fi
+   "$sim_python" scripts/evaluate_openvla_widowx.py \
+     --server "http://127.0.0.1:$port/" --model-label "$label" \
+     --eval-config "$config" --episodes "$episodes" --policy "$policy" --output-dir "$dest" "${eval_args[@]}" "${video_args[@]}" \
+     | tee "$run_dir/$policy.log"
++  if [[ -n "$visual_planner_pid" ]]; then kill "$visual_planner_pid"; wait "$visual_planner_pid" || true; visual_planner_pid=""; fi
+   if [[ -n "$video_pid" ]]; then kill "$video_pid"; wait "$video_pid" || true; video_pid=""; fi
+ done
+--- /dev/null
++++ b/scripts/inner_visual_planning.py
+@@ -0,0 +1,19 @@
++"""RynnBrain backend using the InterPreT JSON planning vocabulary."""
++import json
++
++
++def rynnbrain_inner_plan(predict, processor, model, video, indices, length, context):
++    candidates = context["candidates"]
++    if candidates == ["full"]:
++        return dict(skill="full", response=None, valid=True, forced=True)
++
++    actions = {"full": "full()", "grasp": "pick()", "place": "place()"}
++    options = {json.dumps({"Plan": [actions[skill]]}): skill for skill in candidates}
++    prompt = (
++        context["prompt"]
++        + "\nUse the video to check the current scene. Return only the first action in the JSON Plan. "
++        + "The allowed JSON responses are " + " or ".join(options) + "."
++    )
++    answer = predict(processor, model, video, indices, length, prompt, allowed_responses=options)
++    skill = options.get(answer.strip())
++    return dict(skill=skill or "full", response=answer, valid=skill is not None, forced=False)

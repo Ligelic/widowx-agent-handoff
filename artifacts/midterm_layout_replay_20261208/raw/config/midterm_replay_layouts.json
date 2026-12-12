@@ -1,0 +1,92 @@
+{
+  "protocol": "Historical OpenVLA b_unified midterm evaluation, reconstructed from both summaries. Repeated layouts retain their original seeds.",
+  "reset_from_seed": true,
+  "control_freq_hz": 5,
+  "max_episode_steps": 60,
+  "tasks": {
+    "widowx_spoon_on_towel": [
+      {
+        "env_seed": 1110,
+        "obj_episode_id": 19
+      },
+      {
+        "env_seed": 1111,
+        "obj_episode_id": 23
+      },
+      {
+        "env_seed": 1112,
+        "obj_episode_id": 4
+      },
+      {
+        "env_seed": 1113,
+        "obj_episode_id": 14
+      },
+      {
+        "env_seed": 1114,
+        "obj_episode_id": 7
+      },
+      {
+        "env_seed": 1115,
+        "obj_episode_id": 16
+      },
+      {
+        "env_seed": 1116,
+        "obj_episode_id": 4
+      },
+      {
+        "env_seed": 1117,
+        "obj_episode_id": 19
+      },
+      {
+        "env_seed": 1118,
+        "obj_episode_id": 21
+      },
+      {
+        "env_seed": 1119,
+        "obj_episode_id": 20
+      }
+    ],
+    "widowx_put_eggplant_in_basket": [
+      {
+        "env_seed": 2210,
+        "obj_episode_id": 11
+      },
+      {
+        "env_seed": 2211,
+        "obj_episode_id": 0
+      },
+      {
+        "env_seed": 2212,
+        "obj_episode_id": 4
+      },
+      {
+        "env_seed": 2213,
+        "obj_episode_id": 3
+      },
+      {
+        "env_seed": 2214,
+        "obj_episode_id": 20
+      },
+      {
+        "env_seed": 2215,
+        "obj_episode_id": 3
+      },
+      {
+        "env_seed": 2216,
+        "obj_episode_id": 20
+      },
+      {
+        "env_seed": 2217,
+        "obj_episode_id": 9
+      },
+      {
+        "env_seed": 2218,
+        "obj_episode_id": 12
+      },
+      {
+        "env_seed": 2219,
+        "obj_episode_id": 0
+      }
+    ]
+  }
+}

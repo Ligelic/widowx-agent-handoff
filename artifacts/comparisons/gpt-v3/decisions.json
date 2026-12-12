@@ -1,0 +1,78 @@
+[
+  {
+    "condition": "inner-monologue-20261210-v3/inner-monologue",
+    "task": "widowx_put_eggplant_in_basket",
+    "choices": 6,
+    "skills": {
+      "full": 4,
+      "place": 2
+    },
+    "triggers": {
+      "closed_loop_replan": 6
+    }
+  },
+  {
+    "condition": "gpt-planner-20261211-v3-vision-llm/vision-llm",
+    "task": "widowx_put_eggplant_in_basket",
+    "choices": 20,
+    "skills": {
+      "grasp": 18,
+      "place": 2
+    },
+    "triggers": {
+      "feedback_unchanged": 18,
+      "grasp_confirmed": 2
+    }
+  },
+  {
+    "condition": "gpt-planner-20261211-v3-inner-monologue/inner-monologue",
+    "task": "widowx_put_eggplant_in_basket",
+    "choices": 6,
+    "skills": {
+      "place": 6
+    },
+    "triggers": {
+      "closed_loop_replan": 6
+    }
+  },
+  {
+    "condition": "inner-monologue-20261210-v3/inner-monologue",
+    "task": "widowx_spoon_on_towel",
+    "choices": 8,
+    "skills": {
+      "place": 4,
+      "full": 2,
+      "grasp": 2
+    },
+    "triggers": {
+      "closed_loop_replan": 8
+    }
+  },
+  {
+    "condition": "gpt-planner-20261211-v3-vision-llm/vision-llm",
+    "task": "widowx_spoon_on_towel",
+    "choices": 25,
+    "skills": {
+      "grasp": 20,
+      "place": 5
+    },
+    "triggers": {
+      "feedback_unchanged": 14,
+      "grasp_confirmed": 4,
+      "empty_after_close": 4,
+      "grasp_lost": 3
+    }
+  },
+  {
+    "condition": "gpt-planner-20261211-v3-inner-monologue/inner-monologue",
+    "task": "widowx_spoon_on_towel",
+    "choices": 7,
+    "skills": {
+      "place": 6,
+      "grasp": 1
+    },
+    "triggers": {
+      "closed_loop_replan": 7
+    }
+  }
+]

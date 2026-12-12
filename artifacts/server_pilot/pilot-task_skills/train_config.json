@@ -1,0 +1,69 @@
+{
+  "base_model": "/path/to/existing-widowx-project/models/openvla-7b",
+  "initial_adapter": "checkpoints/midterm-v3",
+  "recipe": "task_skills",
+  "train_trajectories": 23,
+  "train_samples": 743,
+  "val_trajectories": 22,
+  "val_samples": 684,
+  "max_steps": 40,
+  "grad_accumulation_steps": 4,
+  "effective_batch_size": 4,
+  "learning_rate": 3e-05,
+  "warmup_steps": 5,
+  "lora_rank": 8,
+  "lora_alpha": 16,
+  "lora_targets": [
+    "q_proj",
+    "v_proj"
+  ],
+  "precision": "base weights and forward bfloat16; trainable LoRA weights float32",
+  "task_keywords": [
+    "spoon",
+    "towel",
+    "eggplant",
+    "basket"
+  ],
+  "min_xyz": 0.005,
+  "min_rotation": 0.02,
+  "train_filter": {
+    "episodes_in_split_list": 23,
+    "keyword_episodes": 23,
+    "skipped_other_instructions": 0,
+    "skipped_still_steps": 95,
+    "kept_steps": 743,
+    "trajectory_groups": {
+      "other_keyword": 21,
+      "spoon_to_cloth": 1,
+      "eggplant_to_container": 1
+    },
+    "additional_samples_by_stage": {
+      "grasp": 26,
+      "place": 10
+    }
+  },
+  "val_filter": {
+    "episodes_in_split_list": 22,
+    "keyword_episodes": 22,
+    "skipped_other_instructions": 0,
+    "skipped_still_steps": 125,
+    "kept_steps": 684,
+    "trajectory_groups": {
+      "other_keyword": 19,
+      "spoon_to_cloth": 1,
+      "eggplant_to_container": 1,
+      "other_to_basket": 1
+    },
+    "additional_samples_by_stage": {}
+  },
+  "early_stop_patience": 10,
+  "early_stop_delta": 0.0,
+  "normalization": "base checkpoint bridge_orig q01/q99, gripper unmasked",
+  "final_rule": "lowest validation action-token loss, early stop when val loss stops improving; SimplerEnv is not used",
+  "parameters": {
+    "total": 7545431488,
+    "trainable": 4194304,
+    "trainable_ratio": 0.0005558733130995199
+  },
+  "seed": 42
+}

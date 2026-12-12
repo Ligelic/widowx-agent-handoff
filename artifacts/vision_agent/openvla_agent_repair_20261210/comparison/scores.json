@@ -1,0 +1,14 @@
+{
+  "openvla-agent-repair-20261210-base-direct/direct": 10.0,
+  "openvla-agent-repair-20261210-base-rp/vision-roboprogress": 10.0,
+  "openvla-agent-repair-20261210-base-rb/vision-rynnbrain": 10.0,
+  "openvla-agent-repair-20261210-v3-direct/direct": 10.0,
+  "openvla-agent-repair-20261210-v3-rp/vision-roboprogress": 15.000000000000002,
+  "openvla-agent-repair-20261210-v3-rb/vision-rynnbrain": 15.0,
+  "video-agent-base-20261210-direct/direct": 10.0,
+  "video-agent-base-20261210-vision-roboprogress/vision-roboprogress": 20.0,
+  "video-agent-base-20261210-vision-rynnbrain/vision-rynnbrain": 20.0,
+  "video-agent-closed-loop-direct/direct": 10.0,
+  "video-agent-closed-loop-vision-roboprogress/vision-roboprogress": 15.000000000000002,
+  "video-agent-closed-loop-vision-rynnbrain/vision-rynnbrain": 10.0
+}

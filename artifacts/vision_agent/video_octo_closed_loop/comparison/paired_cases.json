@@ -1,0 +1,108 @@
+[
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "octo-agent-20261210-direct/direct",
+    "candidate": "octo-agent-20261210-vision-roboprogress/vision-roboprogress",
+    "improved": 0,
+    "regressed": 4,
+    "changed_layouts": [
+      {
+        "layout": 2,
+        "env_seed": 3102,
+        "improved": false,
+        "before": "/path/to/existing-widowx-project/results/octo-agent-20261210-direct/direct/widowx_put_eggplant_in_basket_layout_2_seed_3102_success_True.mp4",
+        "after": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-roboprogress/vision-roboprogress/widowx_put_eggplant_in_basket_layout_2_seed_3102_success_False.mp4"
+      },
+      {
+        "layout": 6,
+        "env_seed": 3106,
+        "improved": false,
+        "before": "/path/to/existing-widowx-project/results/octo-agent-20261210-direct/direct/widowx_put_eggplant_in_basket_layout_6_seed_3106_success_True.mp4",
+        "after": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-roboprogress/vision-roboprogress/widowx_put_eggplant_in_basket_layout_6_seed_3106_success_False.mp4"
+      },
+      {
+        "layout": 13,
+        "env_seed": 3113,
+        "improved": false,
+        "before": "/path/to/existing-widowx-project/results/octo-agent-20261210-direct/direct/widowx_put_eggplant_in_basket_layout_13_seed_3113_success_True.mp4",
+        "after": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-roboprogress/vision-roboprogress/widowx_put_eggplant_in_basket_layout_13_seed_3113_success_False.mp4"
+      },
+      {
+        "layout": 18,
+        "env_seed": 3118,
+        "improved": false,
+        "before": "/path/to/existing-widowx-project/results/octo-agent-20261210-direct/direct/widowx_put_eggplant_in_basket_layout_18_seed_3118_success_True.mp4",
+        "after": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-roboprogress/vision-roboprogress/widowx_put_eggplant_in_basket_layout_18_seed_3118_success_False.mp4"
+      }
+    ]
+  },
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "octo-agent-20261210-direct/direct",
+    "candidate": "octo-agent-20261210-vision-rynnbrain/vision-rynnbrain",
+    "improved": 0,
+    "regressed": 4,
+    "changed_layouts": [
+      {
+        "layout": 2,
+        "env_seed": 3102,
+        "improved": false,
+        "before": "/path/to/existing-widowx-project/results/octo-agent-20261210-direct/direct/widowx_put_eggplant_in_basket_layout_2_seed_3102_success_True.mp4",
+        "after": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-rynnbrain/vision-rynnbrain/widowx_put_eggplant_in_basket_layout_2_seed_3102_success_False.mp4"
+      },
+      {
+        "layout": 6,
+        "env_seed": 3106,
+        "improved": false,
+        "before": "/path/to/existing-widowx-project/results/octo-agent-20261210-direct/direct/widowx_put_eggplant_in_basket_layout_6_seed_3106_success_True.mp4",
+        "after": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-rynnbrain/vision-rynnbrain/widowx_put_eggplant_in_basket_layout_6_seed_3106_success_False.mp4"
+      },
+      {
+        "layout": 13,
+        "env_seed": 3113,
+        "improved": false,
+        "before": "/path/to/existing-widowx-project/results/octo-agent-20261210-direct/direct/widowx_put_eggplant_in_basket_layout_13_seed_3113_success_True.mp4",
+        "after": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-rynnbrain/vision-rynnbrain/widowx_put_eggplant_in_basket_layout_13_seed_3113_success_False.mp4"
+      },
+      {
+        "layout": 18,
+        "env_seed": 3118,
+        "improved": false,
+        "before": "/path/to/existing-widowx-project/results/octo-agent-20261210-direct/direct/widowx_put_eggplant_in_basket_layout_18_seed_3118_success_True.mp4",
+        "after": "/path/to/existing-widowx-project/results/octo-agent-20261210-vision-rynnbrain/vision-rynnbrain/widowx_put_eggplant_in_basket_layout_18_seed_3118_success_False.mp4"
+      }
+    ]
+  },
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "octo-agent-20261210-vision-roboprogress/vision-roboprogress",
+    "candidate": "octo-agent-20261210-vision-rynnbrain/vision-rynnbrain",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "octo-agent-20261210-direct/direct",
+    "candidate": "octo-agent-20261210-vision-roboprogress/vision-roboprogress",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "octo-agent-20261210-direct/direct",
+    "candidate": "octo-agent-20261210-vision-rynnbrain/vision-rynnbrain",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "octo-agent-20261210-vision-roboprogress/vision-roboprogress",
+    "candidate": "octo-agent-20261210-vision-rynnbrain/vision-rynnbrain",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  }
+]

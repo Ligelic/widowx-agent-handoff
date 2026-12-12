@@ -1,0 +1,17 @@
+condition,task,episodes,successes,success_rate,grasp_episodes,sustained_grasp_episodes,successes_after_sustained_grasp,place_switches,place_switches_with_grasp,avg_steps,avg_success_steps,avg_rollout_seconds,avg_action_request_ms,avg_agent_seconds,avg_retries,avg_vision_seconds,avg_planner_seconds,avg_qwen_call_ms,avg_plans,feedback_samples,empty_closed_feedback,false_high_empty_closed
+octo-agent-repair-20261210-direct/direct,widowx_put_eggplant_in_basket,10,4,0.4,6,5,4,0,0,54.7,46.75,15.8207,199.23,0.0,0,0.0,0.0,,0,0,0,0
+octo-agent-20261210-direct/direct,widowx_put_eggplant_in_basket,10,4,0.4,6,5,4,0,0,54.7,46.75,15.9267,202.93,0.0,0,0.0,0.0,,0,0,0,0
+octo-agent-20261210-vision-roboprogress/vision-roboprogress,widowx_put_eggplant_in_basket,10,0,0.0,6,2,0,4,4,60,,16.7799,196.67,0.7202,2,0.7188,0.0,,3.3,290,5,1
+octo-agent-20261210-vision-rynnbrain/vision-rynnbrain,widowx_put_eggplant_in_basket,10,0,0.0,6,2,0,4,4,60,,15.6268,187.36,0.19,2,0.1887,0.0,,3.3,290,5,4
+octo-agent-repair-20261210-rp-no-timer/vision-roboprogress,widowx_put_eggplant_in_basket,10,2,0.2,6,4,2,3,3,56.9,44.5,16.9768,207.34,0.9921,0.2,0.9909,0.0,,0.5,275,2,1
+octo-agent-repair-20261210-rp-guarded/vision-roboprogress,widowx_put_eggplant_in_basket,10,4,0.4,6,5,4,0,0,54.7,46.75,16.3996,203.41,1.2825,0,1.2812,0.0,,0,264,2,1
+octo-agent-repair-20261210-rp-history/vision-roboprogress,widowx_put_eggplant_in_basket,10,4,0.4,6,5,4,0,0,54.7,46.75,16.2043,200.61,1.3047,0,1.3034,0.0,,0,264,2,1
+octo-agent-repair-20261210-rb-history/vision-rynnbrain,widowx_put_eggplant_in_basket,10,4,0.4,6,5,4,0,0,54.7,46.75,15.5606,206.82,0.3373,0,0.336,0.0,,0,264,2,1
+octo-agent-repair-20261210-direct/direct,widowx_spoon_on_towel,10,0,0.0,1,0,0,0,0,60,,17.9146,221.22,0.0,0,0.0,0.0,,0,0,0,0
+octo-agent-20261210-direct/direct,widowx_spoon_on_towel,10,0,0.0,1,0,0,0,0,60,,17.6441,220.23,0.0,0,0.0,0.0,,0,0,0,0
+octo-agent-20261210-vision-roboprogress/vision-roboprogress,widowx_spoon_on_towel,10,0,0.0,0,0,0,8,0,60,,20.5101,220.09,4.1899,2,4.1885,0.0,,4.4,290,104,26
+octo-agent-20261210-vision-rynnbrain/vision-rynnbrain,widowx_spoon_on_towel,10,0,0.0,0,0,0,15,0,60,,16.8309,209.45,1.1478,1.8,1.1464,0.0,,3.6,290,103,93
+octo-agent-repair-20261210-rp-no-timer/vision-roboprogress,widowx_spoon_on_towel,10,0,0.0,1,0,0,8,1,60,,20.4867,223.23,3.8575,2,3.8561,0.0,,3.4,290,94,26
+octo-agent-repair-20261210-rp-guarded/vision-roboprogress,widowx_spoon_on_towel,10,0,0.0,0,0,0,0,0,60,,21.4189,222.92,4.7676,1,4.7662,0.0,,1,290,112,35
+octo-agent-repair-20261210-rp-history/vision-roboprogress,widowx_spoon_on_towel,10,0,0.0,1,1,0,0,0,60,,22.0936,226.47,5.1473,0.9,5.1458,0.0,,0.9,290,111,42
+octo-agent-repair-20261210-rb-history/vision-rynnbrain,widowx_spoon_on_towel,10,0,0.0,1,0,0,0,0,60,,19.2811,231.31,2.0593,0.2,2.0578,0.0,,0.2,290,126,112
