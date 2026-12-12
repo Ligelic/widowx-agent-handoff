@@ -1,0 +1,7 @@
+condition,task,episodes,successes,success_rate,grasp_episodes,sustained_grasp_episodes,successes_after_sustained_grasp,place_switches,place_switches_with_grasp,avg_steps,avg_success_steps,avg_rollout_seconds,avg_action_request_ms,avg_agent_seconds,avg_retries,avg_vision_seconds,avg_planner_seconds,avg_qwen_call_ms,avg_plans,feedback_samples,empty_closed_feedback,false_high_empty_closed
+video-agent-closed-loop-direct/direct,widowx_put_eggplant_in_basket,10,2,0.2,3,3,2,0,0,57.7,48.5,19.0622,270.15,0.0,0,0.0,0.0,,0,0,0,0
+video-agent-closed-loop-vision-roboprogress/vision-roboprogress,widowx_put_eggplant_in_basket,10,2,0.2,2,2,2,2,1,56.6,43,19.2928,262.64,0.7302,1.8,0.7288,0.0,,2.8,273,3,3
+video-agent-closed-loop-vision-rynnbrain/vision-rynnbrain,widowx_put_eggplant_in_basket,10,2,0.2,2,2,2,2,2,56.3,41.5,18.6604,260.88,0.2235,1.9,0.2221,0.0,,2.9,272,3,1
+video-agent-closed-loop-direct/direct,widowx_spoon_on_towel,10,0,0.0,3,1,0,0,0,60,,22.8771,322.77,0.0,0,0.0,0.0,,0,0,0,0
+video-agent-closed-loop-vision-roboprogress/vision-roboprogress,widowx_spoon_on_towel,10,1,0.1,2,2,1,7,0,59.6,56,25.4992,321.95,2.6409,1.9,2.6395,0.0,,3.8,288,47,34
+video-agent-closed-loop-vision-rynnbrain/vision-rynnbrain,widowx_spoon_on_towel,10,0,0.0,2,2,0,11,2,60,,23.916,323.94,0.7522,1.7,0.7504,0.0,,3.8,290,42,42

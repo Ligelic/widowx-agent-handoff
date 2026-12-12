@@ -1,0 +1,182 @@
+[
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "inner-monologue-20261210-v3-direct/direct",
+    "candidate": "inner-monologue-20261210-v3/inner-monologue",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "inner-monologue-20261210-v3-direct/direct",
+    "candidate": "gpt-planner-20261211-v3-vision-llm/vision-llm",
+    "improved": 1,
+    "regressed": 1,
+    "changed_layouts": [
+      {
+        "layout": 6,
+        "env_seed": 3106,
+        "improved": false,
+        "before": "/path/to/existing-widowx-project/results/inner-monologue-20261210-v3-direct/direct/widowx_put_eggplant_in_basket_layout_6_seed_3106_success_True.mp4",
+        "after": "/path/to/existing-widowx-project/results/gpt-planner-20261211-v3-vision-llm/vision-llm/widowx_put_eggplant_in_basket_layout_6_seed_3106_success_False.mp4"
+      },
+      {
+        "layout": 15,
+        "env_seed": 3115,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/inner-monologue-20261210-v3-direct/direct/widowx_put_eggplant_in_basket_layout_15_seed_3115_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/gpt-planner-20261211-v3-vision-llm/vision-llm/widowx_put_eggplant_in_basket_layout_15_seed_3115_success_True.mp4"
+      }
+    ]
+  },
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "inner-monologue-20261210-v3-direct/direct",
+    "candidate": "gpt-planner-20261211-v3-inner-monologue/inner-monologue",
+    "improved": 1,
+    "regressed": 1,
+    "changed_layouts": [
+      {
+        "layout": 6,
+        "env_seed": 3106,
+        "improved": false,
+        "before": "/path/to/existing-widowx-project/results/inner-monologue-20261210-v3-direct/direct/widowx_put_eggplant_in_basket_layout_6_seed_3106_success_True.mp4",
+        "after": "/path/to/existing-widowx-project/results/gpt-planner-20261211-v3-inner-monologue/inner-monologue/widowx_put_eggplant_in_basket_layout_6_seed_3106_success_False.mp4"
+      },
+      {
+        "layout": 15,
+        "env_seed": 3115,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/inner-monologue-20261210-v3-direct/direct/widowx_put_eggplant_in_basket_layout_15_seed_3115_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/gpt-planner-20261211-v3-inner-monologue/inner-monologue/widowx_put_eggplant_in_basket_layout_15_seed_3115_success_True.mp4"
+      }
+    ]
+  },
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "inner-monologue-20261210-v3/inner-monologue",
+    "candidate": "gpt-planner-20261211-v3-vision-llm/vision-llm",
+    "improved": 1,
+    "regressed": 1,
+    "changed_layouts": [
+      {
+        "layout": 6,
+        "env_seed": 3106,
+        "improved": false,
+        "before": "/path/to/existing-widowx-project/results/inner-monologue-20261210-v3/inner-monologue/widowx_put_eggplant_in_basket_layout_6_seed_3106_success_True.mp4",
+        "after": "/path/to/existing-widowx-project/results/gpt-planner-20261211-v3-vision-llm/vision-llm/widowx_put_eggplant_in_basket_layout_6_seed_3106_success_False.mp4"
+      },
+      {
+        "layout": 15,
+        "env_seed": 3115,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/inner-monologue-20261210-v3/inner-monologue/widowx_put_eggplant_in_basket_layout_15_seed_3115_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/gpt-planner-20261211-v3-vision-llm/vision-llm/widowx_put_eggplant_in_basket_layout_15_seed_3115_success_True.mp4"
+      }
+    ]
+  },
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "inner-monologue-20261210-v3/inner-monologue",
+    "candidate": "gpt-planner-20261211-v3-inner-monologue/inner-monologue",
+    "improved": 1,
+    "regressed": 1,
+    "changed_layouts": [
+      {
+        "layout": 6,
+        "env_seed": 3106,
+        "improved": false,
+        "before": "/path/to/existing-widowx-project/results/inner-monologue-20261210-v3/inner-monologue/widowx_put_eggplant_in_basket_layout_6_seed_3106_success_True.mp4",
+        "after": "/path/to/existing-widowx-project/results/gpt-planner-20261211-v3-inner-monologue/inner-monologue/widowx_put_eggplant_in_basket_layout_6_seed_3106_success_False.mp4"
+      },
+      {
+        "layout": 15,
+        "env_seed": 3115,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/inner-monologue-20261210-v3/inner-monologue/widowx_put_eggplant_in_basket_layout_15_seed_3115_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/gpt-planner-20261211-v3-inner-monologue/inner-monologue/widowx_put_eggplant_in_basket_layout_15_seed_3115_success_True.mp4"
+      }
+    ]
+  },
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "gpt-planner-20261211-v3-vision-llm/vision-llm",
+    "candidate": "gpt-planner-20261211-v3-inner-monologue/inner-monologue",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "inner-monologue-20261210-v3-direct/direct",
+    "candidate": "inner-monologue-20261210-v3/inner-monologue",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "inner-monologue-20261210-v3-direct/direct",
+    "candidate": "gpt-planner-20261211-v3-vision-llm/vision-llm",
+    "improved": 1,
+    "regressed": 0,
+    "changed_layouts": [
+      {
+        "layout": 11,
+        "env_seed": 3011,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/inner-monologue-20261210-v3-direct/direct/widowx_spoon_on_towel_layout_11_seed_3011_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/gpt-planner-20261211-v3-vision-llm/vision-llm/widowx_spoon_on_towel_layout_11_seed_3011_success_True.mp4"
+      }
+    ]
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "inner-monologue-20261210-v3-direct/direct",
+    "candidate": "gpt-planner-20261211-v3-inner-monologue/inner-monologue",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "inner-monologue-20261210-v3/inner-monologue",
+    "candidate": "gpt-planner-20261211-v3-vision-llm/vision-llm",
+    "improved": 1,
+    "regressed": 0,
+    "changed_layouts": [
+      {
+        "layout": 11,
+        "env_seed": 3011,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/inner-monologue-20261210-v3/inner-monologue/widowx_spoon_on_towel_layout_11_seed_3011_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/gpt-planner-20261211-v3-vision-llm/vision-llm/widowx_spoon_on_towel_layout_11_seed_3011_success_True.mp4"
+      }
+    ]
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "inner-monologue-20261210-v3/inner-monologue",
+    "candidate": "gpt-planner-20261211-v3-inner-monologue/inner-monologue",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "gpt-planner-20261211-v3-vision-llm/vision-llm",
+    "candidate": "gpt-planner-20261211-v3-inner-monologue/inner-monologue",
+    "improved": 0,
+    "regressed": 1,
+    "changed_layouts": [
+      {
+        "layout": 11,
+        "env_seed": 3011,
+        "improved": false,
+        "before": "/path/to/existing-widowx-project/results/gpt-planner-20261211-v3-vision-llm/vision-llm/widowx_spoon_on_towel_layout_11_seed_3011_success_True.mp4",
+        "after": "/path/to/existing-widowx-project/results/gpt-planner-20261211-v3-inner-monologue/inner-monologue/widowx_spoon_on_towel_layout_11_seed_3011_success_False.mp4"
+      }
+    ]
+  }
+]

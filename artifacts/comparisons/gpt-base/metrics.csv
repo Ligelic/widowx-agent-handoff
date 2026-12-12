@@ -1,0 +1,9 @@
+condition,task,episodes,successes,success_rate,grasp_episodes,sustained_grasp_episodes,successes_after_sustained_grasp,place_switches,place_switches_with_grasp,avg_steps,avg_success_steps,avg_rollout_seconds,avg_action_request_ms,avg_agent_seconds,avg_retries,avg_vision_seconds,avg_planner_seconds,avg_qwen_call_ms,avg_plans,feedback_samples,empty_closed_feedback,false_high_empty_closed
+inner-monologue-20261210-base-direct/direct,widowx_put_eggplant_in_basket,10,2,0.2,6,6,2,0,0,56.5,42.5,18.8732,272.81,0.0,0,0.0,0.0,,0,0,0,0
+inner-monologue-20261210-base/inner-monologue,widowx_put_eggplant_in_basket,10,2,0.2,6,6,2,0,0,56.5,42.5,21.0455,272.16,1.8604,0,1.218,0.6408,,4.8,273,30,25
+gpt-planner-20261211-base-vision-llm/vision-llm,widowx_put_eggplant_in_basket,10,2,0.2,6,6,2,7,6,57.1,45.5,52.1685,239.24,34.947,1.7,0.2292,34.7159,14464.95,3.1,276,3,0
+gpt-planner-20261211-base-inner-monologue/inner-monologue,widowx_put_eggplant_in_basket,10,1,0.1,6,6,1,4,2,57,30,77.9055,237.83,60.4747,0,1.2185,59.2546,,4.9,275,26,26
+inner-monologue-20261210-base-direct/direct,widowx_spoon_on_towel,10,0,0.0,2,1,0,0,0,60,,19.0822,265.08,0.0,0,0.0,0.0,,0,0,0,0
+inner-monologue-20261210-base/inner-monologue,widowx_spoon_on_towel,10,0,0.0,2,2,0,5,3,60,,21.6653,264.65,2.1869,0.1,1.5144,0.6706,,5,290,42,24
+gpt-planner-20261211-base-vision-llm/vision-llm,widowx_spoon_on_towel,10,0,0.0,2,2,0,10,2,60,,49.7186,240.77,31.6769,1.8,0.2638,31.4109,11218.19,3.9,290,65,39
+gpt-planner-20261211-base-inner-monologue/inner-monologue,widowx_spoon_on_towel,10,0,0.0,2,2,0,3,1,60,,79.597,239.56,61.5625,0.1,1.4922,60.0687,,5,290,42,24

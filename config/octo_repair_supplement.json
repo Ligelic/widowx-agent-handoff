@@ -1,0 +1,59 @@
+{
+  "protocol": "Supplementary paired replay: six layouts per task from the development pool, excluding the repair smoke layouts and formal layouts. New shared seeds; these layouts were available in the midterm project.",
+  "control_freq_hz": 5,
+  "max_episode_steps": 60,
+  "tasks": {
+    "widowx_spoon_on_towel": [
+      {
+        "env_seed": 5001,
+        "obj_episode_id": 1
+      },
+      {
+        "env_seed": 5004,
+        "obj_episode_id": 4
+      },
+      {
+        "env_seed": 5006,
+        "obj_episode_id": 6
+      },
+      {
+        "env_seed": 5007,
+        "obj_episode_id": 7
+      },
+      {
+        "env_seed": 5013,
+        "obj_episode_id": 13
+      },
+      {
+        "env_seed": 5014,
+        "obj_episode_id": 14
+      }
+    ],
+    "widowx_put_eggplant_in_basket": [
+      {
+        "env_seed": 5103,
+        "obj_episode_id": 3
+      },
+      {
+        "env_seed": 5104,
+        "obj_episode_id": 4
+      },
+      {
+        "env_seed": 5105,
+        "obj_episode_id": 5
+      },
+      {
+        "env_seed": 5107,
+        "obj_episode_id": 7
+      },
+      {
+        "env_seed": 5109,
+        "obj_episode_id": 9
+      },
+      {
+        "env_seed": 5111,
+        "obj_episode_id": 11
+      }
+    ]
+  }
+}

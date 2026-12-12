@@ -1,0 +1,13 @@
+condition,task,episodes,successes,success_rate,grasp_episodes,sustained_grasp_episodes,successes_after_sustained_grasp,place_switches,place_switches_with_grasp,avg_steps,avg_success_steps,avg_rollout_seconds,avg_action_request_ms,avg_agent_seconds,avg_retries,avg_vision_seconds,avg_planner_seconds,avg_qwen_call_ms,avg_plans,feedback_samples,empty_closed_feedback,false_high_empty_closed
+inner-monologue-20261210-base-direct/direct,widowx_put_eggplant_in_basket,10,2,0.2,6,6,2,0,0,56.5,42.5,18.8732,272.81,0.0,0,0.0,0.0,,0,0,0,0
+inner-monologue-20261210-base/inner-monologue,widowx_put_eggplant_in_basket,10,2,0.2,6,6,2,0,0,56.5,42.5,21.0455,272.16,1.8604,0,1.218,0.6408,,4.8,273,30,25
+inner-monologue-20261210-v3-direct/direct,widowx_put_eggplant_in_basket,10,2,0.2,3,3,2,0,0,57.7,48.5,19.4499,275.19,0.0,0,0.0,0.0,,0,0,0,0
+inner-monologue-20261210-v3/inner-monologue,widowx_put_eggplant_in_basket,10,2,0.2,3,3,2,2,2,57.8,49,21.3356,272.37,1.634,0,0.9819,0.6505,,4.9,279,5,4
+openvla-agent-repair-20261210-base-rb/vision-rynnbrain,widowx_put_eggplant_in_basket,10,2,0.2,7,6,2,0,0,56.5,42.5,22.1083,306.81,0.6199,0.2,0.6183,0.0,,0.2,273,32,21
+openvla-agent-repair-20261210-v3-rb/vision-rynnbrain,widowx_put_eggplant_in_basket,10,3,0.3,3,3,3,0,0,56.9,49.6667,22.1329,310.99,0.411,0.1,0.4091,0.0,,0.1,275,4,1
+inner-monologue-20261210-base-direct/direct,widowx_spoon_on_towel,10,0,0.0,2,1,0,0,0,60,,19.0822,265.08,0.0,0,0.0,0.0,,0,0,0,0
+inner-monologue-20261210-base/inner-monologue,widowx_spoon_on_towel,10,0,0.0,2,2,0,5,3,60,,21.6653,264.65,2.1869,0.1,1.5144,0.6706,,5,290,42,24
+inner-monologue-20261210-v3-direct/direct,widowx_spoon_on_towel,10,0,0.0,3,1,0,0,0,60,,19.2359,266.11,0.0,0,0.0,0.0,,0,0,0,0
+inner-monologue-20261210-v3/inner-monologue,widowx_spoon_on_towel,10,0,0.0,3,1,0,4,3,60,,21.7789,265.81,2.0912,0.2,1.425,0.6645,,5,290,52,40
+openvla-agent-repair-20261210-base-rb/vision-rynnbrain,widowx_spoon_on_towel,10,0,0.0,2,1,0,0,0,60,,23.8484,316.17,0.9638,0.1,0.9621,0.0,,0.1,290,51,44
+openvla-agent-repair-20261210-v3-rb/vision-rynnbrain,widowx_spoon_on_towel,10,0,0.0,3,1,0,0,0,60,,23.7309,313.84,0.9488,0,0.9469,0.0,,0,290,36,34

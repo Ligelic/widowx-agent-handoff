@@ -1,0 +1,7 @@
+condition,task,episodes,successes,success_rate,grasp_episodes,sustained_grasp_episodes,place_switches,place_switches_with_grasp,avg_steps,avg_success_steps,avg_rollout_seconds,avg_action_request_ms,avg_agent_seconds,avg_retries
+formal-base-v1/direct,widowx_put_eggplant_in_basket,10,2,0.2,4,3,0,0,56.3,41.5,18.0286,261.06,0.0,0
+formal-v3-final/direct,widowx_put_eggplant_in_basket,10,2,0.2,2,2,0,0,55.5,37.5,17.8226,262.7,0.0,0
+formal-v3-agent/recover,widowx_put_eggplant_in_basket,10,3,0.3,4,3,0,0,53.4,38,17.2329,262.27,0.0014,0.7
+formal-base-v1/direct,widowx_spoon_on_towel,10,0,0.0,2,2,0,0,60,,18.5108,256.85,0.0,0
+formal-v3-final/direct,widowx_spoon_on_towel,10,0,0.0,3,1,0,0,60,,19.188,263.83,0.0,0
+formal-v3-agent/recover,widowx_spoon_on_towel,10,1,0.1,4,2,0,0,58.3,43,18.6128,262.98,0.0015,0.6

@@ -1,0 +1,5 @@
+condition,task,episodes,successes,success_rate,grasp_episodes,sustained_grasp_episodes,successes_after_sustained_grasp,place_switches,place_switches_with_grasp,avg_steps,avg_success_steps,avg_rollout_seconds,avg_action_request_ms,avg_agent_seconds,avg_retries,avg_vision_seconds,avg_planner_seconds,avg_qwen_call_ms,avg_plans,feedback_samples,empty_closed_feedback,false_high_empty_closed
+octo-agent-repair-20261210-supplement-direct/direct,widowx_put_eggplant_in_basket,6,1,0.16666666666666666,2,2,1,0,0,55.5,33,16.06,201.02,0.0,0,0.0,0.0,,0,0,0,0
+octo-agent-repair-20261210-supplement-rp/vision-roboprogress,widowx_put_eggplant_in_basket,6,1,0.16666666666666666,2,2,1,0,0,55.5,33,17.0392,200.19,1.6296,0,1.6281,0.0,,0,161,1,0
+octo-agent-repair-20261210-supplement-direct/direct,widowx_spoon_on_towel,6,0,0.0,1,0,0,0,0,60,,18.892,236.04,0.0,0,0.0,0.0,,0,0,0,0
+octo-agent-repair-20261210-supplement-rp/vision-roboprogress,widowx_spoon_on_towel,6,0,0.0,0,0,0,0,0,60,,23.3537,241.08,5.4477,0.6667,5.4461,0.0,,0.67,174,69,28

@@ -1,0 +1,15 @@
+*.sh text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.jsonl text eol=lf
+*.sha256 text eol=lf
+*.mp4 binary
+*.png binary
+*.pt binary
+*.safetensors binary
+
+# Preserve archived evaluation config bytes for the protocol hashes.
+config/*_layouts.json -text
+config/octo_repair_supplement.json -text
+assets/SHA256SUMS text eol=lf

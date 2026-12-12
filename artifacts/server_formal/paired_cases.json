@@ -1,0 +1,127 @@
+[
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "formal-base-v1/direct",
+    "candidate": "formal-v3-final/direct",
+    "improved": 2,
+    "regressed": 2,
+    "changed_layouts": [
+      {
+        "layout": 1,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/formal-base-v1/direct/widowx_put_eggplant_in_basket_layout_1_seed_3101_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/formal-v3-final/direct/widowx_put_eggplant_in_basket_layout_1_seed_3101_success_True.mp4"
+      },
+      {
+        "layout": 2,
+        "improved": false,
+        "before": "/path/to/existing-widowx-project/results/formal-base-v1/direct/widowx_put_eggplant_in_basket_layout_2_seed_3102_success_True.mp4",
+        "after": "/path/to/existing-widowx-project/results/formal-v3-final/direct/widowx_put_eggplant_in_basket_layout_2_seed_3102_success_False.mp4"
+      },
+      {
+        "layout": 8,
+        "improved": false,
+        "before": "/path/to/existing-widowx-project/results/formal-base-v1/direct/widowx_put_eggplant_in_basket_layout_8_seed_3108_success_True.mp4",
+        "after": "/path/to/existing-widowx-project/results/formal-v3-final/direct/widowx_put_eggplant_in_basket_layout_8_seed_3108_success_False.mp4"
+      },
+      {
+        "layout": 13,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/formal-base-v1/direct/widowx_put_eggplant_in_basket_layout_13_seed_3113_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/formal-v3-final/direct/widowx_put_eggplant_in_basket_layout_13_seed_3113_success_True.mp4"
+      }
+    ]
+  },
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "formal-base-v1/direct",
+    "candidate": "formal-v3-agent/recover",
+    "improved": 3,
+    "regressed": 2,
+    "changed_layouts": [
+      {
+        "layout": 1,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/formal-base-v1/direct/widowx_put_eggplant_in_basket_layout_1_seed_3101_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/formal-v3-agent/recover/widowx_put_eggplant_in_basket_layout_1_seed_3101_success_True.mp4"
+      },
+      {
+        "layout": 2,
+        "improved": false,
+        "before": "/path/to/existing-widowx-project/results/formal-base-v1/direct/widowx_put_eggplant_in_basket_layout_2_seed_3102_success_True.mp4",
+        "after": "/path/to/existing-widowx-project/results/formal-v3-agent/recover/widowx_put_eggplant_in_basket_layout_2_seed_3102_success_False.mp4"
+      },
+      {
+        "layout": 8,
+        "improved": false,
+        "before": "/path/to/existing-widowx-project/results/formal-base-v1/direct/widowx_put_eggplant_in_basket_layout_8_seed_3108_success_True.mp4",
+        "after": "/path/to/existing-widowx-project/results/formal-v3-agent/recover/widowx_put_eggplant_in_basket_layout_8_seed_3108_success_False.mp4"
+      },
+      {
+        "layout": 13,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/formal-base-v1/direct/widowx_put_eggplant_in_basket_layout_13_seed_3113_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/formal-v3-agent/recover/widowx_put_eggplant_in_basket_layout_13_seed_3113_success_True.mp4"
+      },
+      {
+        "layout": 18,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/formal-base-v1/direct/widowx_put_eggplant_in_basket_layout_18_seed_3118_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/formal-v3-agent/recover/widowx_put_eggplant_in_basket_layout_18_seed_3118_success_True.mp4"
+      }
+    ]
+  },
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "reference": "formal-v3-final/direct",
+    "candidate": "formal-v3-agent/recover",
+    "improved": 1,
+    "regressed": 0,
+    "changed_layouts": [
+      {
+        "layout": 18,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/formal-v3-final/direct/widowx_put_eggplant_in_basket_layout_18_seed_3118_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/formal-v3-agent/recover/widowx_put_eggplant_in_basket_layout_18_seed_3118_success_True.mp4"
+      }
+    ]
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "formal-base-v1/direct",
+    "candidate": "formal-v3-final/direct",
+    "improved": 0,
+    "regressed": 0,
+    "changed_layouts": []
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "formal-base-v1/direct",
+    "candidate": "formal-v3-agent/recover",
+    "improved": 1,
+    "regressed": 0,
+    "changed_layouts": [
+      {
+        "layout": 12,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/formal-base-v1/direct/widowx_spoon_on_towel_layout_12_seed_3012_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/formal-v3-agent/recover/widowx_spoon_on_towel_layout_12_seed_3012_success_True.mp4"
+      }
+    ]
+  },
+  {
+    "task": "widowx_spoon_on_towel",
+    "reference": "formal-v3-final/direct",
+    "candidate": "formal-v3-agent/recover",
+    "improved": 1,
+    "regressed": 0,
+    "changed_layouts": [
+      {
+        "layout": 12,
+        "improved": true,
+        "before": "/path/to/existing-widowx-project/results/formal-v3-final/direct/widowx_spoon_on_towel_layout_12_seed_3012_success_False.mp4",
+        "after": "/path/to/existing-widowx-project/results/formal-v3-agent/recover/widowx_spoon_on_towel_layout_12_seed_3012_success_True.mp4"
+      }
+    ]
+  }
+]

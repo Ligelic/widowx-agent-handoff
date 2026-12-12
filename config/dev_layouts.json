@@ -1,0 +1,123 @@
+{
+  "protocol": "Previously seen midterm layouts for development; do not report as final.",
+  "control_freq_hz": 5,
+  "max_episode_steps": 60,
+  "tasks": {
+    "widowx_spoon_on_towel": [
+      {
+        "env_seed": 4000,
+        "obj_episode_id": 0
+      },
+      {
+        "env_seed": 4001,
+        "obj_episode_id": 1
+      },
+      {
+        "env_seed": 4004,
+        "obj_episode_id": 4
+      },
+      {
+        "env_seed": 4006,
+        "obj_episode_id": 6
+      },
+      {
+        "env_seed": 4007,
+        "obj_episode_id": 7
+      },
+      {
+        "env_seed": 4013,
+        "obj_episode_id": 13
+      },
+      {
+        "env_seed": 4014,
+        "obj_episode_id": 14
+      },
+      {
+        "env_seed": 4015,
+        "obj_episode_id": 15
+      },
+      {
+        "env_seed": 4016,
+        "obj_episode_id": 16
+      },
+      {
+        "env_seed": 4019,
+        "obj_episode_id": 19
+      },
+      {
+        "env_seed": 4020,
+        "obj_episode_id": 20
+      },
+      {
+        "env_seed": 4021,
+        "obj_episode_id": 21
+      },
+      {
+        "env_seed": 4022,
+        "obj_episode_id": 22
+      },
+      {
+        "env_seed": 4023,
+        "obj_episode_id": 23
+      }
+    ],
+    "widowx_put_eggplant_in_basket": [
+      {
+        "env_seed": 4100,
+        "obj_episode_id": 0
+      },
+      {
+        "env_seed": 4103,
+        "obj_episode_id": 3
+      },
+      {
+        "env_seed": 4104,
+        "obj_episode_id": 4
+      },
+      {
+        "env_seed": 4105,
+        "obj_episode_id": 5
+      },
+      {
+        "env_seed": 4107,
+        "obj_episode_id": 7
+      },
+      {
+        "env_seed": 4109,
+        "obj_episode_id": 9
+      },
+      {
+        "env_seed": 4111,
+        "obj_episode_id": 11
+      },
+      {
+        "env_seed": 4112,
+        "obj_episode_id": 12
+      },
+      {
+        "env_seed": 4114,
+        "obj_episode_id": 14
+      },
+      {
+        "env_seed": 4116,
+        "obj_episode_id": 16
+      },
+      {
+        "env_seed": 4119,
+        "obj_episode_id": 19
+      },
+      {
+        "env_seed": 4120,
+        "obj_episode_id": 20
+      },
+      {
+        "env_seed": 4121,
+        "obj_episode_id": 21
+      },
+      {
+        "env_seed": 4122,
+        "obj_episode_id": 22
+      }
+    ]
+  }
+}

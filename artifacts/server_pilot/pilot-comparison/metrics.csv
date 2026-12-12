@@ -1,0 +1,9 @@
+condition,task,episodes,successes,success_rate,grasp_episodes,sustained_grasp_episodes,avg_steps,avg_success_steps,avg_rollout_seconds,avg_action_request_ms,avg_agent_seconds,avg_retries
+pilot-base/direct,widowx_put_eggplant_in_basket,2,0,0.0,0,0,60,,26.0867,377.03,0.0,0
+pilot-v3/direct,widowx_put_eggplant_in_basket,2,2,1.0,2,2,39,39,16.9214,376.03,0.0,0
+pilot-v3/fixed,widowx_put_eggplant_in_basket,2,0,0.0,1,0,60,,25.8849,375.77,0.0012,0
+pilot-v3/affordance,widowx_put_eggplant_in_basket,2,0,0.0,1,0,60,,25.9248,378.37,0.0015,2
+pilot-base/direct,widowx_spoon_on_towel,2,0,0.0,0,0,60,,27.3391,401.4,0.0,0
+pilot-v3/direct,widowx_spoon_on_towel,2,0,0.0,0,0,60,,25.8024,378.12,0.0,0
+pilot-v3/fixed,widowx_spoon_on_towel,2,0,0.0,0,0,60,,25.7198,377.85,0.0012,0
+pilot-v3/affordance,widowx_spoon_on_towel,2,0,0.0,0,0,60,,25.8021,379.23,0.0014,2
