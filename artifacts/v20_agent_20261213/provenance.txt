@@ -1,0 +1,21 @@
+base_config=/path/to/existing-widowx-project/repro-v20-07ab553/config/eval_states_vm_layouts_even10_agent.json
+merged_model=/path/to/existing-widowx-project/repro-v20-07ab553/models/openvla-7b-bridge-lora-v20-release-merged
+openvla_gpu=6
+roboprogress_gpu=7
+inner_monologue_gpu=7
+upstream=07ab55319cd3f8a8f03126988d481ecd65d5d291
+adapter_sha256=63e05836a243ee87efc76d773cabcef32028de7d434e6f4634a3850db46b63ef
+seeds=0,17,42
+layout_ids=0,6,8,10,12,14,16,18,20,22
+reconfigure=true
+openvla_decoding=greedy
+custom=RoboProgress/guarded
+source=Inner Monologue/RynnBrain 1.1 2B/Qwen2.5-1.5B-Instruct
+3e183a547cf7770c1cb303f8957aaabd3c7becea1e889f64d6fef0129cab8aeb  repro-v20-07ab553/results/v20_agent_even10_repeat_20261213/run.sh
+6b3d58a02a1a85f24ddc6b2b91e68e125d42c7a77ab9f6ba084f8964e05bd5e6  /path/to/existing-widowx-project/repro-v20-07ab553/config/eval_states_vm_layouts_even10_agent.json
+ee7363d2a02e012065d5d046be33fd1726a9560cccca74a57aef5dc8115f99e6  /path/to/existing-widowx-project/repro-v20-07ab553/models/openvla-7b-bridge-lora-v20-release-merged/config.json
+b4688a1aa4588b15cd0f2654da3f6190b8daaf0d7caa53eeed932f3f3edacd53  /path/to/existing-widowx-project/repro-v20-07ab553/scripts/serve_openvla.py
+20561fda4f4b5900b3cf4c953dfff5c2bb585b0dbad95127fb688012b0d15a2d  scripts/evaluate_openvla_widowx.py
+1e12a394faf4622e45976487e417565c5c5111b3c8a0a5f4a6b8241ea0814dd6  scripts/widowx_vision_agent.py
+74eb2379bc7b201e1784b981770ca6de5c6b5c2d28d3a1ebf872963870c45c35  scripts/widowx_inner_monologue.py
+8c209a57d3ce51158c24f6084fc5f348bc469bd3093dc9cad4f94569ba49a30b  scripts/serve_video_feedback.py

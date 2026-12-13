@@ -1,0 +1,1018 @@
+{
+  "seeds": [
+    0,
+    17,
+    42
+  ],
+  "modes": [
+    "direct",
+    "vision-roboprogress",
+    "inner-monologue"
+  ],
+  "conditions": [
+    {
+      "seed": 0,
+      "mode": "direct",
+      "per_task": {
+        "T1": {
+          "rows": 10,
+          "valid": 10,
+          "successes": 6,
+          "sustained_grasps": 8,
+          "plans": 0,
+          "plans_with_alternative": 0,
+          "plan_parse_errors": 0,
+          "switches": 0,
+          "switched_episodes": 0,
+          "average_rollout_seconds": 17.178,
+          "average_steps": 43.2,
+          "average_agent_seconds": 0.0
+        },
+        "T2": {
+          "rows": 10,
+          "valid": 10,
+          "successes": 1,
+          "sustained_grasps": 3,
+          "plans": 0,
+          "plans_with_alternative": 0,
+          "plan_parse_errors": 0,
+          "switches": 0,
+          "switched_episodes": 0,
+          "average_rollout_seconds": 22.704,
+          "average_steps": 57.4,
+          "average_agent_seconds": 0.0
+        }
+      },
+      "rows": 20,
+      "valid": 20,
+      "successes": 7,
+      "sustained_grasps": 11,
+      "plans": 0,
+      "plans_with_alternative": 0,
+      "plan_parse_errors": 0,
+      "switches": 0,
+      "switched_episodes": 0,
+      "average_rollout_seconds": 19.941,
+      "average_steps": 50.3,
+      "average_agent_seconds": 0.0
+    },
+    {
+      "seed": 0,
+      "mode": "vision-roboprogress",
+      "per_task": {
+        "T1": {
+          "rows": 10,
+          "valid": 10,
+          "successes": 6,
+          "sustained_grasps": 8,
+          "plans": 0,
+          "plans_with_alternative": 0,
+          "plan_parse_errors": 0,
+          "switches": 0,
+          "switched_episodes": 0,
+          "average_rollout_seconds": 20.185,
+          "average_steps": 43.2,
+          "average_agent_seconds": 2.907
+        },
+        "T2": {
+          "rows": 10,
+          "valid": 10,
+          "successes": 1,
+          "sustained_grasps": 3,
+          "plans": 0,
+          "plans_with_alternative": 0,
+          "plan_parse_errors": 0,
+          "switches": 0,
+          "switched_episodes": 0,
+          "average_rollout_seconds": 26.293,
+          "average_steps": 57.4,
+          "average_agent_seconds": 2.873
+        }
+      },
+      "rows": 20,
+      "valid": 20,
+      "successes": 7,
+      "sustained_grasps": 11,
+      "plans": 0,
+      "plans_with_alternative": 0,
+      "plan_parse_errors": 0,
+      "switches": 0,
+      "switched_episodes": 0,
+      "average_rollout_seconds": 23.239,
+      "average_steps": 50.3,
+      "average_agent_seconds": 2.89
+    },
+    {
+      "seed": 0,
+      "mode": "inner-monologue",
+      "per_task": {
+        "T1": {
+          "rows": 10,
+          "valid": 10,
+          "successes": 7,
+          "sustained_grasps": 7,
+          "plans": 37,
+          "plans_with_alternative": 10,
+          "plan_parse_errors": 0,
+          "switches": 8,
+          "switched_episodes": 5,
+          "average_rollout_seconds": 19.023,
+          "average_steps": 42.5,
+          "average_agent_seconds": 1.66
+        },
+        "T2": {
+          "rows": 10,
+          "valid": 10,
+          "successes": 2,
+          "sustained_grasps": 3,
+          "plans": 47,
+          "plans_with_alternative": 9,
+          "plan_parse_errors": 0,
+          "switches": 7,
+          "switched_episodes": 4,
+          "average_rollout_seconds": 25.193,
+          "average_steps": 55.8,
+          "average_agent_seconds": 1.805
+        }
+      },
+      "rows": 20,
+      "valid": 20,
+      "successes": 9,
+      "sustained_grasps": 10,
+      "plans": 84,
+      "plans_with_alternative": 19,
+      "plan_parse_errors": 0,
+      "switches": 15,
+      "switched_episodes": 9,
+      "average_rollout_seconds": 22.108,
+      "average_steps": 49.15,
+      "average_agent_seconds": 1.732
+    },
+    {
+      "seed": 17,
+      "mode": "direct",
+      "per_task": {
+        "T1": {
+          "rows": 10,
+          "valid": 10,
+          "successes": 6,
+          "sustained_grasps": 8,
+          "plans": 0,
+          "plans_with_alternative": 0,
+          "plan_parse_errors": 0,
+          "switches": 0,
+          "switched_episodes": 0,
+          "average_rollout_seconds": 17.716,
+          "average_steps": 43.2,
+          "average_agent_seconds": 0.0
+        },
+        "T2": {
+          "rows": 10,
+          "valid": 10,
+          "successes": 1,
+          "sustained_grasps": 3,
+          "plans": 0,
+          "plans_with_alternative": 0,
+          "plan_parse_errors": 0,
+          "switches": 0,
+          "switched_episodes": 0,
+          "average_rollout_seconds": 23.873,
+          "average_steps": 57.4,
+          "average_agent_seconds": 0.0
+        }
+      },
+      "rows": 20,
+      "valid": 20,
+      "successes": 7,
+      "sustained_grasps": 11,
+      "plans": 0,
+      "plans_with_alternative": 0,
+      "plan_parse_errors": 0,
+      "switches": 0,
+      "switched_episodes": 0,
+      "average_rollout_seconds": 20.794,
+      "average_steps": 50.3,
+      "average_agent_seconds": 0.0
+    },
+    {
+      "seed": 17,
+      "mode": "vision-roboprogress",
+      "per_task": {
+        "T1": {
+          "rows": 10,
+          "valid": 10,
+          "successes": 6,
+          "sustained_grasps": 8,
+          "plans": 0,
+          "plans_with_alternative": 0,
+          "plan_parse_errors": 0,
+          "switches": 0,
+          "switched_episodes": 0,
+          "average_rollout_seconds": 20.08,
+          "average_steps": 43.2,
+          "average_agent_seconds": 2.8
+        },
+        "T2": {
+          "rows": 10,
+          "valid": 10,
+          "successes": 1,
+          "sustained_grasps": 3,
+          "plans": 0,
+          "plans_with_alternative": 0,
+          "plan_parse_errors": 0,
+          "switches": 0,
+          "switched_episodes": 0,
+          "average_rollout_seconds": 25.605,
+          "average_steps": 57.4,
+          "average_agent_seconds": 2.87
+        }
+      },
+      "rows": 20,
+      "valid": 20,
+      "successes": 7,
+      "sustained_grasps": 11,
+      "plans": 0,
+      "plans_with_alternative": 0,
+      "plan_parse_errors": 0,
+      "switches": 0,
+      "switched_episodes": 0,
+      "average_rollout_seconds": 22.843,
+      "average_steps": 50.3,
+      "average_agent_seconds": 2.835
+    },
+    {
+      "seed": 17,
+      "mode": "inner-monologue",
+      "per_task": {
+        "T1": {
+          "rows": 10,
+          "valid": 10,
+          "successes": 7,
+          "sustained_grasps": 7,
+          "plans": 37,
+          "plans_with_alternative": 10,
+          "plan_parse_errors": 0,
+          "switches": 8,
+          "switched_episodes": 5,
+          "average_rollout_seconds": 18.938,
+          "average_steps": 42.5,
+          "average_agent_seconds": 1.539
+        },
+        "T2": {
+          "rows": 10,
+          "valid": 10,
+          "successes": 2,
+          "sustained_grasps": 3,
+          "plans": 47,
+          "plans_with_alternative": 9,
+          "plan_parse_errors": 0,
+          "switches": 7,
+          "switched_episodes": 4,
+          "average_rollout_seconds": 25.202,
+          "average_steps": 55.8,
+          "average_agent_seconds": 1.838
+        }
+      },
+      "rows": 20,
+      "valid": 20,
+      "successes": 9,
+      "sustained_grasps": 10,
+      "plans": 84,
+      "plans_with_alternative": 19,
+      "plan_parse_errors": 0,
+      "switches": 15,
+      "switched_episodes": 9,
+      "average_rollout_seconds": 22.07,
+      "average_steps": 49.15,
+      "average_agent_seconds": 1.688
+    },
+    {
+      "seed": 42,
+      "mode": "direct",
+      "per_task": {
+        "T1": {
+          "rows": 10,
+          "valid": 10,
+          "successes": 6,
+          "sustained_grasps": 8,
+          "plans": 0,
+          "plans_with_alternative": 0,
+          "plan_parse_errors": 0,
+          "switches": 0,
+          "switched_episodes": 0,
+          "average_rollout_seconds": 17.96,
+          "average_steps": 43.2,
+          "average_agent_seconds": 0.0
+        },
+        "T2": {
+          "rows": 10,
+          "valid": 10,
+          "successes": 1,
+          "sustained_grasps": 3,
+          "plans": 0,
+          "plans_with_alternative": 0,
+          "plan_parse_errors": 0,
+          "switches": 0,
+          "switched_episodes": 0,
+          "average_rollout_seconds": 22.759,
+          "average_steps": 57.4,
+          "average_agent_seconds": 0.0
+        }
+      },
+      "rows": 20,
+      "valid": 20,
+      "successes": 7,
+      "sustained_grasps": 11,
+      "plans": 0,
+      "plans_with_alternative": 0,
+      "plan_parse_errors": 0,
+      "switches": 0,
+      "switched_episodes": 0,
+      "average_rollout_seconds": 20.36,
+      "average_steps": 50.3,
+      "average_agent_seconds": 0.0
+    },
+    {
+      "seed": 42,
+      "mode": "vision-roboprogress",
+      "per_task": {
+        "T1": {
+          "rows": 10,
+          "valid": 10,
+          "successes": 6,
+          "sustained_grasps": 8,
+          "plans": 0,
+          "plans_with_alternative": 0,
+          "plan_parse_errors": 0,
+          "switches": 0,
+          "switched_episodes": 0,
+          "average_rollout_seconds": 20.517,
+          "average_steps": 43.2,
+          "average_agent_seconds": 2.843
+        },
+        "T2": {
+          "rows": 10,
+          "valid": 10,
+          "successes": 1,
+          "sustained_grasps": 3,
+          "plans": 0,
+          "plans_with_alternative": 0,
+          "plan_parse_errors": 0,
+          "switches": 0,
+          "switched_episodes": 0,
+          "average_rollout_seconds": 26.872,
+          "average_steps": 57.4,
+          "average_agent_seconds": 2.931
+        }
+      },
+      "rows": 20,
+      "valid": 20,
+      "successes": 7,
+      "sustained_grasps": 11,
+      "plans": 0,
+      "plans_with_alternative": 0,
+      "plan_parse_errors": 0,
+      "switches": 0,
+      "switched_episodes": 0,
+      "average_rollout_seconds": 23.695,
+      "average_steps": 50.3,
+      "average_agent_seconds": 2.887
+    },
+    {
+      "seed": 42,
+      "mode": "inner-monologue",
+      "per_task": {
+        "T1": {
+          "rows": 10,
+          "valid": 10,
+          "successes": 7,
+          "sustained_grasps": 7,
+          "plans": 37,
+          "plans_with_alternative": 10,
+          "plan_parse_errors": 0,
+          "switches": 8,
+          "switched_episodes": 5,
+          "average_rollout_seconds": 18.961,
+          "average_steps": 42.5,
+          "average_agent_seconds": 1.52
+        },
+        "T2": {
+          "rows": 10,
+          "valid": 10,
+          "successes": 2,
+          "sustained_grasps": 3,
+          "plans": 47,
+          "plans_with_alternative": 9,
+          "plan_parse_errors": 0,
+          "switches": 7,
+          "switched_episodes": 4,
+          "average_rollout_seconds": 25.606,
+          "average_steps": 55.8,
+          "average_agent_seconds": 1.796
+        }
+      },
+      "rows": 20,
+      "valid": 20,
+      "successes": 9,
+      "sustained_grasps": 10,
+      "plans": 84,
+      "plans_with_alternative": 19,
+      "plan_parse_errors": 0,
+      "switches": 15,
+      "switched_episodes": 9,
+      "average_rollout_seconds": 22.283,
+      "average_steps": 49.15,
+      "average_agent_seconds": 1.658
+    },
+    {
+      "seed": "all",
+      "mode": "direct",
+      "per_task": {
+        "T1": {
+          "rows": 30,
+          "valid": 30,
+          "successes": 18,
+          "sustained_grasps": 24,
+          "plans": 0,
+          "plans_with_alternative": 0,
+          "plan_parse_errors": 0,
+          "switches": 0,
+          "switched_episodes": 0,
+          "average_rollout_seconds": 17.618,
+          "average_steps": 43.2,
+          "average_agent_seconds": 0.0
+        },
+        "T2": {
+          "rows": 30,
+          "valid": 30,
+          "successes": 3,
+          "sustained_grasps": 9,
+          "plans": 0,
+          "plans_with_alternative": 0,
+          "plan_parse_errors": 0,
+          "switches": 0,
+          "switched_episodes": 0,
+          "average_rollout_seconds": 23.112,
+          "average_steps": 57.4,
+          "average_agent_seconds": 0.0
+        }
+      },
+      "rows": 60,
+      "valid": 60,
+      "successes": 21,
+      "sustained_grasps": 33,
+      "plans": 0,
+      "plans_with_alternative": 0,
+      "plan_parse_errors": 0,
+      "switches": 0,
+      "switched_episodes": 0,
+      "average_rollout_seconds": 20.365,
+      "average_steps": 50.3,
+      "average_agent_seconds": 0.0
+    },
+    {
+      "seed": "all",
+      "mode": "vision-roboprogress",
+      "per_task": {
+        "T1": {
+          "rows": 30,
+          "valid": 30,
+          "successes": 18,
+          "sustained_grasps": 24,
+          "plans": 0,
+          "plans_with_alternative": 0,
+          "plan_parse_errors": 0,
+          "switches": 0,
+          "switched_episodes": 0,
+          "average_rollout_seconds": 20.261,
+          "average_steps": 43.2,
+          "average_agent_seconds": 2.85
+        },
+        "T2": {
+          "rows": 30,
+          "valid": 30,
+          "successes": 3,
+          "sustained_grasps": 9,
+          "plans": 0,
+          "plans_with_alternative": 0,
+          "plan_parse_errors": 0,
+          "switches": 0,
+          "switched_episodes": 0,
+          "average_rollout_seconds": 26.257,
+          "average_steps": 57.4,
+          "average_agent_seconds": 2.891
+        }
+      },
+      "rows": 60,
+      "valid": 60,
+      "successes": 21,
+      "sustained_grasps": 33,
+      "plans": 0,
+      "plans_with_alternative": 0,
+      "plan_parse_errors": 0,
+      "switches": 0,
+      "switched_episodes": 0,
+      "average_rollout_seconds": 23.259,
+      "average_steps": 50.3,
+      "average_agent_seconds": 2.871
+    },
+    {
+      "seed": "all",
+      "mode": "inner-monologue",
+      "per_task": {
+        "T1": {
+          "rows": 30,
+          "valid": 30,
+          "successes": 21,
+          "sustained_grasps": 21,
+          "plans": 111,
+          "plans_with_alternative": 30,
+          "plan_parse_errors": 0,
+          "switches": 24,
+          "switched_episodes": 15,
+          "average_rollout_seconds": 18.974,
+          "average_steps": 42.5,
+          "average_agent_seconds": 1.573
+        },
+        "T2": {
+          "rows": 30,
+          "valid": 30,
+          "successes": 6,
+          "sustained_grasps": 9,
+          "plans": 141,
+          "plans_with_alternative": 27,
+          "plan_parse_errors": 0,
+          "switches": 21,
+          "switched_episodes": 12,
+          "average_rollout_seconds": 25.333,
+          "average_steps": 55.8,
+          "average_agent_seconds": 1.813
+        }
+      },
+      "rows": 60,
+      "valid": 60,
+      "successes": 27,
+      "sustained_grasps": 30,
+      "plans": 252,
+      "plans_with_alternative": 57,
+      "plan_parse_errors": 0,
+      "switches": 45,
+      "switched_episodes": 27,
+      "average_rollout_seconds": 22.154,
+      "average_steps": 49.15,
+      "average_agent_seconds": 1.693
+    }
+  ],
+  "within_round": [
+    {
+      "seed": 0,
+      "task": "T1",
+      "mode": "vision-roboprogress",
+      "counts": {
+        "available": 10,
+        "state_equal": 10,
+        "rgb_equal": 10,
+        "matched": 10,
+        "actions_equal": 10,
+        "outcome_equal": 10,
+        "improved": 0,
+        "regressed": 0
+      },
+      "flips": []
+    },
+    {
+      "seed": 0,
+      "task": "T2",
+      "mode": "vision-roboprogress",
+      "counts": {
+        "available": 10,
+        "state_equal": 10,
+        "rgb_equal": 10,
+        "matched": 10,
+        "actions_equal": 10,
+        "outcome_equal": 10,
+        "improved": 0,
+        "regressed": 0
+      },
+      "flips": []
+    },
+    {
+      "seed": 0,
+      "task": "T1",
+      "mode": "inner-monologue",
+      "counts": {
+        "available": 10,
+        "state_equal": 10,
+        "rgb_equal": 10,
+        "matched": 10,
+        "actions_equal": 6,
+        "outcome_equal": 9,
+        "improved": 1,
+        "regressed": 0
+      },
+      "flips": [
+        {
+          "task": "T1",
+          "layout": 12,
+          "before_seed": 0,
+          "after_seed": 0,
+          "direction": "improved",
+          "initial_match": true,
+          "before": "/path/to/existing-widowx-project/repro-v20-07ab553/results/v20_agent_even10_repeat_20261213/seed-0/direct/widowx_spoon_on_towel_layout_12_seed_0_success_False.mp4",
+          "after": "/path/to/existing-widowx-project/repro-v20-07ab553/results/v20_agent_even10_repeat_20261213/seed-0/inner-monologue/widowx_spoon_on_towel_layout_12_seed_0_success_True.mp4"
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "task": "T2",
+      "mode": "inner-monologue",
+      "counts": {
+        "available": 10,
+        "state_equal": 10,
+        "rgb_equal": 10,
+        "matched": 10,
+        "actions_equal": 6,
+        "outcome_equal": 9,
+        "improved": 1,
+        "regressed": 0
+      },
+      "flips": [
+        {
+          "task": "T2",
+          "layout": 0,
+          "before_seed": 0,
+          "after_seed": 0,
+          "direction": "improved",
+          "initial_match": true,
+          "before": "/path/to/existing-widowx-project/repro-v20-07ab553/results/v20_agent_even10_repeat_20261213/seed-0/direct/widowx_put_eggplant_in_basket_layout_0_seed_0_success_False.mp4",
+          "after": "/path/to/existing-widowx-project/repro-v20-07ab553/results/v20_agent_even10_repeat_20261213/seed-0/inner-monologue/widowx_put_eggplant_in_basket_layout_0_seed_0_success_True.mp4"
+        }
+      ]
+    },
+    {
+      "seed": 17,
+      "task": "T1",
+      "mode": "vision-roboprogress",
+      "counts": {
+        "available": 10,
+        "state_equal": 10,
+        "rgb_equal": 10,
+        "matched": 10,
+        "actions_equal": 10,
+        "outcome_equal": 10,
+        "improved": 0,
+        "regressed": 0
+      },
+      "flips": []
+    },
+    {
+      "seed": 17,
+      "task": "T2",
+      "mode": "vision-roboprogress",
+      "counts": {
+        "available": 10,
+        "state_equal": 10,
+        "rgb_equal": 10,
+        "matched": 10,
+        "actions_equal": 10,
+        "outcome_equal": 10,
+        "improved": 0,
+        "regressed": 0
+      },
+      "flips": []
+    },
+    {
+      "seed": 17,
+      "task": "T1",
+      "mode": "inner-monologue",
+      "counts": {
+        "available": 10,
+        "state_equal": 10,
+        "rgb_equal": 10,
+        "matched": 10,
+        "actions_equal": 6,
+        "outcome_equal": 9,
+        "improved": 1,
+        "regressed": 0
+      },
+      "flips": [
+        {
+          "task": "T1",
+          "layout": 12,
+          "before_seed": 17,
+          "after_seed": 17,
+          "direction": "improved",
+          "initial_match": true,
+          "before": "/path/to/existing-widowx-project/repro-v20-07ab553/results/v20_agent_even10_repeat_20261213/seed-17/direct/widowx_spoon_on_towel_layout_12_seed_17_success_False.mp4",
+          "after": "/path/to/existing-widowx-project/repro-v20-07ab553/results/v20_agent_even10_repeat_20261213/seed-17/inner-monologue/widowx_spoon_on_towel_layout_12_seed_17_success_True.mp4"
+        }
+      ]
+    },
+    {
+      "seed": 17,
+      "task": "T2",
+      "mode": "inner-monologue",
+      "counts": {
+        "available": 10,
+        "state_equal": 10,
+        "rgb_equal": 10,
+        "matched": 10,
+        "actions_equal": 6,
+        "outcome_equal": 9,
+        "improved": 1,
+        "regressed": 0
+      },
+      "flips": [
+        {
+          "task": "T2",
+          "layout": 0,
+          "before_seed": 17,
+          "after_seed": 17,
+          "direction": "improved",
+          "initial_match": true,
+          "before": "/path/to/existing-widowx-project/repro-v20-07ab553/results/v20_agent_even10_repeat_20261213/seed-17/direct/widowx_put_eggplant_in_basket_layout_0_seed_17_success_False.mp4",
+          "after": "/path/to/existing-widowx-project/repro-v20-07ab553/results/v20_agent_even10_repeat_20261213/seed-17/inner-monologue/widowx_put_eggplant_in_basket_layout_0_seed_17_success_True.mp4"
+        }
+      ]
+    },
+    {
+      "seed": 42,
+      "task": "T1",
+      "mode": "vision-roboprogress",
+      "counts": {
+        "available": 10,
+        "state_equal": 10,
+        "rgb_equal": 10,
+        "matched": 10,
+        "actions_equal": 10,
+        "outcome_equal": 10,
+        "improved": 0,
+        "regressed": 0
+      },
+      "flips": []
+    },
+    {
+      "seed": 42,
+      "task": "T2",
+      "mode": "vision-roboprogress",
+      "counts": {
+        "available": 10,
+        "state_equal": 10,
+        "rgb_equal": 10,
+        "matched": 10,
+        "actions_equal": 10,
+        "outcome_equal": 10,
+        "improved": 0,
+        "regressed": 0
+      },
+      "flips": []
+    },
+    {
+      "seed": 42,
+      "task": "T1",
+      "mode": "inner-monologue",
+      "counts": {
+        "available": 10,
+        "state_equal": 10,
+        "rgb_equal": 10,
+        "matched": 10,
+        "actions_equal": 6,
+        "outcome_equal": 9,
+        "improved": 1,
+        "regressed": 0
+      },
+      "flips": [
+        {
+          "task": "T1",
+          "layout": 12,
+          "before_seed": 42,
+          "after_seed": 42,
+          "direction": "improved",
+          "initial_match": true,
+          "before": "/path/to/existing-widowx-project/repro-v20-07ab553/results/v20_agent_even10_repeat_20261213/seed-42/direct/widowx_spoon_on_towel_layout_12_seed_42_success_False.mp4",
+          "after": "/path/to/existing-widowx-project/repro-v20-07ab553/results/v20_agent_even10_repeat_20261213/seed-42/inner-monologue/widowx_spoon_on_towel_layout_12_seed_42_success_True.mp4"
+        }
+      ]
+    },
+    {
+      "seed": 42,
+      "task": "T2",
+      "mode": "inner-monologue",
+      "counts": {
+        "available": 10,
+        "state_equal": 10,
+        "rgb_equal": 10,
+        "matched": 10,
+        "actions_equal": 6,
+        "outcome_equal": 9,
+        "improved": 1,
+        "regressed": 0
+      },
+      "flips": [
+        {
+          "task": "T2",
+          "layout": 0,
+          "before_seed": 42,
+          "after_seed": 42,
+          "direction": "improved",
+          "initial_match": true,
+          "before": "/path/to/existing-widowx-project/repro-v20-07ab553/results/v20_agent_even10_repeat_20261213/seed-42/direct/widowx_put_eggplant_in_basket_layout_0_seed_42_success_False.mp4",
+          "after": "/path/to/existing-widowx-project/repro-v20-07ab553/results/v20_agent_even10_repeat_20261213/seed-42/inner-monologue/widowx_put_eggplant_in_basket_layout_0_seed_42_success_True.mp4"
+        }
+      ]
+    }
+  ],
+  "across_seeds": [
+    {
+      "mode": "direct",
+      "seeds": [
+        0,
+        17
+      ],
+      "counts": {
+        "available": 20,
+        "state_equal": 20,
+        "rgb_equal": 20,
+        "matched": 20,
+        "actions_equal": 20,
+        "outcome_equal": 20,
+        "improved": 0,
+        "regressed": 0
+      },
+      "flips": []
+    },
+    {
+      "mode": "direct",
+      "seeds": [
+        0,
+        42
+      ],
+      "counts": {
+        "available": 20,
+        "state_equal": 20,
+        "rgb_equal": 20,
+        "matched": 20,
+        "actions_equal": 20,
+        "outcome_equal": 20,
+        "improved": 0,
+        "regressed": 0
+      },
+      "flips": []
+    },
+    {
+      "mode": "direct",
+      "seeds": [
+        17,
+        42
+      ],
+      "counts": {
+        "available": 20,
+        "state_equal": 20,
+        "rgb_equal": 20,
+        "matched": 20,
+        "actions_equal": 20,
+        "outcome_equal": 20,
+        "improved": 0,
+        "regressed": 0
+      },
+      "flips": []
+    },
+    {
+      "mode": "vision-roboprogress",
+      "seeds": [
+        0,
+        17
+      ],
+      "counts": {
+        "available": 20,
+        "state_equal": 20,
+        "rgb_equal": 20,
+        "matched": 20,
+        "actions_equal": 20,
+        "outcome_equal": 20,
+        "improved": 0,
+        "regressed": 0
+      },
+      "flips": []
+    },
+    {
+      "mode": "vision-roboprogress",
+      "seeds": [
+        0,
+        42
+      ],
+      "counts": {
+        "available": 20,
+        "state_equal": 20,
+        "rgb_equal": 20,
+        "matched": 20,
+        "actions_equal": 20,
+        "outcome_equal": 20,
+        "improved": 0,
+        "regressed": 0
+      },
+      "flips": []
+    },
+    {
+      "mode": "vision-roboprogress",
+      "seeds": [
+        17,
+        42
+      ],
+      "counts": {
+        "available": 20,
+        "state_equal": 20,
+        "rgb_equal": 20,
+        "matched": 20,
+        "actions_equal": 20,
+        "outcome_equal": 20,
+        "improved": 0,
+        "regressed": 0
+      },
+      "flips": []
+    },
+    {
+      "mode": "inner-monologue",
+      "seeds": [
+        0,
+        17
+      ],
+      "counts": {
+        "available": 20,
+        "state_equal": 20,
+        "rgb_equal": 20,
+        "matched": 20,
+        "actions_equal": 20,
+        "outcome_equal": 20,
+        "improved": 0,
+        "regressed": 0
+      },
+      "flips": []
+    },
+    {
+      "mode": "inner-monologue",
+      "seeds": [
+        0,
+        42
+      ],
+      "counts": {
+        "available": 20,
+        "state_equal": 20,
+        "rgb_equal": 20,
+        "matched": 20,
+        "actions_equal": 20,
+        "outcome_equal": 20,
+        "improved": 0,
+        "regressed": 0
+      },
+      "flips": []
+    },
+    {
+      "mode": "inner-monologue",
+      "seeds": [
+        17,
+        42
+      ],
+      "counts": {
+        "available": 20,
+        "state_equal": 20,
+        "rgb_equal": 20,
+        "matched": 20,
+        "actions_equal": 20,
+        "outcome_equal": 20,
+        "improved": 0,
+        "regressed": 0
+      },
+      "flips": []
+    }
+  ],
+  "historical_seed0": {
+    "direct": {
+      "counts": {
+        "available": 20,
+        "state_equal": 20,
+        "rgb_equal": 20,
+        "matched": 20,
+        "actions_equal": 20,
+        "outcome_equal": 20,
+        "improved": 0,
+        "regressed": 0
+      },
+      "flips": []
+    },
+    "vision-roboprogress": {
+      "counts": {
+        "available": 20,
+        "state_equal": 20,
+        "rgb_equal": 20,
+        "matched": 20,
+        "actions_equal": 20,
+        "outcome_equal": 20,
+        "improved": 0,
+        "regressed": 0
+      },
+      "flips": []
+    }
+  }
+}

@@ -1,0 +1,23 @@
+2026-12-13T16:39:19+08:00 Need two idle GPUs with >38 GB free
+2026-12-13T16:39:19+08:00 FAILED exit=17 phase=startup
+2026-12-13T16:41:33+08:00 WAITING_GPU (will use up to three cards; one is sufficient)
+2026-12-13T16:49:25+08:00 STARTING_SERVICES openvla_gpu=6 roboprogress_gpu=7 inner_monologue_gpu=7
+2026-12-13T16:49:37+08:00 RUNNING seed-0/direct
+2026-12-13T16:56:26+08:00 FINISHED seed-0/direct
+2026-12-13T16:56:26+08:00 RUNNING seed-0/vision-roboprogress
+2026-12-13T17:04:21+08:00 FINISHED seed-0/vision-roboprogress
+2026-12-13T17:04:21+08:00 RUNNING seed-0/inner-monologue
+2026-12-13T17:11:53+08:00 FINISHED seed-0/inner-monologue
+2026-12-13T17:11:53+08:00 RUNNING seed-17/vision-roboprogress
+2026-12-13T17:19:41+08:00 FINISHED seed-17/vision-roboprogress
+2026-12-13T17:19:41+08:00 RUNNING seed-17/inner-monologue
+2026-12-13T17:27:12+08:00 FINISHED seed-17/inner-monologue
+2026-12-13T17:27:12+08:00 RUNNING seed-17/direct
+2026-12-13T17:34:19+08:00 FINISHED seed-17/direct
+2026-12-13T17:34:19+08:00 RUNNING seed-42/inner-monologue
+2026-12-13T17:41:55+08:00 FINISHED seed-42/inner-monologue
+2026-12-13T17:41:55+08:00 RUNNING seed-42/direct
+2026-12-13T17:48:52+08:00 FINISHED seed-42/direct
+2026-12-13T17:48:52+08:00 RUNNING seed-42/vision-roboprogress
+2026-12-13T17:56:57+08:00 FINISHED seed-42/vision-roboprogress
+2026-12-13T17:56:57+08:00 COMPLETE
